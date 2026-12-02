@@ -1,11 +1,12 @@
 import { useMemo, useState, type FormEvent } from 'react';
+import { likelihoodRank } from '../lib/coffee';
 import { CONTACT_TYPES, JOB_LIKELIHOODS, blankContact, type Contact } from '../lib/models';
 import * as vault from '../lib/vault';
 import { useVault } from '../lib/vault';
 import { go } from '../router';
 import { Check, ErrorText, Field, formatDate, useAction } from '../ui';
 
-type SortBy = 'name' | 'type' | 'title' | 'company' | 'lastCoffee';
+type SortBy = 'name' | 'type' | 'title' | 'company' | 'lastCoffee' | 'jobLikelihood';
 type Show = 'all' | 'reached' | 'notReached' | 'coffee' | 'noCoffee';
 
 const SHOW_LABELS: Record<Show, string> = {
@@ -43,6 +44,11 @@ export function ContactsList() {
       if (show === 'noCoffee') return !c.hadCoffee;
       return true;
     });
+    if (sortBy === 'jobLikelihood') {
+      // Yes first ... No last; contacts with no likelihood set go to the end.
+      const r = (c: Contact) => (c.jobLikelihood ? likelihoodRank(c) : -1);
+      return filtered.sort((a, b) => r(b) - r(a) || a.name.localeCompare(b.name));
+    }
     const key = (c: Contact) => (sortBy === 'name' ? c.name : c[sortBy]);
     return filtered.sort((a, b) => {
       const ka = key(a);
@@ -86,6 +92,7 @@ export function ContactsList() {
           <option value="title">Sort: Title</option>
           <option value="company">Sort: Company</option>
           <option value="lastCoffee">Sort: Last coffee</option>
+          <option value="jobLikelihood">Sort: Likelihood of job</option>
         </select>
       </div>
 

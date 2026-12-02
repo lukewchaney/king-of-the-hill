@@ -16,7 +16,7 @@ export interface CoffeeSuggestion {
 
 /** Higher = more likely to lead to a job. Blank sits between Unlikely and Unsure. */
 const RANK: Record<JobLikelihood, number> = { No: 0, Unlikely: 1, Unsure: 2, Likely: 3, Yes: 4 };
-function likelihoodRank(c: Contact): number {
+export function likelihoodRank(c: Contact): number {
   return c.jobLikelihood ? RANK[c.jobLikelihood] : 1.5;
 }
 
