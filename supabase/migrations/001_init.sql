@@ -45,6 +45,11 @@ create policy "own items" on public.vault_items
   using (user_id = (select auth.uid()))
   with check (user_id = (select auth.uid()));
 
+-- Table permissions, stated explicitly so this works whether or not the project
+-- grants API access to new tables automatically. Signed-out visitors get nothing.
+revoke all on public.user_keys, public.vault_items from anon;
+grant select, insert, update, delete on public.user_keys, public.vault_items to authenticated;
+
 -- Limit blob size so nobody can use the database as free file storage.
 alter table public.vault_items
   add constraint vault_items_size check (length(ciphertext) <= 200000);
