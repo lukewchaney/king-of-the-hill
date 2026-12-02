@@ -6,8 +6,12 @@ export interface BillRow {
   introduced: string; // YYYY-MM-DD
   actionDate: string;
   action: string;
-  hasSummary: boolean;
+  /** Which kinds of summary exist for this bill. */
+  summaries: { crs: boolean; official: boolean; ai: boolean };
 }
+
+/** Bit flags in the published index: 1 = CRS, 2 = official (other congress.gov source), 4 = AI. */
+export const SUMMARY_FLAGS = { crs: 1, official: 2, ai: 4 } as const;
 
 export interface BillsMeta {
   congress: number;
@@ -74,7 +78,11 @@ export function loadBills() {
       introduced,
       actionDate,
       action,
-      hasSummary: s === 1,
+      summaries: {
+        crs: (s & SUMMARY_FLAGS.crs) !== 0,
+        official: (s & SUMMARY_FLAGS.official) !== 0,
+        ai: (s & SUMMARY_FLAGS.ai) !== 0,
+      },
     }));
     return { meta, rows };
   })().catch(() => {
@@ -102,13 +110,14 @@ export function billNumberQuery(q: string): string | null {
 export type BillSort = 'action' | 'introduced' | 'number';
 export type ChamberFilter = 'all' | 'House' | 'Senate';
 export type KindFilter = 'all' | 'bill' | 'resolution' | 'law';
+export type SummaryFilter = 'any' | 'crs' | 'official' | 'ai' | 'none';
 
 export function filterBills(
   rows: BillRow[],
   q: string,
   chamber: ChamberFilter,
   kind: KindFilter,
-  summaryOnly: boolean,
+  summary: SummaryFilter,
   sort: BillSort,
 ): BillRow[] {
   const num = billNumberQuery(q.trim());
@@ -123,7 +132,8 @@ export function filterBills(
     if (chamber !== 'all' && info?.chamber !== chamber) return false;
     if (kind === 'law' && !/public law|became private law|signed by president/i.test(r.action)) return false;
     if ((kind === 'bill' || kind === 'resolution') && info?.kind !== kind) return false;
-    if (summaryOnly && !r.hasSummary) return false;
+    if (summary === 'none' && (r.summaries.crs || r.summaries.official || r.summaries.ai)) return false;
+    if (summary !== 'any' && summary !== 'none' && !r.summaries[summary]) return false;
     if (words.length) {
       const hay = `${r.title} ${type} ${r.action}`.toLowerCase();
       return words.every((w) => hay.includes(w));

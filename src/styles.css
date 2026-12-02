@@ -631,3 +631,8 @@ a.button:hover {
   gap: 0.5rem;
   width: 100%;
 }
+select.summary-filter {
+  width: auto;
+  min-width: 200px;
+  margin-bottom: 0.5rem;
+}

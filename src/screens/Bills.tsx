@@ -12,6 +12,7 @@ import {
   type BillsMeta,
   type ChamberFilter,
   type KindFilter,
+  type SummaryFilter,
 } from '../lib/bills';
 import { formatDate } from '../ui';
 
@@ -30,24 +31,24 @@ function useBills() {
 }
 
 // Remember the search while moving between the list and a bill.
-const saved = { q: '', chamber: 'all' as ChamberFilter, kind: 'all' as KindFilter, summaryOnly: false, sort: 'action' as BillSort, shown: PAGE };
+const saved = { q: '', chamber: 'all' as ChamberFilter, kind: 'all' as KindFilter, summary: 'any' as SummaryFilter, sort: 'action' as BillSort, shown: PAGE };
 
 export function BillsList() {
   const data = useBills();
   const [q, setQ] = useState(saved.q);
   const [chamber, setChamber] = useState(saved.chamber);
   const [kind, setKind] = useState(saved.kind);
-  const [summaryOnly, setSummaryOnly] = useState(saved.summaryOnly);
+  const [summary, setSummary] = useState(saved.summary);
   const [sort, setSort] = useState(saved.sort);
   const [shown, setShown] = useState(saved.shown);
 
   useEffect(() => {
-    Object.assign(saved, { q, chamber, kind, summaryOnly, sort, shown });
-  }, [q, chamber, kind, summaryOnly, sort, shown]);
+    Object.assign(saved, { q, chamber, kind, summary, sort, shown });
+  }, [q, chamber, kind, summary, sort, shown]);
 
   const list = useMemo(
-    () => (data ? filterBills(data.rows, q, chamber, kind, summaryOnly, sort) : []),
-    [data, q, chamber, kind, summaryOnly, sort],
+    () => (data ? filterBills(data.rows, q, chamber, kind, summary, sort) : []),
+    [data, q, chamber, kind, summary, sort],
   );
 
   const resetPaging = () => setShown(PAGE);
@@ -98,10 +99,18 @@ export function BillsList() {
               <option value="number">Sort: Bill number</option>
             </select>
           </div>
-          <label className="check small">
-            <input type="checkbox" checked={summaryOnly} onChange={(e) => (setSummaryOnly(e.target.checked), resetPaging())} />
-            <span>Only bills with an official summary</span>
-          </label>
+          <select
+            className="summary-filter"
+            value={summary}
+            onChange={(e) => (setSummary(e.target.value as SummaryFilter), resetPaging())}
+            aria-label="Summary"
+          >
+            <option value="any">Summary: any</option>
+            <option value="crs">CRS summary</option>
+            <option value="official">Official summary</option>
+            <option value="ai">AI summary</option>
+            <option value="none">No summary yet</option>
+          </select>
 
           <p className="muted small">
             {list.length.toLocaleString()} {list.length === 1 ? 'result' : 'results'}
@@ -117,7 +126,11 @@ export function BillsList() {
                       {formatDate(b.actionDate)}: {b.action}
                     </span>
                   </span>
-                  {b.hasSummary && <span className="tag good">Summary</span>}
+                  <span className="tags">
+                    {b.summaries.crs && <span className="tag good">CRS summary</span>}
+                    {b.summaries.official && <span className="tag good">Official summary</span>}
+                    {b.summaries.ai && <span className="tag">AI summary</span>}
+                  </span>
                 </a>
               </li>
             ))}
@@ -177,8 +190,8 @@ export function BillDetail({ id }: { id: string }) {
           {summary === null && (
             <div className="notice">
               <p>
-                <strong>No official summary yet.</strong> The Congressional Research Service hasn't summarized this bill
-                yet. AI summaries for bills like this are coming soon.
+                <strong>No summary yet.</strong> The Congressional Research Service hasn't summarized this bill yet. AI
+                summaries for bills like this are coming soon.
               </p>
               <p>
                 <a href={congressGovUrl(id, 'text')} target="_blank" rel="noopener noreferrer">
@@ -190,7 +203,7 @@ export function BillDetail({ id }: { id: string }) {
           {summary && summary !== 'loading' && (
             <article className="panel summary">
               <p className="muted small">
-                Official summary by the Congressional Research Service
+                <span className="tag good">CRS summary</span> Written by the Congressional Research Service
                 {summary.stage && ` · ${summary.stage}`}
                 {summary.stageDate && ` (${formatDate(summary.stageDate)})`}
               </p>
