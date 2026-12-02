@@ -4,12 +4,14 @@ import {
   congressGovUrl,
   filterBills,
   loadBills,
+  loadOfficialSummary,
   loadSummary,
   parseBillId,
   type BillRow,
   type BillSort,
   type BillSummary,
   type BillsMeta,
+  type OfficialSummary,
   type ChamberFilter,
   type KindFilter,
   type SummaryFilter,
@@ -149,12 +151,18 @@ export function BillsList() {
 export function BillDetail({ id }: { id: string }) {
   const data = useBills();
   const bill = data?.rows.find((b) => b.id === id);
-  const [summary, setSummary] = useState<BillSummary | null | 'loading' | undefined>(undefined);
+  const [summaries, setSummaries] = useState<
+    { crs: BillSummary | null; official: OfficialSummary | null } | 'loading' | undefined
+  >(undefined);
   const { info } = parseBillId(id);
 
   async function summarize() {
-    setSummary('loading');
-    setSummary(await loadSummary(id).catch(() => null));
+    setSummaries('loading');
+    const [crs, official] = await Promise.all([
+      bill?.summaries.crs ? loadSummary(id).catch(() => null) : null,
+      bill?.summaries.official ? loadOfficialSummary(id).catch(() => null) : null,
+    ]);
+    setSummaries({ crs, official });
   }
 
   return (
@@ -179,19 +187,19 @@ export function BillDetail({ id }: { id: string }) {
             </dd>
           </dl>
 
-          {summary === undefined && (
+          {summaries === undefined && (
             <div className="actions">
               <button className="primary" onClick={() => void summarize()}>
                 Summarize this
               </button>
             </div>
           )}
-          {summary === 'loading' && <p className="muted">Loading summary…</p>}
-          {summary === null && (
+          {summaries === 'loading' && <p className="muted">Loading summary…</p>}
+          {summaries && summaries !== 'loading' && !summaries.crs && !summaries.official && (
             <div className="notice">
               <p>
-                <strong>No summary yet.</strong> The Congressional Research Service hasn't summarized this bill yet. AI
-                summaries for bills like this are coming soon.
+                <strong>No summary yet.</strong> Neither the Congressional Research Service nor a committee report has
+                summarized this bill yet. AI summaries for bills like this are coming soon.
               </p>
               <p>
                 <a href={congressGovUrl(id, 'text')} target="_blank" rel="noopener noreferrer">
@@ -200,14 +208,28 @@ export function BillDetail({ id }: { id: string }) {
               </p>
             </div>
           )}
-          {summary && summary !== 'loading' && (
+          {summaries && summaries !== 'loading' && summaries.official && (
+            <article className="panel summary">
+              <p className="muted small">
+                <span className="tag good">Official summary</span> "{summaries.official.heading}" from the committee
+                report,{' '}
+                <a href={summaries.official.url} target="_blank" rel="noopener noreferrer">
+                  {summaries.official.citation}
+                </a>
+              </p>
+              {summaries.official.paragraphs.map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+            </article>
+          )}
+          {summaries && summaries !== 'loading' && summaries.crs && (
             <article className="panel summary">
               <p className="muted small">
                 <span className="tag good">CRS summary</span> Written by the Congressional Research Service
-                {summary.stage && ` · ${summary.stage}`}
-                {summary.stageDate && ` (${formatDate(summary.stageDate)})`}
+                {summaries.crs.stage && ` · ${summaries.crs.stage}`}
+                {summaries.crs.stageDate && ` (${formatDate(summaries.crs.stageDate)})`}
               </p>
-              {summary.paragraphs.map((p, i) => (i === 0 && p === bill.title ? null : <p key={i}>{p}</p>))}
+              {summaries.crs.paragraphs.map((p, i) => (i === 0 && p === bill.title ? null : <p key={i}>{p}</p>))}
             </article>
           )}
 

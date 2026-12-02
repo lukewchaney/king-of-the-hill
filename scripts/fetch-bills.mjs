@@ -2,13 +2,15 @@
 // current Congress from api.congress.gov and writes static files the app reads:
 //   public/data/bills-meta.json          when it ran, counts
 //   public/data/bills-index.json         one compact row per bill (for browse/search)
-//   public/data/summaries/<id>.json      the latest official summary of one bill
+//   public/data/summaries/<id>.json      the latest CRS summary of one bill
+//   public/data/official/<id>.json       the committee report's "Purpose and Summary" for one bill
 // The API key is only used here (GitHub Actions secret), never in the website.
 //
 // Run locally:  node --env-file=.env.local scripts/fetch-bills.mjs
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { extractPurposeAndSummary, loadCache, pool, reportPageUrl, saveCache } from './committee-reports.mjs';
 
 const KEY = process.env.CONGRESS_API_KEY;
 const API = 'https://api.congress.gov/v3';
@@ -25,11 +27,11 @@ export function currentCongress(d = new Date()) {
 
 async function get(url, tries = 4) {
   const u = new URL(url);
-  u.searchParams.set('format', 'json');
+  if (u.hostname === 'api.congress.gov') u.searchParams.set('format', 'json');
   u.searchParams.set('api_key', KEY);
   for (let i = 1; ; i++) {
     const res = await fetch(u);
-    if (res.ok) return res.json();
+    if (res.ok) return u.hostname === 'api.congress.gov' ? res.json() : res.text();
     if (i >= tries || (res.status < 500 && res.status !== 429)) {
       throw new Error(`${res.status} ${res.statusText} for ${url}`);
     }
@@ -122,6 +124,8 @@ async function main() {
     );
   }
 
+  const official = await committeeReportSummaries(congress);
+
   // Compact index: [id, title, introducedDate, latestActionDate, latestActionText, hasSummary]
   const seen = new Set();
   const index = [];
@@ -136,15 +140,83 @@ async function main() {
       b.introducedDate ?? '',
       b.latestAction?.actionDate ?? '',
       action.length > 160 ? action.slice(0, 157) + '…' : action,
-      latest.has(id) ? 1 : 0,
+      (latest.has(id) ? 1 : 0) | (official.has(id) ? 2 : 0),
     ]);
   }
   await fs.writeFile(path.join(OUT, 'bills-index.json'), JSON.stringify(index));
   await fs.writeFile(
     path.join(OUT, 'bills-meta.json'),
-    JSON.stringify({ congress, generatedAt: new Date().toISOString(), bills: index.length, summaries: latest.size }),
+    JSON.stringify({
+      congress,
+      generatedAt: new Date().toISOString(),
+      bills: index.length,
+      summaries: latest.size,
+      official: official.size,
+    }),
   );
-  console.log(`Wrote ${index.length} bills and ${latest.size} summaries.`);
+  console.log(`Wrote ${index.length} bills, ${latest.size} CRS summaries and ${official.size} committee-report summaries.`);
+}
+
+/**
+ * Committee reports -> "Purpose and Summary" per bill. Reports are cached by their
+ * update date, so after the first run only new or changed reports are downloaded.
+ */
+async function committeeReportSummaries(congress) {
+  const reports = await getAll(`${API}/committee-report/${congress}?limit=${PAGE}`, 'reports');
+  const cache = await loadCache();
+  const key = (r) => `${congress}-${r.type.toLowerCase()}-${r.number}-${r.part || 1}`;
+  const todo = reports.filter((r) => cache[key(r)]?.updateDate !== r.updateDate);
+  console.log(`  committee reports: ${reports.length} (${todo.length} new or changed)`);
+  let done = 0;
+  await pool(todo, 4, async (r) => {
+    const type = r.type.toLowerCase();
+    try {
+      const detail = (await get(`${API}/committee-report/${congress}/${type}/${r.number}`)).committeeReports?.[0] ?? {};
+      const bills = (detail.associatedBill ?? []).map((b) => billId(b.congress, b.type, b.number));
+      let html = null;
+      if (bills.length) {
+        // GovInfo has the plain text for single-part reports; otherwise use the link congress.gov gives.
+        if (!(r.part > 1)) html = await get(`https://api.govinfo.gov/packages/CRPT-${congress}${type}${r.number}/htm`).catch(() => null);
+        if (!html) {
+          const t = await get(`${API}/committee-report/${congress}/${type}/${r.number}/text`);
+          const versions = (t.text ?? []).flatMap((v) => v.formats ?? []).filter((f) => f.type === 'Formatted Text');
+          const url = versions.find((f) => f.url.includes(`-pt${r.part}`) || !(r.part > 1))?.url ?? versions[0]?.url;
+          if (url) html = await (await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; KingOfTheHill daily job)' } })).text();
+        }
+      }
+      cache[key(r)] = {
+        updateDate: r.updateDate,
+        citation: r.citation,
+        url: reportPageUrl(congress, type, r.number, r.part),
+        bills,
+        summary: html ? extractPurposeAndSummary(html) : null,
+      };
+    } catch (e) {
+      console.warn(`\n  skipped ${r.citation}: ${e.message}`); // tried again tomorrow
+    }
+    process.stdout.write(`\r  reports processed: ${++done} / ${todo.length}   `);
+  });
+  if (todo.length) process.stdout.write('\n');
+  await saveCache(cache);
+
+  // One summary per bill: the most recent report that has one.
+  const best = new Map();
+  for (const [k, v] of Object.entries(cache)) {
+    if (!k.startsWith(`${congress}-`) || !v.summary) continue;
+    for (const id of v.bills) {
+      const prev = best.get(id);
+      if (!prev || v.updateDate > prev.updateDate) best.set(id, v);
+    }
+  }
+  await fs.rm(path.join(OUT, 'official'), { recursive: true, force: true });
+  await fs.mkdir(path.join(OUT, 'official'), { recursive: true });
+  for (const [id, v] of best) {
+    await fs.writeFile(
+      path.join(OUT, 'official', `${id}.json`),
+      JSON.stringify({ id, citation: v.citation, url: v.url, heading: v.summary.heading, paragraphs: v.summary.paragraphs }),
+    );
+  }
+  return best;
 }
 
 if (process.argv[1]?.endsWith('fetch-bills.mjs')) {

@@ -98,6 +98,20 @@ export async function loadSummary(id: string): Promise<BillSummary | null> {
   return res.ok ? ((await res.json()) as BillSummary) : null;
 }
 
+export interface OfficialSummary {
+  id: string;
+  citation: string; // e.g. "H. Rept. 119-300"
+  url: string; // the report on congress.gov
+  heading: string; // e.g. "Purpose and Summary"
+  paragraphs: string[];
+}
+
+export async function loadOfficialSummary(id: string): Promise<OfficialSummary | null> {
+  if (!/^\d+-[a-z]+-\d+$/.test(id)) return null;
+  const res = await fetch(dataUrl(`official/${id}.json`));
+  return res.ok ? ((await res.json()) as OfficialSummary) : null;
+}
+
 /** Turns "hr 1234", "H.R.1234", "s. 5" into a bill id suffix like "hr-1234". */
 export function billNumberQuery(q: string): string | null {
   const m = q
