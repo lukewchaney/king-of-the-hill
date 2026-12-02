@@ -244,10 +244,11 @@ async function updateDigests() {
     if (!res.ok) throw new Error(`congress.gov ${res.status}`);
     const page = await res.json();
     const list = page.dailyCongressionalRecord ?? [];
-    congress ??= list[0]?.congress ?? null;
+    // The newest Congress in the feed (pages mix in a few older issues, so use the maximum).
+    congress ??= Math.max(...list.map((i) => i.congress));
     const mine = list.filter((i) => i.congress === congress);
     issues.push(...mine);
-    url = mine.length === list.length ? page.pagination?.next ?? null : null; // stop at the previous Congress
+    url = mine.length ? page.pagination?.next ?? null : null; // stop once a page has nothing from this Congress
   }
   const missing = [...new Set(issues.map((i) => i.issueDate.slice(0, 10)))].filter((d) => !cached.has(d));
   let added = 0;
@@ -276,6 +277,9 @@ async function updateDigests() {
   }
   await fs.writeFile(path.join(dir, 'index.json'), JSON.stringify(index));
   console.log(`  digests: ${added} downloaded, ${index.length} days available`);
+  // Tell the workflow whether there is anything new worth saving for later runs.
+  if (process.env.GITHUB_OUTPUT) await fs.appendFile(process.env.GITHUB_OUTPUT, `digests_added=${added}
+`);
 }
 
 // ---------- main ----------

@@ -67,6 +67,7 @@ jobs:
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_DOT_GOV_API_KEY }}
 
       - name: Fetch floor activity and Daily Digests
+        id: floor
         run: node scripts/fetch-floor.mjs
         timeout-minutes: 40
         continue-on-error: true
@@ -74,7 +75,7 @@ jobs:
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_DOT_GOV_API_KEY }}
 
       - name: Save data for the next runs
-        if: steps.mode.outputs.full == 'true'
+        if: steps.mode.outputs.full == 'true' || (steps.floor.outputs.digests_added != '' && steps.floor.outputs.digests_added != '0')
         uses: actions/cache/save@v4
         with:
           path: |
