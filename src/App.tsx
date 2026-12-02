@@ -3,6 +3,7 @@ import * as vault from './lib/vault';
 import { useVault } from './lib/vault';
 import { go, useRoute } from './router';
 import { RecoveryCodeScreen, ResetPassword, SignIn, Unlock } from './screens/Auth';
+import { BillDetail, BillsList } from './screens/Bills';
 import { CoffeeHome, MeetingEdit } from './screens/Coffee';
 import { ComingSoon } from './screens/ComingSoon';
 import { ContactEdit, ContactsList } from './screens/Contacts';
@@ -90,7 +91,8 @@ function Shell({ route }: { route: string[] }) {
   if (page === 'contacts') content = sub ? <ContactEdit key={sub} id={sub === 'new' ? null : sub} /> : <ContactsList />;
   else if (page === 'coffee') content = sub ? <MeetingEdit key={sub} id={sub === 'new' ? null : sub} /> : <CoffeeHome />;
   else if (page === 'settings') content = <SettingsPage />;
-  else if (['updates', 'floor', 'bills', 'jobs'].includes(page)) content = <ComingSoon page={page} />;
+  else if (page === 'bills') content = sub ? <BillDetail key={sub} id={sub} /> : <BillsList />;
+  else if (['updates', 'floor', 'jobs'].includes(page)) content = <ComingSoon page={page} />;
   else content = <ContactsList />;
 
   return (

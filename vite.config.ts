@@ -59,6 +59,14 @@ export default defineConfig({
         // Never cache Supabase responses: encrypted data is fetched fresh.
         navigateFallback: 'index.html',
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
+        // Daily data files (bills etc.): use the network, fall back to the last copy offline.
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.includes('/data/'),
+            handler: 'NetworkFirst',
+            options: { cacheName: 'daily-data', expiration: { maxEntries: 300 }, networkTimeoutSeconds: 8 },
+          },
+        ],
       },
     }),
   ],
