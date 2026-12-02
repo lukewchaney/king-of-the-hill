@@ -229,8 +229,8 @@ export async function signUp(email: string, password: string, stay: boolean): Pr
   const pk = await derivePasswordKeys(password, email);
   const needsConfirm = await backend.signUp(email.trim(), pk.authPassword);
   if (needsConfirm) return 'confirmEmail';
-  set({ phase: 'loading' });
   const session = await backend.signIn(email.trim(), pk.authPassword);
+  set({ phase: 'loading', session });
   await createKeys(pk.wrapKey, session);
   return 'done';
 }
@@ -238,13 +238,14 @@ export async function signUp(email: string, password: string, stay: boolean): Pr
 export async function signIn(email: string, password: string, stay: boolean) {
   setStaySignedIn(stay);
   const pk = await derivePasswordKeys(password, email);
-  const prev = state.phase;
-  set({ phase: 'loading' });
+  // Errors here (wrong password, offline) leave the sign-in form on screen to show them.
+  const session = await backend.signIn(email.trim(), pk.authPassword);
+  // Set before the SIGNED_IN event handler runs, so it doesn't switch to the unlock screen.
+  set({ phase: 'loading', session });
   try {
-    const session = await backend.signIn(email.trim(), pk.authPassword);
     await unlockWithWrapKey(pk.wrapKey, session);
   } catch (e) {
-    set({ phase: (await backend.getSession()) ? 'locked' : prev });
+    set({ phase: 'locked' });
     throw e;
   }
 }
