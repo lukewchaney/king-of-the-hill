@@ -59,6 +59,8 @@ export interface Settings {
   lastBackupAt: string;
   /** 0 = never */
   autoLockMinutes: number;
+  /** Jobs page party preference: '' = no preference */
+  jobsMode: '' | 'R' | 'D';
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -66,6 +68,7 @@ export const DEFAULT_SETTINGS: Settings = {
   backupReminder: true,
   lastBackupAt: '',
   autoLockMinutes: 0,
+  jobsMode: '',
 };
 
 export function newId(): string {

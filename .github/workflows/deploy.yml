@@ -74,8 +74,21 @@ jobs:
         env:
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_DOT_GOV_API_KEY }}
 
+      - name: Fetch jobs (Senate bulletin + USAJobs)
+        id: jobs
+        run: node scripts/fetch-jobs.mjs
+        timeout-minutes: 15
+        continue-on-error: true
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_DOT_GOV_API_KEY }}
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+
       - name: Save data for the next runs
-        if: steps.mode.outputs.full == 'true' || (steps.floor.outputs.digests_added != '' && steps.floor.outputs.digests_added != '0')
+        if: >-
+          steps.mode.outputs.full == 'true'
+          || (steps.floor.outputs.digests_added != '' && steps.floor.outputs.digests_added != '0')
+          || (steps.jobs.outputs.jobs_added != '' && steps.jobs.outputs.jobs_added != '0')
         uses: actions/cache/save@v4
         with:
           path: |
