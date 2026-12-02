@@ -112,10 +112,14 @@ export function filterBills(
   sort: BillSort,
 ): BillRow[] {
   const num = billNumberQuery(q.trim());
-  const words = num ? [] : q.toLowerCase().split(/\s+/).filter(Boolean);
+  // Just a number ("10167"): that number in any bill type, plus titles containing it.
+  const bare = /^\d+$/.test(q.trim()) ? q.trim() : null;
+  const bareInTitle = new RegExp(`(^|[^\\d])${bare}($|[^\\d])`); // whole number only: "5" not in "2025"
+  const words = num || bare ? [] : q.toLowerCase().split(/\s+/).filter(Boolean);
   const out = rows.filter((r) => {
     const { type, info } = parseBillId(r.id);
     if (num) return r.id.endsWith(`-${num}`) && r.id.split('-')[1] === num.split('-')[0];
+    if (bare) return r.id.split('-')[2] === bare || bareInTitle.test(r.title);
     if (chamber !== 'all' && info?.chamber !== chamber) return false;
     if (kind === 'law' && !/public law|became private law|signed by president/i.test(r.action)) return false;
     if ((kind === 'bill' || kind === 'resolution') && info?.kind !== kind) return false;
@@ -130,5 +134,16 @@ export function filterBills(
   if (sort === 'action') out.sort((a, b) => b.actionDate.localeCompare(a.actionDate) || n(b.id) - n(a.id));
   else if (sort === 'introduced') out.sort((a, b) => b.introduced.localeCompare(a.introduced) || n(b.id) - n(a.id));
   else out.sort((a, b) => a.id.split('-')[1].localeCompare(b.id.split('-')[1]) || n(a.id) - n(b.id));
+  if (bare) {
+    // Bills with exactly that number first (H.R. before S. before resolutions), then title matches.
+    const order = Object.keys(BILL_TYPES);
+    const exact = (r: BillRow) => r.id.split('-')[2] === bare;
+    out.sort((a, b) => {
+      const ea = exact(a);
+      const eb = exact(b);
+      if (ea !== eb) return ea ? -1 : 1;
+      return ea ? order.indexOf(a.id.split('-')[1]) - order.indexOf(b.id.split('-')[1]) : 0;
+    });
+  }
   return out;
 }
