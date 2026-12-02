@@ -4,12 +4,14 @@ import {
   congressGovUrl,
   filterBills,
   loadBills,
+  loadAiSummary,
   loadOfficialSummary,
   loadSummary,
   parseBillId,
   type BillRow,
   type BillSort,
   type BillSummary,
+  type AiSummary,
   type BillsMeta,
   type OfficialSummary,
   type ChamberFilter,
@@ -152,17 +154,18 @@ export function BillDetail({ id }: { id: string }) {
   const data = useBills();
   const bill = data?.rows.find((b) => b.id === id);
   const [summaries, setSummaries] = useState<
-    { crs: BillSummary | null; official: OfficialSummary | null } | 'loading' | undefined
+    { crs: BillSummary | null; official: OfficialSummary | null; ai: AiSummary | null } | 'loading' | undefined
   >(undefined);
   const { info } = parseBillId(id);
 
   async function summarize() {
     setSummaries('loading');
-    const [crs, official] = await Promise.all([
+    const [crs, official, ai] = await Promise.all([
       bill?.summaries.crs ? loadSummary(id).catch(() => null) : null,
       bill?.summaries.official ? loadOfficialSummary(id).catch(() => null) : null,
+      bill?.summaries.ai ? loadAiSummary(id).catch(() => null) : null,
     ]);
-    setSummaries({ crs, official });
+    setSummaries({ crs, official, ai });
   }
 
   return (
@@ -195,11 +198,11 @@ export function BillDetail({ id }: { id: string }) {
             </div>
           )}
           {summaries === 'loading' && <p className="muted">Loading summary…</p>}
-          {summaries && summaries !== 'loading' && !summaries.crs && !summaries.official && (
+          {summaries && summaries !== 'loading' && !summaries.crs && !summaries.official && !summaries.ai && (
             <div className="notice">
               <p>
                 <strong>No summary yet.</strong> Neither the Congressional Research Service nor a committee report has
-                summarized this bill yet. AI summaries for bills like this are coming soon.
+                summarized this bill yet. AI summaries are added for bills in the news; this one doesn't have one yet.
               </p>
               <p>
                 <a href={congressGovUrl(id, 'text')} target="_blank" rel="noopener noreferrer">
@@ -218,6 +221,18 @@ export function BillDetail({ id }: { id: string }) {
                 </a>
               </p>
               {summaries.official.paragraphs.map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+            </article>
+          )}
+          {summaries && summaries !== 'loading' && summaries.ai && !summaries.crs && !summaries.official && (
+            <article className="panel summary">
+              <p className="muted small">
+                <span className="tag ai">AI summary</span> Written by AI from the bill text
+                {summaries.ai.version && ` (${summaries.ai.version}${summaries.ai.versionDate ? `, ${formatDate(summaries.ai.versionDate)}` : ''})`}. It
+                can contain mistakes; check the full text before relying on it.
+              </p>
+              {summaries.ai.paragraphs.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
             </article>

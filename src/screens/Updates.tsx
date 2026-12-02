@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { EditionBadge } from '../components/EditionIcon';
 import { billLabel } from '../lib/bills';
 import { loadUpdates, timeAgo, type TopicUpdate, type Updates } from '../lib/updates';
 import * as vault from '../lib/vault';
@@ -64,6 +65,11 @@ function TopicSection({ t }: { t: TopicUpdate }) {
   return (
     <section className="topic">
       <h2>{t.label}</h2>
+      {t.overview && (
+        <div className="topic-overview">
+          <span className="tag ai">AI summary</span> {t.overview}
+        </div>
+      )}
       {t.stories.length === 0 ? (
         <p className="muted small">No stories in the last few days.</p>
       ) : (
@@ -76,7 +82,7 @@ function TopicSection({ t }: { t: TopicUpdate }) {
               <div className="muted small">
                 {s.source} · {timeAgo(s.published)}
               </div>
-              {s.summary && <div className="small story-summary">{s.summary}</div>}
+              {(s.ai || s.summary) && <div className="small story-summary">{s.ai || s.summary}</div>}
             </li>
           ))}
         </ul>
@@ -129,6 +135,10 @@ export function UpdatesPage() {
     <section>
       <div className="page-head">
         <h1>Updates</h1>
+        {data?.edition && <EditionBadge edition={data.edition} />}
+      </div>
+      <div className="updates-sub">
+        <p className="notice small">Updates are generated at 9am, 12pm and 6pm EST every day.</p>
         <div className="actions">
           {data && (
             <span className="muted small">
@@ -138,7 +148,6 @@ export function UpdatesPage() {
           {data && chosen.length > 0 && !picking && <button onClick={() => setPicking(true)}>Choose topics</button>}
         </div>
       </div>
-      <p className="notice small">Updates are generated at 9am EST every day.</p>
       {data === undefined && <p className="muted">Loading…</p>}
       {data === null && <p className="muted">Updates aren't available right now.</p>}
       {showPicker && <TopicPicker topics={data.topics} chosen={chosen} onDone={() => setPicking(false)} />}
@@ -160,8 +169,9 @@ export function UpdatesPage() {
             );
           })}
           <p className="muted small top-gap">
-            Headlines come from each outlet's public news feed and link to the original story. Bills are matched to topics
-            by their titles.
+            Headlines come from each outlet's public news feed and link to the original story. AI summaries are written
+            from those headlines and descriptions only (not the full articles) and can contain mistakes. Bills are matched
+            to topics by their titles.
           </p>
         </>
       )}

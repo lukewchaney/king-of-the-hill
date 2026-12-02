@@ -11,10 +11,10 @@ on:
     # refresh floor activity every 30 minutes.
     - cron: '15,45 13-23 * * 1-5'
     - cron: '15,45 0-4 * * 2-6'
-    # Updates (daily news) at 9:00 a.m. Eastern. GitHub schedules in UTC, so run at both
-    # 13:00 UTC (daylight time) and 14:00 UTC (standard time); the step below keeps only the right one.
-    - cron: '0 13 * * *'
-    - cron: '0 14 * * *'
+    # Updates editions at 9 a.m., 12 p.m. and 6 p.m. Eastern. GitHub schedules in UTC, so each
+    # edition is scheduled twice (daylight time / standard time); the step below keeps the right one.
+    - cron: '0 13,16,22 * * *'
+    - cron: '0 14,17,23 * * *'
 
 permissions:
   contents: read
@@ -59,9 +59,11 @@ jobs:
           else
             echo "full=false" >> "$GITHUB_OUTPUT"
           fi
-          # Daily news: only the 9 a.m. Eastern run makes a new edition (or if none exists yet).
+          # Updates editions: only the runs at 9 a.m., 12 p.m. or 6 p.m. Eastern make a new one
+          # (or a manual run, or if none exists yet).
           offset=$(TZ=America/New_York date +%z)   # -0400 in daylight time, -0500 in standard time
-          if { [ "${{ github.event.schedule }}" = "0 13 * * *" ] && [ "$offset" = "-0400" ]; }              || { [ "${{ github.event.schedule }}" = "0 14 * * *" ] && [ "$offset" = "-0500" ]; }              || [ ! -f public/data/updates.json ]; then
+          sched="${{ github.event.schedule }}"
+          if { [ "$sched" = "0 13,16,22 * * *" ] && [ "$offset" = "-0400" ]; }              || { [ "$sched" = "0 14,17,23 * * *" ] && [ "$offset" = "-0500" ]; }              || [ "${{ github.event_name }}" = "workflow_dispatch" ]              || [ ! -f public/data/updates.json ]; then
             echo "updates=true" >> "$GITHUB_OUTPUT"
           else
             echo "updates=false" >> "$GITHUB_OUTPUT"
@@ -95,10 +97,13 @@ jobs:
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
 
-      - name: Fetch news for Updates (9 a.m. Eastern edition)
+      - name: Updates edition (news + AI summaries)
         if: steps.mode.outputs.updates == 'true'
         run: node scripts/fetch-updates.mjs
-        timeout-minutes: 10
+        timeout-minutes: 25
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_DOT_GOV_API_KEY }}
         continue-on-error: true
 
       - name: Save data for the next runs

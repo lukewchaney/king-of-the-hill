@@ -5,7 +5,8 @@ export interface Story {
   url: string;
   source: string;
   published: string; // ISO
-  summary: string;
+  summary: string; // the outlet's own description
+  ai?: string; // one-sentence AI summary
 }
 
 export interface TopicBill {
@@ -22,10 +23,13 @@ export interface TopicUpdate {
   group: string; // "Policy" | "World" | "Foreign affairs"
   stories: Story[];
   bills: TopicBill[];
+  overview?: string; // AI overview of the topic for this edition
 }
 
 export interface Updates {
   generatedAt: string;
+  edition?: 'morning' | 'afternoon' | 'evening';
+  model?: string; // the AI model that wrote this edition's summaries
   topics: TopicUpdate[];
 }
 

@@ -125,6 +125,10 @@ async function main() {
   }
 
   const official = await committeeReportSummaries(congress);
+  // Bills that already have an AI summary (made by the updates job) keep their flag.
+  const aiDone = new Set(
+    (await fs.readdir(path.resolve('.cache/ai-bills')).catch(() => [])).map((f) => f.replace(/[.]json$/, '')),
+  );
 
   // Compact index: [id, title, introducedDate, latestActionDate, latestActionText, hasSummary]
   const seen = new Set();
@@ -140,7 +144,7 @@ async function main() {
       b.introducedDate ?? '',
       b.latestAction?.actionDate ?? '',
       action.length > 160 ? action.slice(0, 157) + '…' : action,
-      (latest.has(id) ? 1 : 0) | (official.has(id) ? 2 : 0),
+      (latest.has(id) ? 1 : 0) | (official.has(id) ? 2 : 0) | (aiDone.has(id) ? 4 : 0),
     ]);
   }
   await fs.writeFile(path.join(OUT, 'bills-index.json'), JSON.stringify(index));

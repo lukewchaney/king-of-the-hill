@@ -7,6 +7,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pool } from './committee-reports.mjs';
+import { STYLE_RULES, askJson, geminiAvailable, pickModel } from './gemini.mjs';
 import { FEEDS, TOPICS, billTopics, topicsFor } from './topics.mjs';
 
 const OUT = path.resolve('public/data/updates.json');
@@ -143,10 +144,143 @@ async function main() {
     return { key: t.key, label: t.label, group: t.group, stories: picked, bills: relatedBills };
   });
 
+  // 4. AI summaries: an overview per topic, a sentence per story, and bills that have none.
+  const edition = editionArg() ?? editionFor(new Date());
+  let model = '';
+  if (geminiAvailable()) {
+    model = await pickModel().catch(() => '');
+    await summarizeTopics(topics);
+    await summarizeBills(topics);
+  } else {
+    console.warn('  GEMINI_API_KEY not set: no AI summaries this time');
+  }
+
   await fs.mkdir(path.dirname(OUT), { recursive: true });
-  await fs.writeFile(OUT, JSON.stringify({ generatedAt: new Date().toISOString(), topics }));
+  await fs.writeFile(OUT, JSON.stringify({ generatedAt: new Date().toISOString(), edition, model, topics }));
   const thin = topics.filter((t) => t.stories.length < 5).map((t) => `${t.key}(${t.stories.length})`);
   console.log(`  updates: ${unique.length} stories from ${FEEDS.length} feeds; topics with fewer than 5: ${thin.join(', ') || 'none'}`);
+}
+
+// ---------- editions ----------
+
+/** morning (9 a.m.), afternoon (12 p.m.) or evening (6 p.m.) by the time in Washington. */
+export function editionFor(d) {
+  const hour = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(d));
+  return hour < 11 ? 'morning' : hour < 17 ? 'afternoon' : 'evening';
+}
+
+function editionArg() {
+  const a = process.argv.find((x) => x.startsWith('--edition='));
+  return a ? a.split('=')[1] : null;
+}
+
+// ---------- AI: topics ----------
+
+async function summarizeTopics(topics) {
+  let done = 0;
+  for (const t of topics) {
+    if (!t.stories.length) continue;
+    const list = t.stories
+      .map((s, i) => `${i + 1}. [${s.source}] ${s.title}${s.summary ? ` | ${s.summary}` : ''}`)
+      .join('\n');
+    const prompt = `You write the "${t.label}" section of a daily news briefing for congressional staff.
+Below are today's stories for this topic: outlet, headline and the outlet's short description.
+
+${list}
+
+Return JSON: {"overview": string, "stories": [{"n": number, "summary": string}]}
+- overview: 2-3 sentences on the main developments across these stories.
+- stories: one entry per story (n = its number), each summary ONE sentence (max 30 words) saying what happened.
+${STYLE_RULES}`;
+    try {
+      const out = await askJson(prompt, { maxTokens: 1500 });
+      if (typeof out.overview === 'string') t.overview = out.overview.trim();
+      for (const x of Array.isArray(out.stories) ? out.stories : []) {
+        const s = t.stories[Number(x.n) - 1];
+        if (s && typeof x.summary === 'string' && x.summary.trim()) s.ai = x.summary.trim();
+      }
+      done++;
+    } catch (e) {
+      console.warn(`  AI skipped for ${t.key}: ${e.message}`);
+    }
+  }
+  console.log(`  AI topic summaries: ${done}`);
+}
+
+// ---------- AI: bills without a CRS or official summary ----------
+
+const AI_DIR = path.resolve('public/data/ai');
+const AI_CACHE = path.resolve('.cache/ai-bills');
+const MAX_NEW_BILL_SUMMARIES = Number(process.env.MAX_NEW_BILL_SUMMARIES ?? 30);
+
+async function billText(id) {
+  const key = process.env.CONGRESS_API_KEY;
+  if (!key) return null;
+  const [congress, type, number] = id.split('-');
+  const res = await fetch(`https://api.congress.gov/v3/bill/${congress}/${type}/${number}/text?format=json&api_key=${key}`);
+  if (!res.ok) return null;
+  const versions = (await res.json()).textVersions ?? [];
+  for (const v of versions) {
+    const f = (v.formats ?? []).find((x) => x.type === 'Formatted Text');
+    if (!f) continue;
+    const html = await (await fetch(f.url, { headers: UA })).text();
+    const text = decode(html).slice(0, 30000);
+    if (text.length > 200) return { text, version: v.type ?? '', date: (v.date ?? '').slice(0, 10) };
+  }
+  return null;
+}
+
+async function summarizeBills(topics) {
+  await fs.mkdir(AI_CACHE, { recursive: true });
+  const have = new Set((await fs.readdir(AI_CACHE)).map((f) => f.replace(/\.json$/, '')));
+  const wanted = [];
+  for (const t of topics) for (const b of t.bills) if (!(b.flags & 3) && !have.has(b.id) && !wanted.includes(b.id)) wanted.push(b.id);
+  let made = 0;
+  for (const id of wanted.slice(0, MAX_NEW_BILL_SUMMARIES)) {
+    try {
+      const text = await billText(id);
+      if (!text) continue; // no text published yet: try again next edition
+      const out = await askJson(
+        `Summarize this bill for congressional staff, the way a Congressional Research Service summary would:
+what it does and its main provisions, in 2-4 short paragraphs.
+
+Bill ${id} (${text.version}${text.date ? `, ${text.date}` : ''}):
+${text.text}
+
+Return JSON: {"paragraphs": [string]}
+${STYLE_RULES}`,
+        { maxTokens: 1200 },
+      );
+      const paragraphs = (Array.isArray(out.paragraphs) ? out.paragraphs : []).filter((p) => typeof p === 'string' && p.trim());
+      if (!paragraphs.length) continue;
+      await fs.writeFile(
+        path.join(AI_CACHE, `${id}.json`),
+        JSON.stringify({ id, paragraphs, version: text.version, versionDate: text.date, model: await pickModel(), generated: new Date().toISOString() }),
+      );
+      have.add(id);
+      made++;
+    } catch (e) {
+      console.warn(`  AI bill summary skipped for ${id}: ${e.message}`);
+    }
+  }
+  console.log(`  AI bill summaries: ${made} new, ${have.size} total`);
+  await publishBillSummaries(topics, have);
+}
+
+/** Copies cached AI bill summaries into the site and marks those bills (flag 4). */
+export async function publishBillSummaries(topics, have) {
+  await fs.rm(AI_DIR, { recursive: true, force: true });
+  await fs.mkdir(AI_DIR, { recursive: true });
+  for (const id of have) await fs.copyFile(path.join(AI_CACHE, `${id}.json`), path.join(AI_DIR, `${id}.json`));
+  for (const t of topics) for (const b of t.bills) if (have.has(b.id)) b.flags |= 4;
+  const indexFile = path.resolve('public/data/bills-index.json');
+  try {
+    const rows = JSON.parse(await fs.readFile(indexFile, 'utf8'));
+    for (const r of rows) if (have.has(r[0])) r[5] |= 4;
+    await fs.writeFile(indexFile, JSON.stringify(rows));
+  } catch {
+    /* no bill index yet */
+  }
 }
 
 if (process.argv[1]?.endsWith('fetch-updates.mjs')) {

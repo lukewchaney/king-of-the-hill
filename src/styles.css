@@ -838,3 +838,52 @@ input[type='date'][aria-label='Choose a day'] {
 .topic-bills h3 {
   font-size: 0.95rem;
 }
+
+.edition-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.7rem 0.25rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.edition-horizon {
+  stroke: #1f3a5f;
+}
+@media (prefers-color-scheme: dark) {
+  .edition-horizon {
+    stroke: #c9d3e3;
+  }
+}
+.updates-sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.75rem;
+}
+.updates-sub .notice {
+  margin: 0;
+}
+.tag.ai {
+  background: #ece6fb;
+  color: #4b3a8a;
+}
+@media (prefers-color-scheme: dark) {
+  .tag.ai {
+    background: #2e2848;
+    color: #c9bdf3;
+  }
+}
+.topic-overview {
+  background: var(--surface-2);
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+  margin: 0.5rem 0 0.75rem;
+  font-size: 0.95rem;
+}

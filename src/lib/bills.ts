@@ -112,6 +112,21 @@ export async function loadOfficialSummary(id: string): Promise<OfficialSummary |
   return res.ok ? ((await res.json()) as OfficialSummary) : null;
 }
 
+export interface AiSummary {
+  id: string;
+  paragraphs: string[];
+  version: string; // bill text version it was written from, e.g. "Introduced in House"
+  versionDate: string;
+  model: string;
+  generated: string;
+}
+
+export async function loadAiSummary(id: string): Promise<AiSummary | null> {
+  if (!/^[0-9]+-[a-z]+-[0-9]+$/.test(id)) return null;
+  const res = await fetch(dataUrl(`ai/${id}.json`));
+  return res.ok ? ((await res.json()) as AiSummary) : null;
+}
+
 /** Turns "hr 1234", "H.R.1234", "s. 5" into a bill id suffix like "hr-1234". */
 export function billNumberQuery(q: string): string | null {
   const m = q

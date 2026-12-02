@@ -56,3 +56,15 @@ describe('feeds', () => {
     expect(timeAgo('2026-12-01T10:00:00Z', now)).toBe('yesterday');
   });
 });
+
+describe('editions', () => {
+  it('names the edition by the time in Washington, in standard and daylight time', async () => {
+    // @ts-expect-error plain JS module without types
+    const { editionFor } = await import('../scripts/fetch-updates.mjs');
+    expect(editionFor(new Date('2026-12-02T14:05:00Z'))).toBe('morning'); // 9:05 a.m. EST
+    expect(editionFor(new Date('2026-12-02T17:03:00Z'))).toBe('afternoon'); // 12:03 p.m. EST
+    expect(editionFor(new Date('2026-12-02T23:10:00Z'))).toBe('evening'); // 6:10 p.m. EST
+    expect(editionFor(new Date('2026-07-02T13:05:00Z'))).toBe('morning'); // 9:05 a.m. EDT
+    expect(editionFor(new Date('2026-07-02T22:05:00Z'))).toBe('evening'); // 6:05 p.m. EDT
+  });
+});
