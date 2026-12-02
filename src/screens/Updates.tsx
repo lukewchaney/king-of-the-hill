@@ -138,6 +138,7 @@ export function UpdatesPage() {
           {data && chosen.length > 0 && !picking && <button onClick={() => setPicking(true)}>Choose topics</button>}
         </div>
       </div>
+      <p className="notice small">Updates are generated at 9am EST every day.</p>
       {data === undefined && <p className="muted">Loading…</p>}
       {data === null && <p className="muted">Updates aren't available right now.</p>}
       {showPicker && <TopicPicker topics={data.topics} chosen={chosen} onDone={() => setPicking(false)} />}
