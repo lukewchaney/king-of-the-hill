@@ -135,3 +135,26 @@ describe('import duplicates', () => {
     expect(ann.notes).toBe('new note');
   });
 });
+
+describe('extra emails and phones', () => {
+  it('round-trip through our CSV export', () => {
+    const src = [c({ name: 'Sal R', email: 'a@x.ca', otherEmails: ['b@y.com'], phone: '1', otherPhones: ['2', '3'] })];
+    const rows = parseCsv(contactsToCsv(src));
+    const back = rowsToContacts(rows, guessMapping(rows[0]))[0];
+    expect(back).toMatchObject({ email: 'a@x.ca', otherEmails: ['b@y.com'], phone: '1', otherPhones: ['2', '3'] });
+  });
+
+  it('treat a second email/phone column as an extra one (Outlook style)', () => {
+    const rows = parseCsv('First Name,E-mail Address,E-mail 2 Address,Business Phone,Mobile Phone\nAl,a@x.com,b@x.com,111,222\n');
+    expect(guessMapping(rows[0])).toEqual(['firstName', 'email', 'otherEmails', 'phone', 'otherPhones']);
+    expect(rowsToContacts(rows, guessMapping(rows[0]))[0]).toMatchObject({ otherEmails: ['b@x.com'], otherPhones: ['222'] });
+  });
+
+  it('match duplicates on any shared email and merge all addresses', () => {
+    const existing = [c({ name: 'Sal', email: 'a@x.ca' })];
+    const incoming = [c({ name: 'Sal', email: 'b@y.com', otherEmails: ['A@x.ca'], phone: '555' })];
+    const p = planImport(existing, incoming, 'merge');
+    expect(p.added).toBe(0);
+    expect(p.toSave[0]).toMatchObject({ email: 'a@x.ca', otherEmails: ['b@y.com'], phone: '555' });
+  });
+});

@@ -1,4 +1,4 @@
-import { JOB_LIKELIHOODS, today, type Contact, type Meeting } from './models';
+import { today, type Contact, type JobLikelihood, type Meeting } from './models';
 
 export const COFFEE_GAP_DAYS = 90; // "3+ months"
 
@@ -15,9 +15,9 @@ export interface CoffeeSuggestion {
 }
 
 /** Higher = more likely to lead to a job. Blank sits between Unlikely and Unsure. */
+const RANK: Record<JobLikelihood, number> = { No: 0, Unlikely: 1, Unsure: 2, Likely: 3, Yes: 4 };
 function likelihoodRank(c: Contact): number {
-  if (!c.jobLikelihood) return 1.5;
-  return JOB_LIKELIHOODS.indexOf(c.jobLikelihood);
+  return c.jobLikelihood ? RANK[c.jobLikelihood] : 1.5;
 }
 
 /**

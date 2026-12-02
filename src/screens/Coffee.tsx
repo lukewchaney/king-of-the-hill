@@ -81,7 +81,11 @@ export function CoffeeHome() {
                 <div className="muted small">
                   {[c.title, c.company].filter(Boolean).join(', ')}
                   {(c.title || c.company) && ' · '}
-                  {daysSince === null ? 'No coffee yet' : `Last coffee ${Math.floor(daysSince / 30)} months ago`}
+                  {daysSince === null
+                    ? c.hadCoffee
+                      ? 'Had coffee, date unknown'
+                      : 'No coffee yet'
+                    : `Last coffee ${Math.floor(daysSince / 30)} months ago`}
                   {settings.jobSearchMode && c.jobLikelihood && ` · Job: ${c.jobLikelihood}`}
                 </div>
               </div>

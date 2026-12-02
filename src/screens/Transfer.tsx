@@ -118,6 +118,8 @@ const MAPPABLE: FieldTarget[] = [
   'company',
   'email',
   'phone',
+  'otherEmails',
+  'otherPhones',
   'type',
   'reachedOut',
   'hadCoffee',

@@ -7,6 +7,7 @@ export const CONTACT_TYPES = [
   'Military',
   'Media',
   'Think tank',
+  'Other',
 ] as const;
 export type ContactType = (typeof CONTACT_TYPES)[number];
 
@@ -20,6 +21,10 @@ export interface Contact {
   company: string;
   email: string;
   phone: string;
+  /** Additional email addresses beyond the main one. */
+  otherEmails: string[];
+  /** Additional phone numbers beyond the main one. */
+  otherPhones: string[];
   type: ContactType | '';
   reachedOut: boolean;
   hadCoffee: boolean;
@@ -87,6 +92,8 @@ export function blankContact(): Contact {
     company: '',
     email: '',
     phone: '',
+    otherEmails: [],
+    otherPhones: [],
     type: '',
     reachedOut: false,
     hadCoffee: false,
@@ -104,6 +111,13 @@ export function sanitizeContact(x: Partial<Contact>): Contact {
   const c = blankContact();
   const str = (v: unknown, max = 5000) => (typeof v === 'string' ? v.slice(0, max) : '');
   const date = (v: unknown) => (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : '');
+  const list = (v: unknown, max: number) =>
+    Array.isArray(v)
+      ? v
+          .filter((s): s is string => typeof s === 'string' && s.trim() !== '')
+          .map((s) => s.trim().slice(0, max))
+          .slice(0, 20)
+      : [];
   return {
     id: typeof x.id === 'string' && x.id ? x.id : c.id,
     name: str(x.name, 200),
@@ -111,6 +125,8 @@ export function sanitizeContact(x: Partial<Contact>): Contact {
     company: str(x.company, 200),
     email: str(x.email, 320),
     phone: str(x.phone, 50),
+    otherEmails: list(x.otherEmails, 320),
+    otherPhones: list(x.otherPhones, 50),
     type: (CONTACT_TYPES as readonly string[]).includes(x.type as string) ? (x.type as ContactType) : '',
     reachedOut: x.reachedOut === true,
     hadCoffee: x.hadCoffee === true,

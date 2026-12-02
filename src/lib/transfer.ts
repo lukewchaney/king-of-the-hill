@@ -55,6 +55,8 @@ export const CSV_COLUMNS = [
   'Company',
   'Email',
   'Phone',
+  'Other emails',
+  'Other phones',
   'Type',
   'Reached out',
   'Had coffee',
@@ -74,6 +76,8 @@ export function contactsToCsv(contacts: Contact[]): string {
         c.company,
         c.email,
         c.phone,
+        c.otherEmails.join('; '),
+        c.otherPhones.join('; '),
         c.type,
         yn(c.reachedOut),
         yn(c.hadCoffee),
@@ -103,7 +107,9 @@ export function contactsToVcf(contacts: Contact[]): string {
       if (c.company) lines.push(`ORG:${vEsc(c.company)}`);
       if (c.title) lines.push(`TITLE:${vEsc(c.title)}`);
       if (c.email) lines.push(`EMAIL;TYPE=INTERNET:${vEsc(c.email)}`);
+      for (const e of c.otherEmails) lines.push(`EMAIL;TYPE=INTERNET:${vEsc(e)}`);
       if (c.phone) lines.push(`TEL:${vEsc(c.phone)}`);
+      for (const t of c.otherPhones) lines.push(`TEL:${vEsc(t)}`);
       if (c.notes) lines.push(`NOTE:${vEsc(c.notes)}`);
       lines.push('END:VCARD');
       return lines.join('\r\n');
@@ -121,6 +127,8 @@ export type FieldTarget =
   | 'company'
   | 'email'
   | 'phone'
+  | 'otherEmails'
+  | 'otherPhones'
   | 'type'
   | 'reachedOut'
   | 'hadCoffee'
@@ -138,6 +146,8 @@ export const FIELD_LABELS: Record<FieldTarget, string> = {
   company: 'Company',
   email: 'Email',
   phone: 'Phone',
+  otherEmails: 'Other emails',
+  otherPhones: 'Other phones',
   type: 'Type',
   reachedOut: 'Reached out',
   hadCoffee: 'Had coffee',
@@ -154,6 +164,8 @@ const GUESSES: [RegExp, FieldTarget][] = [
   [/^(last ?name|surname|family ?name)$/i, 'lastName'],
   [/^(title|job ?title|position|role)$/i, 'title'],
   [/^(company|organi[sz]ation( 1 - name)?|employer|office)$/i, 'company'],
+  [/^(other ?e-?mails?|e-?mail ?[2-9].*|e-?mail [2-9] - value)$/i, 'otherEmails'],
+  [/^(other ?phones?|phone ?[2-9].*|phone [2-9] - value)$/i, 'otherPhones'],
   [/^(e-?mail( ?address)?|e-?mail 1 - value|primary e-?mail)$/i, 'email'],
   [/^(phone|mobile( ?phone)?|business ?phone|phone( 1 - value)?|primary ?phone|telephone)$/i, 'phone'],
   [/^(type|category|contact ?type)$/i, 'type'],
@@ -168,10 +180,16 @@ const GUESSES: [RegExp, FieldTarget][] = [
 export function guessMapping(headers: string[]): FieldTarget[] {
   const used = new Set<FieldTarget>();
   return headers.map((h) => {
-    const hit = GUESSES.find(([re, t]) => re.test(h.trim()) && !used.has(t));
+    const hit = GUESSES.find(([re]) => re.test(h.trim()));
     if (hit) {
-      used.add(hit[1]);
-      return hit[1];
+      let t = hit[1];
+      // A second email/phone column (e.g. "Mobile Phone" after "Business Phone") becomes an extra one.
+      if (used.has(t) && t === 'email') t = 'otherEmails';
+      if (used.has(t) && t === 'phone') t = 'otherPhones';
+      if (!used.has(t) || t === 'otherEmails' || t === 'otherPhones' || t === 'toNotes') {
+        used.add(t);
+        return t;
+      }
     }
     return h.trim() ? 'toNotes' : 'skip';
   });
@@ -233,6 +251,10 @@ export function rowsToContacts(rows: string[][], mapping: FieldTarget[]): Contac
         case 'lastCoffee':
           c.lastCoffee = parseDate(v);
           break;
+        case 'otherEmails':
+        case 'otherPhones':
+          c[target].push(...v.split(/[;\n]+/).map((x) => x.trim()).filter(Boolean));
+          break;
         case 'toNotes':
           extra.push(`${headers[i]}: ${v}`);
           break;
@@ -243,6 +265,9 @@ export function rowsToContacts(rows: string[][], mapping: FieldTarget[]): Contac
       }
     });
     if (!c.name) c.name = [first, last].filter(Boolean).join(' ');
+    // An extra email/phone with no main one becomes the main one.
+    if (!c.email && c.otherEmails.length) c.email = c.otherEmails.shift()!;
+    if (!c.phone && c.otherPhones.length) c.phone = c.otherPhones.shift()!;
     if (extra.length) c.notes = [c.notes, ...extra].filter(Boolean).join('\n');
     if (c.lastCoffee) c.hadCoffee = true;
     if (c.name || c.email || c.company) out.push(sanitizeContact(c));
@@ -256,9 +281,13 @@ export type DuplicateMode = 'skip' | 'merge' | 'replace';
 
 const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, ' ');
 
-/** Same email, or (when either has no email) same name and company. */
+const emailsOf = (c: Contact) => [c.email, ...c.otherEmails].map(norm).filter(Boolean);
+
+/** Any email in common, or (when either has no email) same name and company. */
 export function isSameContact(a: Contact, b: Contact): boolean {
-  if (a.email && b.email) return norm(a.email) === norm(b.email);
+  const ea = emailsOf(a);
+  const eb = emailsOf(b);
+  if (ea.length && eb.length) return ea.some((e) => eb.includes(e));
   return !!norm(a.name) && norm(a.name) === norm(b.name) && norm(a.company) === norm(b.company);
 }
 
@@ -267,6 +296,15 @@ export function mergeContacts(existing: Contact, incoming: Contact): Contact {
   for (const k of ['name', 'title', 'company', 'email', 'phone', 'type', 'jobLikelihood'] as const) {
     if (!m[k] && incoming[k]) (m as unknown as Record<string, unknown>)[k] = incoming[k];
   }
+  // Keep every distinct email and phone number.
+  const add = (list: string[], main: string, values: string[]) => {
+    const seen = new Set([main, ...list].map(norm));
+    for (const v of values) if (v && !seen.has(norm(v))) (list.push(v), seen.add(norm(v)));
+  };
+  m.otherEmails = [...existing.otherEmails];
+  add(m.otherEmails, m.email, [incoming.email, ...incoming.otherEmails]);
+  m.otherPhones = [...existing.otherPhones];
+  add(m.otherPhones, m.phone, [incoming.phone, ...incoming.otherPhones]);
   m.reachedOut = existing.reachedOut || incoming.reachedOut;
   m.hadCoffee = existing.hadCoffee || incoming.hadCoffee;
   if (incoming.lastCoffee > m.lastCoffee) m.lastCoffee = incoming.lastCoffee;

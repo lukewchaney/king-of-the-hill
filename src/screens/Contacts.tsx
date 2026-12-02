@@ -18,7 +18,9 @@ const SHOW_LABELS: Record<Show, string> = {
 
 function matches(c: Contact, q: string): boolean {
   if (!q) return true;
-  const hay = [c.name, c.title, c.company, c.email, c.phone, c.type, c.notes, c.jobLikelihood].join('\n').toLowerCase();
+  const hay = [c.name, c.title, c.company, c.email, c.phone, ...c.otherEmails, ...c.otherPhones, c.type, c.notes, c.jobLikelihood]
+    .join('\n')
+    .toLowerCase();
   return q
     .toLowerCase()
     .split(/\s+/)
@@ -124,6 +126,43 @@ export function ContactsList() {
   );
 }
 
+/** Additional emails or phone numbers under the main one. */
+function ExtraValues({
+  label,
+  type,
+  values,
+  onChange,
+}: {
+  label: string;
+  type: 'email' | 'tel';
+  values: string[];
+  onChange: (v: string[]) => void;
+}) {
+  return (
+    <div className="extra-values">
+      {values.map((v, i) => (
+        <span className="extra-row" key={i}>
+          <input
+            type={type}
+            value={v}
+            aria-label={`Other ${label} ${i + 1}`}
+            autoFocus={v === '' && i === values.length - 1}
+            onChange={(e) => onChange(values.map((x, j) => (j === i ? e.target.value : x)))}
+          />
+          <button type="button" className="small" onClick={() => onChange(values.filter((_, j) => j !== i))}>
+            Remove
+          </button>
+        </span>
+      ))}
+      {values.length < 20 && (
+        <button type="button" className="link small" onClick={() => onChange([...values, ''])}>
+          + Add another {label}
+        </button>
+      )}
+    </div>
+  );
+}
+
 export function ContactEdit({ id }: { id: string | null }) {
   const { contacts, meetings } = useVault();
   const existing = id ? contacts.find((c) => c.id === id) : undefined;
@@ -166,12 +205,18 @@ export function ContactEdit({ id }: { id: string | null }) {
         <Field label="Company / office">
           <input value={c.company} onChange={(e) => upd('company', e.target.value)} />
         </Field>
-        <Field label="Email">
-          <input type="email" value={c.email} onChange={(e) => upd('email', e.target.value)} />
-        </Field>
-        <Field label="Phone">
-          <input type="tel" value={c.phone} onChange={(e) => upd('phone', e.target.value)} />
-        </Field>
+        <div className="field-group">
+          <Field label="Email">
+            <input type="email" value={c.email} onChange={(e) => upd('email', e.target.value)} />
+          </Field>
+          <ExtraValues label="email" type="email" values={c.otherEmails} onChange={(v) => upd('otherEmails', v)} />
+        </div>
+        <div className="field-group">
+          <Field label="Phone">
+            <input type="tel" value={c.phone} onChange={(e) => upd('phone', e.target.value)} />
+          </Field>
+          <ExtraValues label="phone" type="tel" values={c.otherPhones} onChange={(v) => upd('otherPhones', v)} />
+        </div>
         <Field label="Type">
           <select value={c.type} onChange={(e) => upd('type', e.target.value as Contact['type'])}>
             <option value="">-</option>
