@@ -5,12 +5,12 @@ import { go, useRoute } from './router';
 import { RecoveryCodeScreen, ResetPassword, SignIn, Unlock } from './screens/Auth';
 import { BillDetail, BillsList } from './screens/Bills';
 import { CoffeeHome, MeetingEdit } from './screens/Coffee';
-import { ComingSoon } from './screens/ComingSoon';
 import { FloorPage } from './screens/Floor';
 import { JobsPage } from './screens/Jobs';
 import { ContactEdit, ContactsList } from './screens/Contacts';
 import { Privacy } from './screens/Privacy';
 import { SettingsPage } from './screens/Settings';
+import { UpdatesPage } from './screens/Updates';
 
 const TABS = [
   ['updates', 'Updates'],
@@ -87,7 +87,7 @@ function BackupReminder() {
 function Shell({ route }: { route: string[] }) {
   const { settings, demo } = useVault();
   useAutoLock(settings.autoLockMinutes);
-  const [page = 'contacts', sub] = route;
+  const [page = 'updates', sub] = route;
 
   let content;
   if (page === 'contacts') content = sub ? <ContactEdit key={sub} id={sub === 'new' ? null : sub} /> : <ContactsList />;
@@ -96,13 +96,13 @@ function Shell({ route }: { route: string[] }) {
   else if (page === 'bills') content = sub ? <BillDetail key={sub} id={sub} /> : <BillsList />;
   else if (page === 'floor') content = <FloorPage />;
   else if (page === 'jobs') content = <JobsPage />;
-  else if (['updates'].includes(page)) content = <ComingSoon page={page} />;
+  else if (page === 'updates') content = <UpdatesPage />;
   else content = <ContactsList />;
 
   return (
     <div className="shell">
       <header className="topbar">
-        <a className="brand" href="#/contacts">
+        <a className="brand" href="#/updates">
           <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width={28} height={28} />
           <span>King of the Hill</span>
         </a>

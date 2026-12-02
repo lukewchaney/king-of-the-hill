@@ -61,6 +61,8 @@ export interface Settings {
   autoLockMinutes: number;
   /** Jobs page party preference: '' = no preference */
   jobsMode: '' | 'R' | 'D';
+  /** Updates tab: topic keys the user follows */
+  topics: string[];
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -69,6 +71,7 @@ export const DEFAULT_SETTINGS: Settings = {
   lastBackupAt: '',
   autoLockMinutes: 0,
   jobsMode: '',
+  topics: [],
 };
 
 export function newId(): string {
