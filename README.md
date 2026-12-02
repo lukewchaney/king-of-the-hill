@@ -8,17 +8,20 @@ Live site (after setup): https://lukewchaney.github.io/king-of-the-hill/
 
 ## Status
 
+All six tabs are built and live. Details, decisions and next steps: `docs/PROGRESS.md`.
+Saving a work session: `SAVE_PROTOCOL.md`.
+
 | Feature | State |
 |---|---|
 | Accounts (sign up, sign in, stay signed in, forgot password, delete account) | Built |
 | End-to-end encryption of all saved data, recovery code | Built |
-| Contacts tracker (create, grid view, search incl. notes, sort/filter) | Built |
-| Coffee tracker (schedule, suggestions after 3+ months, ignore, job search mode) | Built |
-| Backup / transfer (encrypted backup, CSV, .vcf, CSV import with column matching and duplicates) | Built |
-| Updates (daily news + bill summaries) | Planned |
-| Floor (C-SPAN, daily summaries) | Planned |
-| Bills (congress.gov browser, "summarize this") | Planned |
-| Jobs board | Planned |
+| Contacts tracker (extra emails/phones, search incl. notes, sorts and filters) | Built |
+| Coffee tracker (schedule, 3+ month suggestions, ignore, job search mode) | Built |
+| Backup / transfer (encrypted backup, CSV, .vcf; CSV import with column matching and duplicates) | Built |
+| Updates (3 editions a day, 9am / 12pm / 6pm ET, AI summaries) | Built |
+| Floor (C-SPAN links, House floor log, Senate status, Daily Digest by day) | Built |
+| Bills (all bills, CRS / committee-report / AI summaries) | Built |
+| Jobs (Senate bulletin, USAJobs, party modes, resume banks) | Built |
 
 ## How data is stored
 
@@ -73,3 +76,15 @@ npm run dev                  # http://localhost:5173/king-of-the-hill/
 npm test                     # unit tests (encryption, CSV, coffee suggestions, duplicates)
 npm run build
 ```
+
+Data jobs (need the keys in `.env.local`, which git ignores):
+
+```sh
+node --env-file=.env.local scripts/fetch-bills.mjs     # bills, CRS + committee-report summaries (~15 min)
+node --env-file=.env.local scripts/fetch-floor.mjs     # floor activity + Daily Digests
+node --env-file=.env.local scripts/fetch-jobs.mjs      # Senate bulletin + USAJobs
+node --env-file=.env.local scripts/fetch-updates.mjs   # an Updates edition with AI summaries
+```
+
+If the computer has a system-wide `GEMINI_API_KEY` for another project, it wins over `.env.local`;
+run with `env -u GEMINI_API_KEY node --env-file=.env.local ...` so this project's key is used.

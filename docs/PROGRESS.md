@@ -1,0 +1,67 @@
+# King of the Hill: progress
+
+Live site: https://lukewchaney.github.io/king-of-the-hill/
+Repo: https://github.com/lukewchaney/king-of-the-hill (public)
+How to save a session: see `SAVE_PROTOCOL.md`.
+
+## Current state (2026-12-02)
+
+All six tabs from the original plan are built and live.
+
+| Tab | What it does | Data source / schedule |
+|---|---|---|
+| Updates (home) | Pick topics (28: policy areas, conflicts, 8 world regions). Morning / afternoon / evening editions with an AI overview per topic, a one-line AI summary per story, related bills. Edition badge top right (sunrise / sun / moon icons). | ~50 outlet RSS feeds, sorted by keywords (`scripts/topics.mjs`). Editions at 9am, 12pm, 6pm ET. AI: Gemini free tier. |
+| Floor | C-SPAN / C-SPAN2 live links, House + Senate status, today's House topics and full floor log, "This day in Congress" (Daily Digest, any day back to Jan 2025) with C-SPAN video links. | House Clerk floor XML, senate.gov, GovInfo Congressional Record. Every 30 min on weekdays. |
+| Bills | All ~20k bills of the 119th Congress; search (title, "HR 1234" or a bare number), filters (chamber, type, became law, summary type), CRS / Official (committee report "Purpose and Summary") / AI summaries. | congress.gov API + GovInfo. Full refresh daily 5:30am ET. AI summaries for bills in the news without one. |
+| Jobs | Senate Employment Bulletin (all listings, party detected) + USAJobs DC roles; No preference / Republican / Democrat modes; role filters; resume banks and job board links. | Senate bulletin sitemap + listing pages, USAJobs API. Every 30 min on weekdays. |
+| Contacts | Encrypted contact cards (extra emails/phones, Other type), search incl. notes, sorts incl. likelihood of job. CSV / vCard / encrypted backup export, CSV / backup import with column matching and duplicate merge. | User data, end-to-end encrypted in Supabase. |
+| Coffee | Schedule coffees, suggestions after 3+ months, ignore, job search mode. | User data (encrypted). |
+
+Accounts: Supabase email + password. The real password never leaves the device (PBKDF2 then HKDF into
+an auth password + a key-wrapping key); all user data is AES-GCM encrypted in the browser; recovery
+code for forgotten passwords. Settings (topics, job mode, etc.) are encrypted too.
+
+Infrastructure (all free): GitHub Pages (site), GitHub Actions (data jobs, `.github/workflows/deploy.yml`),
+Supabase free tier (auth + encrypted data), Gemini free tier (summaries), congress.gov / GovInfo / USAJobs
+keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
+
+## Waiting on the user
+- **Sign-up emails for other people:** Supabase's built-in sender only emails project team members.
+  Gmail SMTP with an app password was blocked by Google ("couldn't verify it's you"); Brevo asks for a
+  postal address. Options: turn off "Confirm email" (then no password-reset emails), retry the Gmail app
+  password later from a usual device, or Brevo with a P.O. box.
+- Optional: rewrite the first 2 commits to remove the personal email from history.
+- Optional: list of organizations (think tanks, firms) to add to Jobs.
+
+## Next steps (ideas)
+- Watch the first AI editions in production (quality, free-tier limits); adjust prompts if needed.
+- If email stays off: adjust the "Forgot password" link to explain resets need the recovery code.
+- House Member/committee jobs (only a weekly emailed PDF today) and the newer House career site.
+- Smarter topic sorting with Gemini (keyword sorting occasionally misfiles stories).
+
+## Decisions made by the user
+- Free everything; Supabase + GitHub Pages; end-to-end encryption with recovery code; import/export.
+- Repo made public (needed for free Pages; no secrets in it).
+- Project email (lukeprojectinquiries@gmail.com) for USAJobs instead of the personal one.
+- Contact types: Government, Foreign government, Private, Military, Media, Think tank, Other.
+  Job likelihood: No, Unlikely, Unsure, Likely, Yes ("unknown" maps to Unsure).
+- Updates: 3 editions (9am, 12pm, 6pm ET), AI summaries on every edition, no Refresh button.
+  Edition icons: Style A (filled color), stars the same blue as the moon.
+- App icon: the Capitol, central section only, navy gradient.
+
+## Log
+
+### 2026-12-02
+- Project started from the user's plan PDF. Built accounts + encryption, Contacts, Coffee, import/export,
+  privacy policy draft, PWA, GitHub Pages deploy, Supabase setup (with the user).
+- Capitol app icon (several rounds from a reference photo).
+- Bills tab: daily job for all bills + CRS summaries; bare-number search; committee-report "Official"
+  summaries (~800 bills); summary-type tags and filter.
+- Floor tab: House floor log, Senate status, Daily Digest by day, C-SPAN links; data kept between runs,
+  floor refresh every 30 min.
+- Jobs tab: Senate bulletin + USAJobs, party modes, resume banks box.
+- Updates tab: topics, news feeds, related bills; then 3 daily editions with Gemini AI summaries
+  (flash-lite model; full flash models were overloaded) and edition badge icons.
+- User imported 147 contacts converted from their spreadsheet.
+- Supabase custom SMTP attempt (Gmail) blocked by Google sign-in verification; email confirmation still
+  limited to team members.
