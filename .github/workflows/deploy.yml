@@ -5,8 +5,12 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    # Every morning at 5:30 a.m. Eastern (10:30 UTC): refresh bill data.
+    # Every morning at 5:30 a.m. Eastern (10:30 UTC): full refresh of bill data.
     - cron: '30 10 * * *'
+    # Weekdays while Congress may be in session (about 8 a.m. to midnight Eastern):
+    # refresh floor activity every 30 minutes.
+    - cron: '15,45 13-23 * * 1-5'
+    - cron: '15,45 0-4 * * 2-6'
 
 permissions:
   contents: read
@@ -15,7 +19,8 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  # Queue instead of cancelling, so a floor refresh never kills the long morning run.
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -28,13 +33,31 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
-      - name: Restore committee-report cache
-        uses: actions/cache@v4
+
+      # Bill, summary and floor data from the last full run (so most runs take ~2 minutes).
+      - name: Restore saved data
+        id: data
+        uses: actions/cache/restore@v4
         with:
-          path: .cache
-          key: committee-reports-${{ github.run_id }}
-          restore-keys: committee-reports-
+          path: |
+            public/data
+            .cache
+          key: site-data-${{ github.run_id }}
+          restore-keys: site-data-
+
+      - name: Decide what to refresh
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] \
+             || [ "${{ github.event.schedule }}" = "30 10 * * *" ] \
+             || [ -z "${{ steps.data.outputs.cache-matched-key }}" ]; then
+            echo "full=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "full=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Fetch bills and summaries from congress.gov
+        if: steps.mode.outputs.full == 'true'
         run: node scripts/fetch-bills.mjs
         timeout-minutes: 60
         # If congress.gov is down, still publish the rest of the site.
@@ -42,6 +65,23 @@ jobs:
         env:
           # Settings -> Secrets and variables -> Actions -> Secrets. Never put in the website.
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_DOT_GOV_API_KEY }}
+
+      - name: Fetch floor activity and Daily Digests
+        run: node scripts/fetch-floor.mjs
+        timeout-minutes: 40
+        continue-on-error: true
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_DOT_GOV_API_KEY }}
+
+      - name: Save data for the next runs
+        if: steps.mode.outputs.full == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            public/data
+            .cache
+          key: site-data-${{ github.run_id }}
+
       - run: npm run build
         env:
           # Set these under Settings -> Secrets and variables -> Actions -> Variables.

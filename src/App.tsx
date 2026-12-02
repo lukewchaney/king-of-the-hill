@@ -6,6 +6,7 @@ import { RecoveryCodeScreen, ResetPassword, SignIn, Unlock } from './screens/Aut
 import { BillDetail, BillsList } from './screens/Bills';
 import { CoffeeHome, MeetingEdit } from './screens/Coffee';
 import { ComingSoon } from './screens/ComingSoon';
+import { FloorPage } from './screens/Floor';
 import { ContactEdit, ContactsList } from './screens/Contacts';
 import { Privacy } from './screens/Privacy';
 import { SettingsPage } from './screens/Settings';
@@ -92,7 +93,8 @@ function Shell({ route }: { route: string[] }) {
   else if (page === 'coffee') content = sub ? <MeetingEdit key={sub} id={sub === 'new' ? null : sub} /> : <CoffeeHome />;
   else if (page === 'settings') content = <SettingsPage />;
   else if (page === 'bills') content = sub ? <BillDetail key={sub} id={sub} /> : <BillsList />;
-  else if (['updates', 'floor', 'jobs'].includes(page)) content = <ComingSoon page={page} />;
+  else if (page === 'floor') content = <FloorPage />;
+  else if (['updates', 'jobs'].includes(page)) content = <ComingSoon page={page} />;
   else content = <ContactsList />;
 
   return (
