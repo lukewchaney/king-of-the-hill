@@ -76,6 +76,10 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
   saved in the encrypted settings (backupDismissedAt), so it survives reloads and other devices.
 - Colour + font samples artifact for the user: https://claude.ai/artifact/WVvr2SdgMS4eSfKSrwmygV -> user picked Capitol marble + font 3 (Source Serif 4 headings, Source Sans 3 text), applied: fonts bundled via
   @fontsource-variable (no Google requests); theme-color #2c3e57. First light run: 69 AI bill summaries in 8 min (26 -> 95).
+- Local AI summaries for the backlog BUILT (scripts/local-summaries.mjs, runbook docs/LOCAL_SUMMARIES.md, skill
+  koth-local-summaries): Ollama qwen3:14b writes + double-checks (numbers in text, rule checks, model re-check, one
+  rewrite) and posts via data/local-ai-bills (merged into the cache by scripts/merge-local-summaries.mjs in every run).
+  20-bill test: 18 posted, 2 held back, ~8 s/bill -> ~30 h for the backlog. Waiting for the user to say start.
 
 ### 2026-12-02 (late evening)
 - Explained mobile install (Safari Share -> Add to Home Screen; Android Chrome -> Install app).

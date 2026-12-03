@@ -79,6 +79,13 @@ jobs:
             echo "updates=false" >> "$GITHUB_OUTPUT"
           fi
 
+      # AI bill summaries written on the user's PC (scripts/local-summaries.mjs, docs/LOCAL_SUMMARIES.md):
+      # copied into the cache before the bill/Updates/backlog steps, which publish them.
+      - name: Merge locally written AI summaries
+        id: local
+        run: node scripts/merge-local-summaries.mjs
+        continue-on-error: true
+
       - name: Fetch bills and summaries from congress.gov
         if: steps.mode.outputs.full == 'true'
         run: node scripts/fetch-bills.mjs
@@ -136,6 +143,7 @@ jobs:
           || (steps.floor.outputs.digests_added != '' && steps.floor.outputs.digests_added != '0')
           || (steps.jobs.outputs.jobs_added != '' && steps.jobs.outputs.jobs_added != '0')
           || (steps.backfill.outputs.made != '' && steps.backfill.outputs.made != '0')
+          || (steps.local.outputs.added != '' && steps.local.outputs.added != '0')
         uses: actions/cache/save@v4
         with:
           path: |

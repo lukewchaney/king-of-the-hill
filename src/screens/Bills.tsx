@@ -233,7 +233,8 @@ export function BillDetail({ id }: { id: string }) {
           {summaries && summaries !== 'loading' && summaries.ai && !summaries.crs && !summaries.official && (
             <article className="panel summary">
               <p className="muted small">
-                <span className="tag ai">AI summary</span> Written by AI from the bill text
+                <span className="tag ai">AI summary</span> Written by AI
+                {summaries.ai.model && ` (${summaries.ai.model.replace(/^gemini/i, 'Gemini').replace(/^qwen3:14b/i, 'Qwen3 14B')})`} from the bill text
                 {summaries.ai.version && ` (${summaries.ai.version}${summaries.ai.versionDate ? `, ${formatDate(summaries.ai.versionDate)}` : ''})`}. It
                 can contain mistakes; check the full text before relying on it.
               </p>
