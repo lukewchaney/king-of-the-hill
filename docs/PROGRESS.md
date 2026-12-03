@@ -4,7 +4,7 @@ Live site: https://lukewchaney.github.io/king-of-the-hill/
 Repo: https://github.com/lukewchaney/king-of-the-hill (public)
 How to save a session: see `SAVE_PROTOCOL.md`.
 
-## Current state (2026-12-02)
+## Current state (2026-12-03)
 
 All six tabs from the original plan are built and live.
 
@@ -12,7 +12,7 @@ All six tabs from the original plan are built and live.
 |---|---|---|
 | Updates (home) | Pick topics (28: policy areas, conflicts, 8 world regions). Morning / afternoon / evening editions with an AI overview per topic, a one-line AI summary per story, related bills. Edition badge right under the "Updates" heading (sunrise / sun / moon icons); if the data has no edition, the app works it out from the update time. | ~50 outlet RSS feeds, sorted by keywords (`scripts/topics.mjs`). Editions at 9am, 12pm, 6pm ET. AI: Gemini free tier. |
 | Floor | C-SPAN / C-SPAN2 live links, House + Senate status, today's House topics and full floor log, "This day in Congress" (Daily Digest, any day back to Jan 2025) with C-SPAN video links. | House Clerk floor XML, senate.gov, GovInfo Congressional Record. Every 30 min on weekdays. |
-| Bills | All ~20k bills of the 119th Congress; search (title, "HR 1234" or a bare number), filters (chamber, type, became law, summary type), CRS / Official (committee report "Purpose and Summary") / AI summaries. | congress.gov API + GovInfo. Full refresh daily 5:30am ET. AI summaries for bills in the news without one. |
+| Bills | All ~20k bills of the 119th Congress; search (title, "HR 1234" or a bare number), filters (chamber, type, became law, summary type), CRS / Official (committee report "Purpose and Summary") / AI summaries. | congress.gov API + GovInfo. Full refresh with each edition run. AI summaries for EVERY bill without one (Gemini backlog in every run; local qwen3:14b job for the big backlog, see docs/LOCAL_SUMMARIES.md). Bill page names the AI model. |
 | Jobs | Senate Employment Bulletin (all listings, party detected) + USAJobs DC roles; No preference / Republican / Democrat modes; role filters; resume banks and job board links. | Senate bulletin sitemap + listing pages, USAJobs API. Every 30 min on weekdays. |
 | Contacts | Encrypted contact cards (extra emails/phones, Other type), search incl. notes, sorts incl. likelihood of job. CSV / vCard / encrypted backup export, CSV / backup import with column matching and duplicate merge. | User data, end-to-end encrypted in Supabase. |
 | Coffee | Schedule coffees, suggestions after 3+ months, ignore, job search mode. | User data (encrypted). |
@@ -21,11 +21,24 @@ Accounts: Supabase email + password. The real password never leaves the device (
 an auth password + a key-wrapping key); all user data is AES-GCM encrypted in the browser; recovery
 code for forgotten passwords. Settings (topics, job mode, etc.) are encrypted too.
 
+Runs: GitHub's own cron schedules never fire for this repo. cron-job.org starts the workflow through the API
+(workflow_dispatch, fine-grained token for this repo only, expires 2027-12-03): editions at 9am / 12pm / 6pm ET
+(body `{"ref":"main"}`), optional hourly light runs (body `{"ref":"main","inputs":{"mode":"light"}}`: floor + jobs +
+8 min of AI bill backlog, no edition).
+
+Look: Capitol marble colours (slate blue, brass, cool grey) + Source Serif 4 headings / Source Sans 3 text, fonts
+bundled (no Google requests). Back returns to the previous screen at the same scroll spot. Backup reminder every
+3 months, Dismiss saved in settings.
+
 Infrastructure (all free): GitHub Pages (site), GitHub Actions (data jobs, `.github/workflows/deploy.yml`),
 Supabase free tier (auth + encrypted data), Gemini free tier (summaries), congress.gov / GovInfo / USAJobs
 keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Waiting on the user
+- **Hourly light run in cron-job.org** (copy the edition job; schedule :30 past every hour; body
+  `{"ref":"main","inputs":{"mode":"light"}}`). Also makes the Floor tab refresh more than 3 times a day.
+- **Say "start the local summaries"** when the PC is free for a long stretch (~30 h for ~13,500 bills;
+  ComfyUI closed, PC awake). Skill `koth-local-summaries`, runbook `docs/LOCAL_SUMMARIES.md`.
 - **Sign-up emails for other people:** Supabase's built-in sender only emails project team members.
   Gmail SMTP with an app password was blocked by Google ("couldn't verify it's you"); Brevo asks for a
   postal address. Options: turn off "Confirm email" (then no password-reset emails), retry the Gmail app
@@ -34,10 +47,8 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 - Optional: list of organizations (think tanks, firms) to add to Jobs.
 
 ## Next steps (ideas)
-- **CHECK FIRST (2026-12-03):** did the 9am ET edition run on schedule? As of 2026-12-02 10pm ET GitHub had
-  run NO scheduled jobs at all (0 `schedule` runs; every run so far was a push). Likely new-repo delay.
-  If still none: investigate (e.g. re-save the workflow, check Actions settings), or rely on manual
-  "Run workflow". The 6pm 12-02 edition never ran because the 3-edition schedule was pushed at 6:24pm.
+- After the first full day of light runs: count AI-summary bills on the live site and give the user a finish date.
+- After a local summaries run: spot-check posted summaries, report counts (runbook "After a run").
 - Watch the first AI editions in production (quality, free-tier limits); adjust prompts if needed.
 - If email stays off: adjust the "Forgot password" link to explain resets need the recovery code.
 - House Member/committee jobs (only a weekly emailed PDF today) and the newer House career site.
@@ -52,6 +63,9 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 - Updates: 3 editions (9am, 12pm, 6pm ET), AI summaries on every edition, no Refresh button.
   Edition icons: Style A (filled color), stars the same blue as the moon.
 - App icon: the Capitol, central section only, navy gradient.
+- 2026-12-03: every bill should have a summary (official, CRS, or AI); local model allowed for the backlog with a
+  double check before posting. Look: Capitol marble + font 3 (Source Serif 4 / Source Sans 3). Backup reminder
+  every 3 months, gone until Dismiss is clicked. Schedule stays 9 / 12 / 6.
 
 ## Log
 

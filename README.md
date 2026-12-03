@@ -20,7 +20,7 @@ Saving a work session: `SAVE_PROTOCOL.md`.
 | Backup / transfer (encrypted backup, CSV, .vcf; CSV import with column matching and duplicates) | Built |
 | Updates (3 editions a day, 9am / 12pm / 6pm ET, AI summaries) | Built |
 | Floor (C-SPAN links, House floor log, Senate status, Daily Digest by day) | Built |
-| Bills (all bills, CRS / committee-report / AI summaries) | Built |
+| Bills (all bills, CRS / committee-report / AI summaries; AI for every bill: Gemini + local backlog job) | Built |
 | Jobs (Senate bulletin, USAJobs, party modes, resume banks) | Built |
 
 ## How data is stored
