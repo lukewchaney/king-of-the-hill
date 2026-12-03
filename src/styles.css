@@ -1,40 +1,44 @@
 :root {
-  --bg: #f6f4ee;
+  --bg: #f2f4f7;
   --surface: #ffffff;
-  --surface-2: #efece3;
-  --text: #1b2430;
-  --muted: #5d6673;
-  --border: #d9d4c7;
-  --navy: #1f3a5f;
+  --surface-2: #e9edf2;
+  --text: #18202b;
+  --muted: #586374;
+  --border: #d5dbe3;
+  --navy: #2c3e57;
   --navy-text: #ffffff;
-  --accent: #b8862b;
-  --link: #1f4f8a;
-  --good-bg: #e3f1e6;
-  --good-text: #1d5e2c;
-  --warn-bg: #fbf0d9;
-  --warn-text: #7a4b00;
+  --accent: #a77d2e;
+  --link: #24508f;
+  --good-bg: #e1efe6;
+  --good-text: #1c5a33;
+  --warn-bg: #fbefd8;
+  --warn-text: #734700;
   --danger: #b3261e;
   --radius: 10px;
   --shadow: 0 1px 2px rgb(0 0 0 / 0.06), 0 2px 8px rgb(0 0 0 / 0.04);
   color-scheme: light;
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Capitol marble + Source Serif 4 headings / Source Sans 3 text (user pick 2026-12-03; fonts bundled, no Google requests) */
+  --font-head: 'Source Serif 4 Variable', Georgia, 'Times New Roman', serif;
+  --font-body: 'Source Sans 3 Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font-body);
   line-height: 1.45;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #12171e;
-    --surface: #1a212b;
-    --surface-2: #222b37;
-    --text: #e8e6e1;
-    --muted: #9aa3ae;
-    --border: #323c49;
-    --navy: #2a4c78;
-    --link: #8cb8ef;
-    --good-bg: #1d3524;
-    --good-text: #9fd8ad;
-    --warn-bg: #3a2e14;
-    --warn-text: #f0c879;
+    --bg: #0f141b;
+    --surface: #171e28;
+    --surface-2: #202937;
+    --text: #e6eaf0;
+    --muted: #97a3b4;
+    --border: #2b3646;
+    --navy: #34507a;
+    --accent: #d2a754;
+    --link: #8fb4ec;
+    --good-bg: #17321f;
+    --good-text: #98d6aa;
+    --warn-bg: #382b12;
+    --warn-text: #efc77a;
     --danger: #ff8a80;
     color-scheme: dark;
   }
@@ -52,6 +56,14 @@ body {
 
 a {
   color: var(--link);
+}
+
+h1,
+h2,
+h3,
+.brand {
+  font-family: var(--font-head);
+  font-weight: 650;
 }
 
 h1 {
@@ -858,7 +870,7 @@ input[type='date'][aria-label='Choose a day'] {
   white-space: nowrap;
 }
 .edition-horizon {
-  stroke: #1f3a5f;
+  stroke: #2c3e57;
 }
 @media (prefers-color-scheme: dark) {
   .edition-horizon {
