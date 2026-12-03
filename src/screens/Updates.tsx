@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { EditionBadge } from '../components/EditionIcon';
+import { EditionBadge, editionFor } from '../components/EditionIcon';
 import { billLabel } from '../lib/bills';
 import { loadUpdates, timeAgo, type TopicUpdate, type Updates } from '../lib/updates';
 import * as vault from '../lib/vault';
@@ -133,10 +133,12 @@ export function UpdatesPage() {
 
   return (
     <section>
-      <div className="page-head">
-        <h1>Updates</h1>
-        {data?.edition && <EditionBadge edition={data.edition} />}
-      </div>
+      <h1 className="updates-title">Updates</h1>
+      {data && (
+        <div className="updates-edition">
+          <EditionBadge edition={data.edition ?? editionFor(new Date(data.generatedAt))} />
+        </div>
+      )}
       <div className="updates-sub">
         <p className="notice small">Updates are generated at 9am, 12pm and 6pm EST every day.</p>
         <div className="actions">

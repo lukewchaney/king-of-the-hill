@@ -2,6 +2,12 @@
 
 export type Edition = 'morning' | 'afternoon' | 'evening';
 
+/** morning (9 a.m.), afternoon (12 p.m.) or evening (6 p.m.) by the time in Washington; used when the data has no edition. */
+export function editionFor(d: Date): Edition {
+  const hour = Number(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', hourCycle: 'h23' }).format(d));
+  return hour < 11 ? 'morning' : hour < 17 ? 'afternoon' : 'evening';
+}
+
 export const EDITION_LABELS: Record<Edition, string> = {
   morning: 'Morning update',
   afternoon: 'Afternoon update',

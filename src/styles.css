@@ -839,6 +839,12 @@ input[type='date'][aria-label='Choose a day'] {
   font-size: 0.95rem;
 }
 
+.updates-title {
+  margin: 0;
+}
+.updates-edition {
+  margin: 0.4rem 0 0.75rem;
+}
 .edition-badge {
   display: inline-flex;
   align-items: center;
