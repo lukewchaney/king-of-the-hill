@@ -21,7 +21,7 @@ Accounts: Supabase email + password. The real password never leaves the device (
 an auth password + a key-wrapping key); all user data is AES-GCM encrypted in the browser; recovery
 code for forgotten passwords. Settings (topics, job mode, etc.) are encrypted too.
 
-Runs: GitHub's own cron schedules never fire for this repo. cron-job.org starts the workflow through the API
+Runs: GitHub's own cron schedules did not fire until 2026-12-03 20:59 UTC (first scheduled run). cron-job.org also starts the workflow through the API
 (workflow_dispatch, fine-grained token for this repo only, expires 2027-12-03): editions at 9am / 12pm / 6pm ET
 (body `{"ref":"main"}`), optional hourly light runs (body `{"ref":"main","inputs":{"mode":"light"}}`: floor + jobs +
 8 min of AI bill backlog, no edition).
@@ -47,6 +47,8 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 - Optional: list of organizations (think tanks, firms) to add to Jobs.
 
 ## Next steps (ideas)
+- GitHub schedules now fire too: check 2026-12-04 whether editions run twice (GitHub schedule + cron-job.org); if so, turn off the
+  cron-job.org edition jobs (or remove the edition crons from deploy.yml).
 - After the first full day of light runs: count AI-summary bills on the live site and give the user a finish date.
 - After a local summaries run: spot-check posted summaries, report counts (runbook "After a run").
 - Watch the first AI editions in production (quality, free-tier limits); adjust prompts if needed.
