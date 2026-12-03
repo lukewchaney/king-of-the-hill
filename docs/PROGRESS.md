@@ -10,7 +10,7 @@ All six tabs from the original plan are built and live.
 
 | Tab | What it does | Data source / schedule |
 |---|---|---|
-| Updates (home) | Pick topics (28: policy areas, conflicts, 8 world regions). Morning / afternoon / evening editions with an AI overview per topic, a one-line AI summary per story, related bills. Edition badge top right (sunrise / sun / moon icons). | ~50 outlet RSS feeds, sorted by keywords (`scripts/topics.mjs`). Editions at 9am, 12pm, 6pm ET. AI: Gemini free tier. |
+| Updates (home) | Pick topics (28: policy areas, conflicts, 8 world regions). Morning / afternoon / evening editions with an AI overview per topic, a one-line AI summary per story, related bills. Edition badge right under the "Updates" heading (sunrise / sun / moon icons); if the data has no edition, the app works it out from the update time. | ~50 outlet RSS feeds, sorted by keywords (`scripts/topics.mjs`). Editions at 9am, 12pm, 6pm ET. AI: Gemini free tier. |
 | Floor | C-SPAN / C-SPAN2 live links, House + Senate status, today's House topics and full floor log, "This day in Congress" (Daily Digest, any day back to Jan 2025) with C-SPAN video links. | House Clerk floor XML, senate.gov, GovInfo Congressional Record. Every 30 min on weekdays. |
 | Bills | All ~20k bills of the 119th Congress; search (title, "HR 1234" or a bare number), filters (chamber, type, became law, summary type), CRS / Official (committee report "Purpose and Summary") / AI summaries. | congress.gov API + GovInfo. Full refresh daily 5:30am ET. AI summaries for bills in the news without one. |
 | Jobs | Senate Employment Bulletin (all listings, party detected) + USAJobs DC roles; No preference / Republican / Democrat modes; role filters; resume banks and job board links. | Senate bulletin sitemap + listing pages, USAJobs API. Every 30 min on weekdays. |
@@ -34,6 +34,10 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 - Optional: list of organizations (think tanks, firms) to add to Jobs.
 
 ## Next steps (ideas)
+- **CHECK FIRST (2026-12-03):** did the 9am ET edition run on schedule? As of 2026-12-02 10pm ET GitHub had
+  run NO scheduled jobs at all (0 `schedule` runs; every run so far was a push). Likely new-repo delay.
+  If still none: investigate (e.g. re-save the workflow, check Actions settings), or rely on manual
+  "Run workflow". The 6pm 12-02 edition never ran because the 3-edition schedule was pushed at 6:24pm.
 - Watch the first AI editions in production (quality, free-tier limits); adjust prompts if needed.
 - If email stays off: adjust the "Forgot password" link to explain resets need the recovery code.
 - House Member/committee jobs (only a weekly emailed PDF today) and the newer House career site.
@@ -50,6 +54,12 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 - App icon: the Capitol, central section only, navy gradient.
 
 ## Log
+
+### 2026-12-02 (late evening)
+- Explained mobile install (Safari Share -> Add to Home Screen; Android Chrome -> Install app).
+- Updates: edition badge moved under the heading at the user's request; added a client fallback
+  (`editionFor` in `src/components/EditionIcon.tsx`) because the live updates.json had no `edition` field.
+- Found no scheduled Actions runs have happened yet (see Next steps).
 
 ### 2026-12-02
 - Project started from the user's plan PDF. Built accounts + encryption, Contacts, Coffee, import/export,
