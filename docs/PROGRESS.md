@@ -64,6 +64,17 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
   Fix: the edition is saved before the AI step and after each AI stage; AI work stops after 15 minutes (AI_BUDGET_MIN);
   Gemini and bill-text requests time out (60 s / 30 s).
 - Open: floor refreshes every 30 minutes still don't run (the cron-job only starts editions); an 'edition only' mode was offered.
+- Later (user): Back from a bill opened on Updates now returns to Updates at the same scroll spot (router keeps a scroll
+  position per history entry; Back = history.back() when there is an earlier app screen, else the Bills tab). Same for Bills/Floor.
+- Every bill gets a summary: the AI bill job now works through the whole backlog (13,640 bills had none), topic bills first,
+  then newest action first, until the time budget or Gemini's DAILY free limit (stops cleanly). Bills with no text yet are
+  retried after 3 days (.cache/ai-bills-notext.json).
+- New workflow_dispatch input mode=light: floor + jobs refresh + 8 min of bill backlog, no edition, no full bill refresh.
+  For cron-job.org: body {"ref":"main","inputs":{"mode":"light"}} at :30 past each hour (away from the :00 editions:
+  a newer pending run in the 'pages' group cancels an older PENDING one).
+- Backup reminder: every 3 months (from the later of last backup / last Dismiss), stays until Dismiss or backup; Dismiss is
+  saved in the encrypted settings (backupDismissedAt), so it survives reloads and other devices.
+- Colour + font samples artifact for the user: https://claude.ai/artifact/WVvr2SdgMS4eSfKSrwmygV (awaiting picks).
 
 ### 2026-12-02 (late evening)
 - Explained mobile install (Safari Share -> Add to Home Screen; Android Chrome -> Install app).

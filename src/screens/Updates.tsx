@@ -4,10 +4,13 @@ import { billLabel } from '../lib/bills';
 import { loadUpdates, timeAgo, type TopicUpdate, type Updates } from '../lib/updates';
 import * as vault from '../lib/vault';
 import { useVault } from '../lib/vault';
+import { useRestoreScroll } from '../router';
 import { formatDate, useAction } from '../ui';
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const;
 const STORIES_SHOWN = 5;
+/** Topics opened with "more": kept while you visit a bill and come back. */
+const expanded = new Set<string>();
 
 function TopicPicker({ topics, chosen, onDone }: { topics: TopicUpdate[]; chosen: string[]; onDone: () => void }) {
   const [sel, setSel] = useState<Set<string>>(new Set(chosen));
@@ -60,7 +63,8 @@ function TopicPicker({ topics, chosen, onDone }: { topics: TopicUpdate[]; chosen
 }
 
 function TopicSection({ t }: { t: TopicUpdate }) {
-  const [more, setMore] = useState(false);
+  const [more, setMoreState] = useState(expanded.has(t.key));
+  const setMore = (v: boolean) => (v ? expanded.add(t.key) : expanded.delete(t.key), setMoreState(v));
   const stories = more ? t.stories : t.stories.slice(0, STORIES_SHOWN);
   return (
     <section className="topic">
@@ -130,6 +134,7 @@ export function UpdatesPage() {
   const known = new Set(data?.topics.map((t) => t.key) ?? []);
   const chosen = settings.topics.filter((k) => known.has(k));
   const showPicker = data && (picking || chosen.length === 0);
+  useRestoreScroll(data !== undefined);
 
   return (
     <section>

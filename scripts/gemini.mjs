@@ -76,6 +76,21 @@ export async function askJson(prompt, { temperature = 0.2, maxTokens = 2048 } = 
       console.warn(`  Gemini ${model} not available; switching to ${await pickModel()}`);
       continue;
     }
+    if (res.status === 429) {
+      // The free tier's DAILY limit: no point retrying today (the bill backlog stops and waits for tomorrow).
+      const body = await res.text();
+      if (/per ?day|PerDay|daily/i.test(body)) {
+        const err = new Error(`Gemini ${model}: daily free limit reached`);
+        err.daily = true;
+        if (current < (await models()).length - 1) {
+          current++;
+          console.warn(`  Gemini ${model} daily limit reached; switching to ${await pickModel()}`);
+          continue;
+        }
+        throw err;
+      }
+      res.text = async () => body;
+    }
     if ((res.status === 429 || res.status >= 500) && attempt < 6) {
       // Overloaded or over the free limit: after two tries, move on to the next model.
       if (attempt % 2 === 0 && current < (await models()).length - 1) {

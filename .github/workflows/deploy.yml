@@ -4,6 +4,15 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    # cron-job.org starts runs through the API (GitHub's own schedules never fired for this repo).
+    #   {"ref":"main"}                            -> edition run: full bill refresh + new Updates edition
+    #   {"ref":"main","inputs":{"mode":"light"}}  -> light run: floor + jobs refresh + AI bill-summary backlog
+    inputs:
+      mode:
+        description: 'edition (full refresh + new edition) or light (floor, jobs, bill summaries)'
+        default: edition
+        type: choice
+        options: [edition, light]
   schedule:
     # Every morning at 5:30 a.m. Eastern (10:30 UTC): full refresh of bill data.
     - cron: '30 10 * * *'
@@ -52,7 +61,8 @@ jobs:
       - name: Decide what to refresh
         id: mode
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] \
+          light="${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'light' }}"
+          if { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "$light" != "true" ]; } \
              || [ "${{ github.event.schedule }}" = "30 10 * * *" ] \
              || [ -z "${{ steps.data.outputs.cache-matched-key }}" ]; then
             echo "full=true" >> "$GITHUB_OUTPUT"
@@ -63,7 +73,7 @@ jobs:
           # (or a manual run, or if none exists yet).
           offset=$(TZ=America/New_York date +%z)   # -0400 in daylight time, -0500 in standard time
           sched="${{ github.event.schedule }}"
-          if { [ "$sched" = "0 13,16,22 * * *" ] && [ "$offset" = "-0400" ]; }              || { [ "$sched" = "0 14,17,23 * * *" ] && [ "$offset" = "-0500" ]; }              || [ "${{ github.event_name }}" = "workflow_dispatch" ]              || [ ! -f public/data/updates.json ]; then
+          if { [ "$sched" = "0 13,16,22 * * *" ] && [ "$offset" = "-0400" ]; }              || { [ "$sched" = "0 14,17,23 * * *" ] && [ "$offset" = "-0500" ]; }              || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "$light" != "true" ]; }              || [ ! -f public/data/updates.json ]; then
             echo "updates=true" >> "$GITHUB_OUTPUT"
           else
             echo "updates=false" >> "$GITHUB_OUTPUT"
@@ -106,12 +116,26 @@ jobs:
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_DOT_GOV_API_KEY }}
         continue-on-error: true
 
+      # The other runs spend a few minutes working through the bills that still have no summary
+      # (newest first), so every bill gets one. Stops early at Gemini's daily free limit.
+      - name: AI summaries for the bill backlog
+        id: backfill
+        if: steps.mode.outputs.updates != 'true'
+        run: node scripts/fetch-updates.mjs --backfill
+        timeout-minutes: 12
+        env:
+          AI_BUDGET_MIN: 8
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_DOT_GOV_API_KEY }}
+        continue-on-error: true
+
       - name: Save data for the next runs
         if: >-
           steps.mode.outputs.full == 'true'
           || steps.mode.outputs.updates == 'true'
           || (steps.floor.outputs.digests_added != '' && steps.floor.outputs.digests_added != '0')
           || (steps.jobs.outputs.jobs_added != '' && steps.jobs.outputs.jobs_added != '0')
+          || (steps.backfill.outputs.made != '' && steps.backfill.outputs.made != '0')
         uses: actions/cache/save@v4
         with:
           path: |

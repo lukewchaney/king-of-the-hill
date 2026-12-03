@@ -57,6 +57,8 @@ export interface Settings {
   backupReminder: boolean;
   /** ISO timestamp of the last backup download, or '' */
   lastBackupAt: string;
+  /** ISO timestamp of the last time the backup reminder was dismissed, or '' */
+  backupDismissedAt: string;
   /** 0 = never */
   autoLockMinutes: number;
   /** Jobs page party preference: '' = no preference */
@@ -69,6 +71,7 @@ export const DEFAULT_SETTINGS: Settings = {
   jobSearchMode: false,
   backupReminder: true,
   lastBackupAt: '',
+  backupDismissedAt: '',
   autoLockMinutes: 0,
   jobsMode: '',
   topics: [],

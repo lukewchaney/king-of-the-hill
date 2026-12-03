@@ -61,23 +61,33 @@ function useAutoLock(minutes: number) {
   }, [minutes]);
 }
 
+/** The reminder comes back 3 months after the last backup or the last "Dismiss", whichever is later. */
+const BACKUP_EVERY_MS = 91 * 86_400_000;
+
 function BackupReminder() {
   const { settings, contacts } = useVault();
   const [hidden, setHidden] = useState(false);
   const last = settings.lastBackupAt ? Date.parse(settings.lastBackupAt) : 0;
-  const due = settings.backupReminder && contacts.length > 0 && Date.now() - last > 30 * 86_400_000;
+  const dismissed = settings.backupDismissedAt ? Date.parse(settings.backupDismissedAt) : 0;
+  const due = settings.backupReminder && contacts.length > 0 && Date.now() - Math.max(last, dismissed) > BACKUP_EVERY_MS;
   if (!due || hidden) return null;
   return (
     <div className="banner">
       <span>
-        {last ? "It's been over a month since your last backup." : "You haven't backed up your contacts yet."}
+        {last ? "It's been over 3 months since your last backup." : "You haven't backed up your contacts yet."}
       </span>
       <span className="actions">
         <button className="primary small" onClick={() => go('settings')}>
           Back up now
         </button>
-        <button className="small" onClick={() => setHidden(true)}>
-          Not now
+        <button
+          className="small"
+          onClick={() => {
+            setHidden(true); // saved with your settings, so it stays gone on reload and on your other devices
+            void vault.saveSettings({ backupDismissedAt: new Date().toISOString() }).catch(() => setHidden(false));
+          }}
+        >
+          Dismiss
         </button>
       </span>
     </div>

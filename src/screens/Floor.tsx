@@ -13,6 +13,7 @@ import {
   type DigestSection,
   type FloorLive,
 } from '../lib/floor';
+import { useRestoreScroll } from '../router';
 import { formatDate } from '../ui';
 
 const ext = { target: '_blank', rel: 'noopener noreferrer' } as const;
@@ -40,6 +41,7 @@ function easternToday(): string {
 export function FloorPage() {
   const [live, setLive] = useState<FloorLive | null | undefined>(undefined);
   const [showAll, setShowAll] = useState(false);
+  useRestoreScroll(live !== undefined);
   useEffect(() => {
     let alive = true;
     const load = () => void loadFloorLive().then((d) => alive && setLive(d));

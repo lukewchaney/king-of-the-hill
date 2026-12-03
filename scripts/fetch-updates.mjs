@@ -224,7 +224,9 @@ const outOfTime = () => Date.now() - STARTED > AI_BUDGET_MS;
 
 const AI_DIR = path.resolve('public/data/ai');
 const AI_CACHE = path.resolve('.cache/ai-bills');
-const MAX_NEW_BILL_SUMMARIES = Number(process.env.MAX_NEW_BILL_SUMMARIES ?? 30);
+// Bills whose text isn't published yet: not asked again for this many days.
+const NO_TEXT_FILE = path.resolve('.cache/ai-bills-notext.json');
+const NO_TEXT_RETRY_DAYS = 3;
 
 async function billText(id) {
   const key = process.env.CONGRESS_API_KEY;
@@ -233,7 +235,8 @@ async function billText(id) {
   const res = await fetch(`https://api.congress.gov/v3/bill/${congress}/${type}/${number}/text?format=json&api_key=${key}`, {
     signal: AbortSignal.timeout(30_000),
   });
-  if (!res.ok) return null;
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`congress.gov text list: HTTP ${res.status}`); // busy: retry next run, don't mark as no text
   const versions = (await res.json()).textVersions ?? [];
   for (const v of versions) {
     const f = (v.formats ?? []).find((x) => x.type === 'Formatted Text');
@@ -245,20 +248,44 @@ async function billText(id) {
   return null;
 }
 
+/**
+ * Every bill gets a summary (user 2026-12-03): CRS or official if there is one, otherwise AI.
+ * Bills in today's topics go first, then the whole backlog, newest action first, until the time
+ * budget or Gemini's daily free limit runs out; the next run carries on where this one stopped.
+ */
 async function summarizeBills(topics) {
   await fs.mkdir(AI_CACHE, { recursive: true });
   const have = new Set((await fs.readdir(AI_CACHE)).map((f) => f.replace(/\.json$/, '')));
+  const noText = JSON.parse(await fs.readFile(NO_TEXT_FILE, 'utf8').catch(() => '{}'));
+  const retryAfter = Date.now() - NO_TEXT_RETRY_DAYS * 86_400_000;
+  const skip = (id) => have.has(id) || Date.parse(noText[id] ?? 0) > retryAfter;
   const wanted = [];
-  for (const t of topics) for (const b of t.bills) if (!(b.flags & 3) && !have.has(b.id) && !wanted.includes(b.id)) wanted.push(b.id);
+  const seen = new Set();
+  const want = (id) => !seen.has(id) && (seen.add(id), !skip(id)) && wanted.push(id);
+  for (const t of topics) for (const b of t.bills) if (!(b.flags & 3)) want(b.id);
+  const topicCount = wanted.length;
+  try {
+    const rows = JSON.parse(await fs.readFile(path.resolve('public/data/bills-index.json'), 'utf8'));
+    rows
+      .filter((r) => !(r[5] & 3))
+      .sort((a, b) => String(b[3]).localeCompare(String(a[3])))
+      .forEach((r) => want(r[0]));
+  } catch {
+    /* no bill index yet */
+  }
+  console.log(`  bills needing an AI summary: ${topicCount} in today's topics, ${wanted.length - topicCount} more in the backlog`);
   let made = 0;
-  for (const id of wanted.slice(0, MAX_NEW_BILL_SUMMARIES)) {
+  for (const id of wanted) {
     if (outOfTime()) {
-      console.warn('  AI time budget used up: the remaining bills wait for the next edition');
+      console.warn('  AI time budget used up: the remaining bills wait for the next run');
       break;
     }
     try {
       const text = await billText(id);
-      if (!text) continue; // no text published yet: try again next edition
+      if (!text) {
+        noText[id] = new Date().toISOString(); // no text published yet: ask again in a few days
+        continue;
+      }
       const out = await askJson(
         `Summarize this bill for congressional staff, the way a Congressional Research Service summary would:
 what it does and its main provisions, in 2-4 short paragraphs.
@@ -279,11 +306,35 @@ ${STYLE_RULES}`,
       have.add(id);
       made++;
     } catch (e) {
+      if (e.daily) {
+        console.warn(`  ${e.message}: the remaining bills wait for tomorrow`);
+        break;
+      }
       console.warn(`  AI bill summary skipped for ${id}: ${e.message}`);
     }
   }
-  console.log(`  AI bill summaries: ${made} new, ${have.size} total`);
+  for (const id of have) delete noText[id];
+  await fs.writeFile(NO_TEXT_FILE, JSON.stringify(noText));
+  console.log(`  AI bill summaries: ${made} new, ${have.size} total; ${Object.keys(noText).length} bills have no text yet`);
   await publishBillSummaries(topics, have);
+  return made;
+}
+
+/**
+ * `--backfill`: only the AI bill-summary backlog (no new edition). Runs in the in-between workflow
+ * runs so the backlog shrinks all day; the current edition's bill tags are updated in place.
+ */
+async function backfill() {
+  if (!geminiAvailable()) return console.warn('  GEMINI_API_KEY not set: no AI bill summaries');
+  let current = null;
+  try {
+    current = JSON.parse(await fs.readFile(OUT, 'utf8'));
+  } catch {
+    /* no edition yet */
+  }
+  const made = await summarizeBills(current?.topics ?? []);
+  if (current) await fs.writeFile(OUT, JSON.stringify(current));
+  if (process.env.GITHUB_OUTPUT) await fs.appendFile(process.env.GITHUB_OUTPUT, `made=${made}\n`);
 }
 
 /** Copies cached AI bill summaries into the site and marks those bills (flag 4). */
@@ -303,7 +354,7 @@ export async function publishBillSummaries(topics, have) {
 }
 
 if (process.argv[1]?.endsWith('fetch-updates.mjs')) {
-  main().catch((e) => {
+  (process.argv.includes('--backfill') ? backfill() : main()).catch((e) => {
     console.error(e);
     process.exit(1);
   });

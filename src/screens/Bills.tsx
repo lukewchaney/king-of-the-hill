@@ -18,6 +18,7 @@ import {
   type KindFilter,
   type SummaryFilter,
 } from '../lib/bills';
+import { back, useRestoreScroll } from '../router';
 import { formatDate } from '../ui';
 
 const PAGE = 50;
@@ -56,6 +57,7 @@ export function BillsList() {
   );
 
   const resetPaging = () => setShown(PAGE);
+  useRestoreScroll(data !== undefined);
 
   return (
     <section>
@@ -172,7 +174,9 @@ export function BillDetail({ id }: { id: string }) {
     <section>
       <div className="page-head">
         <h1>{billLabel(id)}</h1>
-        <a href="#/bills">Back</a>
+        <a href="#/bills" onClick={(e) => (e.preventDefault(), back('bills'))}>
+          Back
+        </a>
       </div>
       {data === undefined && <p className="muted">Loading…</p>}
       {data && !bill && <p>This bill isn't in the current list.</p>}
@@ -202,7 +206,8 @@ export function BillDetail({ id }: { id: string }) {
             <div className="notice">
               <p>
                 <strong>No summary yet.</strong> Neither the Congressional Research Service nor a committee report has
-                summarized this bill yet. AI summaries are added for bills in the news; this one doesn't have one yet.
+                summarized this bill yet. AI summaries are being written for every bill, newest first, several times a
+                day; this one is still in the queue (or its text hasn't been published yet). Check back soon.
               </p>
               <p>
                 <a href={congressGovUrl(id, 'text')} target="_blank" rel="noopener noreferrer">

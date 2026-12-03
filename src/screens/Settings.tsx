@@ -42,7 +42,7 @@ export function SettingsPage() {
         <h3>Upload</h3>
         <ImportPanel />
         <Check
-          label="Remind me to back up once a month"
+          label="Remind me to back up every 3 months"
           checked={settings.backupReminder}
           onChange={(v) => void run(() => vault.saveSettings({ backupReminder: v }))}
         />
