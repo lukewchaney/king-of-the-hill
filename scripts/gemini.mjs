@@ -58,7 +58,8 @@ export async function askJson(prompt, { temperature = 0.2, maxTokens = 2048 } = 
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
         generationConfig: { temperature, maxOutputTokens: maxTokens, responseMimeType: 'application/json' },
       }),
-    });
+      signal: AbortSignal.timeout(60_000), // a hung request must not stall the whole job
+    }).catch((e) => ({ ok: false, status: 599, text: async () => String(e?.message ?? e) }));
     if (res.ok) {
       const data = await res.json();
       const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';

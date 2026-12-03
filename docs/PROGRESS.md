@@ -55,6 +55,16 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-03
+
+- GitHub never ran the scheduled jobs (zero scheduled runs since the repo was made). The user set up cron-job.org to start the
+  workflow (workflow_dispatch API, fine-grained token for this repo, Actions read/write, expires 2027-12-03) at 9 am, 12 pm and
+  6 pm Eastern. A manual-style run also does the full bill refresh (~10 min).
+- The first such run hit the 25-minute limit in the Updates step (Gemini waits with no timeout), so the old edition stayed up.
+  Fix: the edition is saved before the AI step and after each AI stage; AI work stops after 15 minutes (AI_BUDGET_MIN);
+  Gemini and bill-text requests time out (60 s / 30 s).
+- Open: floor refreshes every 30 minutes still don't run (the cron-job only starts editions); an 'edition only' mode was offered.
+
 ### 2026-12-02 (late evening)
 - Explained mobile install (Safari Share -> Add to Home Screen; Android Chrome -> Install app).
 - Updates: edition badge moved under the heading at the user's request; added a client fallback

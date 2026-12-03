@@ -145,18 +145,22 @@ async function main() {
   });
 
   // 4. AI summaries: an overview per topic, a sentence per story, and bills that have none.
+  // The edition is saved first without AI text and again after each AI stage, so a slow or
+  // stuck AI service can never leave the site on the previous edition (2026-12-03).
   const edition = editionArg() ?? editionFor(new Date());
   let model = '';
+  const save = () => fs.writeFile(OUT, JSON.stringify({ generatedAt: new Date().toISOString(), edition, model, topics }));
+  await fs.mkdir(path.dirname(OUT), { recursive: true });
+  await save();
   if (geminiAvailable()) {
     model = await pickModel().catch(() => '');
     await summarizeTopics(topics);
+    await save();
     await summarizeBills(topics);
+    await save();
   } else {
     console.warn('  GEMINI_API_KEY not set: no AI summaries this time');
   }
-
-  await fs.mkdir(path.dirname(OUT), { recursive: true });
-  await fs.writeFile(OUT, JSON.stringify({ generatedAt: new Date().toISOString(), edition, model, topics }));
   const thin = topics.filter((t) => t.stories.length < 5).map((t) => `${t.key}(${t.stories.length})`);
   console.log(`  updates: ${unique.length} stories from ${FEEDS.length} feeds; topics with fewer than 5: ${thin.join(', ') || 'none'}`);
 }
@@ -180,6 +184,10 @@ async function summarizeTopics(topics) {
   let done = 0;
   for (const t of topics) {
     if (!t.stories.length) continue;
+    if (outOfTime()) {
+      console.warn('  AI time budget used up: remaining topics keep their headlines only');
+      break;
+    }
     const list = t.stories
       .map((s, i) => `${i + 1}. [${s.source}] ${s.title}${s.summary ? ` | ${s.summary}` : ''}`)
       .join('\n');
@@ -209,6 +217,11 @@ ${STYLE_RULES}`;
 
 // ---------- AI: bills without a CRS or official summary ----------
 
+// AI work stops after this many minutes (the workflow step is killed at 25), so the edition is always published.
+const AI_BUDGET_MS = Number(process.env.AI_BUDGET_MIN ?? 15) * 60_000;
+const STARTED = Date.now();
+const outOfTime = () => Date.now() - STARTED > AI_BUDGET_MS;
+
 const AI_DIR = path.resolve('public/data/ai');
 const AI_CACHE = path.resolve('.cache/ai-bills');
 const MAX_NEW_BILL_SUMMARIES = Number(process.env.MAX_NEW_BILL_SUMMARIES ?? 30);
@@ -217,13 +230,15 @@ async function billText(id) {
   const key = process.env.CONGRESS_API_KEY;
   if (!key) return null;
   const [congress, type, number] = id.split('-');
-  const res = await fetch(`https://api.congress.gov/v3/bill/${congress}/${type}/${number}/text?format=json&api_key=${key}`);
+  const res = await fetch(`https://api.congress.gov/v3/bill/${congress}/${type}/${number}/text?format=json&api_key=${key}`, {
+    signal: AbortSignal.timeout(30_000),
+  });
   if (!res.ok) return null;
   const versions = (await res.json()).textVersions ?? [];
   for (const v of versions) {
     const f = (v.formats ?? []).find((x) => x.type === 'Formatted Text');
     if (!f) continue;
-    const html = await (await fetch(f.url, { headers: UA })).text();
+    const html = await (await fetch(f.url, { headers: UA, signal: AbortSignal.timeout(30_000) })).text();
     const text = decode(html).slice(0, 30000);
     if (text.length > 200) return { text, version: v.type ?? '', date: (v.date ?? '').slice(0, 10) };
   }
@@ -237,6 +252,10 @@ async function summarizeBills(topics) {
   for (const t of topics) for (const b of t.bills) if (!(b.flags & 3) && !have.has(b.id) && !wanted.includes(b.id)) wanted.push(b.id);
   let made = 0;
   for (const id of wanted.slice(0, MAX_NEW_BILL_SUMMARIES)) {
+    if (outOfTime()) {
+      console.warn('  AI time budget used up: the remaining bills wait for the next edition');
+      break;
+    }
     try {
       const text = await billText(id);
       if (!text) continue; // no text published yet: try again next edition
