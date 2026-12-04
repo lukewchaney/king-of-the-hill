@@ -34,9 +34,14 @@ Infrastructure (all free): GitHub Pages (site), GitHub Actions (data jobs, `.git
 Supabase free tier (auth + encrypted data), Gemini free tier (summaries), congress.gov / GovInfo / USAJobs
 keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
+## Decided 2026-12-04
+- **Gemini is kept for the editions** (user: "use gemini summaries for the updates only ... until all of the bills in the backlog
+  have summaries"). scripts/fetch-updates.mjs: while more than GEMINI_BACKLOG_UNDER (300) bills have no summary at all, the
+  in-between --backfill runs skip Gemini and the edition run only summarizes the bills in today's topics; the backlog is the local
+  job's (scripts/local-summaries.mjs). Under 300 left, Gemini helps with the backlog again by itself. Check after the next 6 pm
+  edition that all topics have AI text.
+
 ## Waiting on the user
-- **Editions missing AI text** (found 2026-12-04): only 4 of 28 topics got overviews in the 6 pm edition (Gemini daily limit,
-  most likely). Choose: reserve Gemini for editions (backlog left to the local model) or keep both sharing the limit.
 - **Hourly light run in cron-job.org** (copy the edition job; schedule :30 past every hour; body
   `{"ref":"main","inputs":{"mode":"light"}}`). Also makes the Floor tab refresh more than 3 times a day.
 - **Say "start the local summaries"** (or "run overnight autopilot", see AUTOPILOT.md) when the PC is free for a long stretch (~30 h for ~11,000 bills left on 2026-12-04;

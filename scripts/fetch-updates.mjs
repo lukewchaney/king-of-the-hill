@@ -253,6 +253,10 @@ async function billText(id) {
  * Bills in today's topics go first, then the whole backlog, newest action first, until the time
  * budget or Gemini's daily free limit runs out; the next run carries on where this one stopped.
  */
+/** Bills with no CRS, official or AI summary at all (flags 1, 2, 4). */
+const backlogLeft = (rows) => rows.filter((r) => !(r[5] & 7)).length;
+const GEMINI_BACKLOG_UNDER = Number(process.env.GEMINI_BACKLOG_UNDER ?? 300);
+
 async function summarizeBills(topics) {
   await fs.mkdir(AI_CACHE, { recursive: true });
   const have = new Set((await fs.readdir(AI_CACHE)).map((f) => f.replace(/\.json$/, '')));
@@ -266,10 +270,17 @@ async function summarizeBills(topics) {
   const topicCount = wanted.length;
   try {
     const rows = JSON.parse(await fs.readFile(path.resolve('public/data/bills-index.json'), 'utf8'));
-    rows
-      .filter((r) => !(r[5] & 3))
-      .sort((a, b) => String(b[3]).localeCompare(String(a[3])))
-      .forEach((r) => want(r[0]));
+    const left = backlogLeft(rows);
+    if (left > GEMINI_BACKLOG_UNDER) {
+      // user 2026-12-04: Gemini's free daily limit is kept for the editions while the local job
+      // works through the big backlog; Gemini joins in again once fewer than GEMINI_BACKLOG_UNDER are left
+      console.log(`  backlog: ${left} bills without any summary -> left to the local job (Gemini only for today's topics)`);
+    } else {
+      rows
+        .filter((r) => !(r[5] & 3))
+        .sort((a, b) => String(b[3]).localeCompare(String(a[3])))
+        .forEach((r) => want(r[0]));
+    }
   } catch {
     /* no bill index yet */
   }
@@ -326,6 +337,16 @@ ${STYLE_RULES}`,
  */
 async function backfill() {
   if (!geminiAvailable()) return console.warn('  GEMINI_API_KEY not set: no AI bill summaries');
+  try {
+    const left = backlogLeft(JSON.parse(await fs.readFile(path.resolve('public/data/bills-index.json'), 'utf8')));
+    if (left > GEMINI_BACKLOG_UNDER) {
+      console.log(`  backlog: ${left} bills without any summary -> left to the local job; Gemini is kept for the editions`);
+      if (process.env.GITHUB_OUTPUT) await fs.appendFile(process.env.GITHUB_OUTPUT, 'made=0\n');
+      return;
+    }
+  } catch {
+    /* no bill index yet */
+  }
   let current = null;
   try {
     current = JSON.parse(await fs.readFile(OUT, 'utf8'));
