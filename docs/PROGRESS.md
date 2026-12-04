@@ -35,9 +35,11 @@ Supabase free tier (auth + encrypted data), Gemini free tier (summaries), congre
 keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Waiting on the user
+- **Editions missing AI text** (found 2026-12-04): only 4 of 28 topics got overviews in the 6 pm edition (Gemini daily limit,
+  most likely). Choose: reserve Gemini for editions (backlog left to the local model) or keep both sharing the limit.
 - **Hourly light run in cron-job.org** (copy the edition job; schedule :30 past every hour; body
   `{"ref":"main","inputs":{"mode":"light"}}`). Also makes the Floor tab refresh more than 3 times a day.
-- **Say "start the local summaries"** when the PC is free for a long stretch (~30 h for ~13,500 bills;
+- **Say "start the local summaries"** (or "run overnight autopilot", see AUTOPILOT.md) when the PC is free for a long stretch (~30 h for ~11,000 bills left on 2026-12-04;
   ComfyUI closed, PC awake). Skill `koth-local-summaries`, runbook `docs/LOCAL_SUMMARIES.md`.
 - **Sign-up emails for other people:** Supabase's built-in sender only emails project team members.
   Gmail SMTP with an app password was blocked by Google ("couldn't verify it's you"); Brevo asks for a
@@ -71,7 +73,23 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
-### 2026-12-03
+### 2026-12-04 (overnight autopilot, 23:17-03:30 ET; user: "run for 8 hours, split between each project")
+- Local summaries, 4 h window: 1,439 posted, 115 held back by the check (left for Gemini), 288 needed one rewrite, 62 no text
+  yet; 9.3 s/bill (a little slower than the first run's 8.6). Spot-check of 5 (hr-9974, sres-863, sres-826, s-3929, hres-1439):
+  every key fact/number found in the bill text. Live flag-4 count 2,425 right after (the last 239 arrive with run #50).
+  Bills with no summary of any kind: 11,293 live (~11,050 after #50).
+- Double editions: NOT seen yet. The 6 pm ET edition (23:00 UTC) was started once (cron-job.org dispatch #35); GitHub's 22:00/23:00
+  UTC edition crons did not fire. GitHub's schedule now fires the floor crons (20:59, 01:08, 07:13, 08:14 UTC, late as usual).
+  Re-check after the 9 am edition (13:00/14:00 UTC); if both start it, the user picks which one to turn off.
+- PROBLEM found: the 6 pm edition has AI overviews + story summaries for only the FIRST 4 of 28 topics (32 of 196 stories).
+  The pattern (stops cleanly after topic 4, story summaries too) fits Gemini's free DAILY limit running out: the bill backlog in
+  light/edition runs spends the day's requests, and the edition's topic stage comes after. Not confirmed from the run log
+  (reading the logs needs a GitHub token; the autopilot was not allowed to use the stored login). Proposed fix (user's call):
+  keep a daily reserve for the editions (e.g. the bill backlog stops after N Gemini requests a day, or only runs in the morning
+  edition), since the local model now does the backlog anyway.
+- Finish estimate: local runs do ~360-390 bills/hour -> ~11,000 left = about 29-31 more hours (e.g. four more 8-hour nights,
+  or one long weekend run). Gemini alone added almost nothing overnight (no light runs at night; daily limit), so without
+  local runs the backlog would take months.
 
 - GitHub never ran the scheduled jobs (zero scheduled runs since the repo was made). The user set up cron-job.org to start the
   workflow (workflow_dispatch API, fine-grained token for this repo, Actions read/write, expires 2027-12-03) at 9 am, 12 pm and
