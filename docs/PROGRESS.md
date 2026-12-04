@@ -4,7 +4,7 @@ Live site: https://lukewchaney.github.io/king-of-the-hill/
 Repo: https://github.com/lukewchaney/king-of-the-hill (public)
 How to save a session: see `SAVE_PROTOCOL.md`.
 
-## Current state (2026-12-03)
+## Current state (2026-12-04)
 
 All six tabs from the original plan are built and live.
 
@@ -77,6 +77,15 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
   every 3 months, gone until Dismiss is clicked. Schedule stays 9 / 12 / 6.
 
 ## Log
+
+### 2026-12-04 (day: save protocol)
+- User decision: Gemini only for the editions until the bill backlog has summaries -> built (commit ee9f5f6, see "Decided").
+  npm test 43/43, build OK, deploy runs since then succeeded.
+- First edition after the change (10 am re-run, generated 15:05 UTC): AI overviews on 23 of 28 topics (was 4 of 28 at 6 pm
+  yesterday). Still missing: the LAST five topics in the list (western-europe, eastern-europe, middle-east, africa, asia; 5-8
+  stories each), so the Updates step probably ran out of its AI time budget (AI_BUDGET_MIN 15) or hit the daily quota part-way.
+  Run logs not read (log download was denied on 2026-12-04). Watch the 6 pm edition; if the tail is still missing, the fix is
+  a bigger budget for the edition run or summarizing the topics in a different order.
 
 ### 2026-12-04 (overnight autopilot, 23:17-03:30 ET; user: "run for 8 hours, split between each project")
 - Local summaries, 4 h window: 1,439 posted, 115 held back by the check (left for Gemini), 288 needed one rewrite, 62 no text
