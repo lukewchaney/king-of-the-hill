@@ -849,5 +849,293 @@
    "Each energy hub must consist of partner organizations with expertise in energy, workforce development, and community outreach. The hubs are required to coordinate with various entities, conduct community engagement, and support energy affordability programs. They must also submit annual reports to the Secretary detailing their activities, partnerships, and outreach efforts.",
    "The bill also establishes a Regional Energy Hub Advisory Committee to provide technical assistance and develop best practices for energy hubs. It authorizes $50 million per year for fiscal years 2027 through 2031 to carry out the program and requires the Secretary to allocate funds to states and Indian Tribes in accordance with specified formulas, including setting aside at least 5 percent for Indian Tribes."
   ]
+ },
+ "119-hr-10389": {
+  "date": "2026-12-04T05:08:05.646Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The bill imposes a fiduciary duty to report grooming behavior that a fiduciary reasonably believes is intended to lead to sexual abuse.\""
+  ],
+  "summary": [
+   "This bill, known as the Survivor's Voice Protection Act, makes certain nondisclosure clauses in contracts unenforceable if they prohibit victims of sexual abuse or others from disclosing information related to sexual abuse or grooming behavior. It defines key terms, including 'sexual abuse,' 'grooming behavior,' and 'nondisclosure clause,' and specifies that such clauses are void to the extent they restrict disclosure of abuse or related facts. The bill also permits confidentiality agreements that limit disclosure of settlement terms or other non-protected information.",
+   "The bill imposes a fiduciary duty to report grooming behavior that a fiduciary reasonably believes is intended to lead to sexual abuse. Fiduciaries who fail to report such behavior may face civil liability, including damages and attorney fees, if the person to whom they owed the duty is later convicted. The Attorney General is required to issue rules within 180 days of enactment to clarify reporting requirements, with a deadline for reporting set between 90 and 180 days after a fiduciary becomes aware of the grooming behavior. The provisions of this section take effect 180 days after enactment, except for the rulemaking requirements, which take effect immediately."
+  ]
+ },
+ "119-s-5397": {
+  "date": "2026-12-04T05:10:30.047Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill repeals section 338 of the Tariff Act of 1930, which provided authority for the President to impose additional duties on imports from countries that engage in trade discrimination against U.S. exports.\""
+  ],
+  "summary": [
+   "This bill repeals section 338 of the Tariff Act of 1930, which provided authority for the President to impose additional duties on imports from countries that engage in trade discrimination against U.S. exports. The repeal makes any Presidential proclamation issued under this section void and without legal effect.",
+   "The bill also requires the President to take actions necessary to refund any tariffs or duties collected before, on, or after the enactment of this Act that were imposed due to the implementation of a Presidential proclamation or other action issued under section 338 of the Tariff Act of 1930.",
+   "Additionally, the bill amends section 337(m) of the Tariff Act of 1930 by removing the reference to section 338, thereby aligning the text with the repeal of that section."
+  ]
+ },
+ "119-hr-10384": {
+  "date": "2026-12-04T05:11:50.590Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The feasibility study is intended to evaluate the potential for a project that includes flood risk management, riverbank stabilization, ecosystem restoration, and recreation.\""
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of the Army to conduct a feasibility study for a project along the Maumee River near Glass City Riverwalk in Toledo, Ohio. The study is to be carried out in accordance with the '2026 Report to Congress on Future Water Resources Development' submitted under the Water Resources Reform and Development Act of 2014.",
+   "The feasibility study is intended to evaluate the potential for a project that includes flood risk management, riverbank stabilization, ecosystem restoration, and recreation. The study is limited to the purposes specifically identified in the bill and does not include additional objectives or activities beyond those listed."
+  ]
+ },
+ "119-hjres-216": {
+  "date": "2026-12-04T05:12:52.647Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"It aims to address the exception in the Thirteenth Amendment that permitted such practices as a criminal penalty.\""
+  ],
+  "summary": [
+   "This joint resolution proposes an amendment to the Constitution of the United States to prohibit the use of slavery and involuntary servitude as a punishment for a crime. It aims to address the exception in the Thirteenth Amendment that permitted such practices as a criminal penalty.",
+   "The amendment would add a new article to the Constitution stating that neither slavery nor involuntary servitude may be imposed as a punishment for a crime. It does not interfere with the rights of incarcerated individuals to consent to work or modify employment protections currently available to them."
+  ]
+ },
+ "119-sjres-214": {
+  "date": "2026-12-04T05:12:59.779Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"It seeks to address the exception in the 13th Amendment that permitted such practices as a criminal penalty.\"",
+   "says what the bill does not do: \"Additionally, it does not affect the discretion of courts to offer community service as an alternative to incarceration.\""
+  ],
+  "summary": [
+   "This joint resolution proposes an amendment to the Constitution of the United States to prohibit the use of slavery and involuntary servitude as a punishment for a crime. It seeks to address the exception in the 13th Amendment that permitted such practices as a criminal penalty.",
+   "The amendment explicitly states that neither slavery nor involuntary servitude may be imposed as a punishment for a crime. It does not interfere with the ability of incarcerated individuals to consent to work or modify employment protections currently available to them. Additionally, it does not affect the discretion of courts to offer community service as an alternative to incarceration."
+  ]
+ },
+ "119-hjres-215": {
+  "date": "2026-12-04T05:14:46.064Z",
+  "problems": [
+   "says what the bill does not do: \"It does not provide any alternative procedures or modifications to the rule, but simply nullifies its implementation.\""
+  ],
+  "summary": [
+   "This joint resolution expresses the disapproval of a rule issued by U.S. Immigration and Customs Enforcement (ICE) under the Department of Homeland Security. The rule establishes a fixed time period of admission and an extension of stay procedure for nonimmigrant academic students, exchange visitors, and representatives of foreign information media.",
+   "The resolution declares that Congress disapproves the rule and states that the rule shall have no force or effect. It does not provide any alternative procedures or modifications to the rule, but simply nullifies its implementation."
+  ]
+ },
+ "119-s-5163": {
+  "date": "2026-12-04T05:14:55.326Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The amendments are intended to align bonus eligibility with the performance of the Postal Service in meeting on-time delivery targets.\""
+  ],
+  "summary": [
+   "This bill amends title 39, United States Code, to restrict the approval of bonuses, awards, or other monetary compensation beyond basic pay for the Postmaster General and Deputy Postmaster General. These restrictions apply if the United States Postal Service does not meet or exceed a 95 percent on-time delivery performance for each on-time delivery target set for a market-dominant product category during a fiscal year.",
+   "The bill also requires that any report related to the Postal Service be submitted to the Postal Regulatory Commission. The amendments are intended to align bonus eligibility with the performance of the Postal Service in meeting on-time delivery targets."
+  ]
+ },
+ "119-hr-10359": {
+  "date": "2026-12-04T05:15:28.270Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, it removes paragraph (5) of section 529(b) of the Act, which previously imposed a limitation on the duration of this authority. This change allows the Secretary to continue issuing such vouchers indefinitely for products intended to treat rare pediatric diseases.\""
+  ],
+  "summary": [
+   "This bill amends the Federal Food, Drug, and Cosmetic Act to permanently extend the authority of the Secretary of Health and Human Services to award priority review vouchers for rare pediatric disease products.",
+   "Specifically, it removes paragraph (5) of section 529(b) of the Act, which previously imposed a limitation on the duration of this authority. This change allows the Secretary to continue issuing such vouchers indefinitely for products intended to treat rare pediatric diseases."
+  ]
+ },
+ "119-s-5384": {
+  "date": "2026-12-04T05:15:48.810Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill phases in the reduction of the standard workweek over a four-year period, beginning 180 days after enactment. During this period, the standard workweek gradually decreases from 38 hours to 32 hours. Employers are prohibited from reducing total workweek compensation or employee benefits for employees brought under the new provisions.\""
+  ],
+  "summary": [
+   "This bill amends the Fair Labor Standards Act of 1938 to reduce the standard workweek from 40 hours per week to 32 hours per week. It also introduces overtime pay requirements for workweeks exceeding 32 hours and for workdays exceeding 8 or 12 hours, depending on the length of the workday.",
+   "The bill phases in the reduction of the standard workweek over a four-year period, beginning 180 days after enactment. During this period, the standard workweek gradually decreases from 38 hours to 32 hours. Employers are prohibited from reducing total workweek compensation or employee benefits for employees brought under the new provisions.",
+   "The bill modifies overtime pay provisions to apply to workweeks longer than 32 hours and to workdays longer than 8 or 12 hours, with varying overtime pay rates depending on the length of the workday. It also updates references to the Fair Labor Standards Act to reflect the changes made by the Thirty-Two Hour Workweek Act."
+  ]
+ },
+ "119-s-5393": {
+  "date": "2026-12-04T05:16:57.518Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Fair Labor Standards Act of 1938 to prohibit employers in the garment industry from paying employees by piece rate and requires them to pay hourly wages not less than the federal minimum wage.\"",
+   "not supported by the bill text: \"[2] The bill requires garment manufacturers and contractors to register with the Department of Labor, submitting detailed information about their business, employees, and compliance history. Registration must occur within six months of enactment and annually thereafter, with a registration fee of at least $200 per year.\""
+  ],
+  "summary": [
+   "This bill amends the Fair Labor Standards Act of 1938 to prohibit employers in the garment industry from paying employees by piece rate and requires them to pay hourly wages not less than the federal minimum wage. It also imposes joint and several liability on brand guarantors for violations of these provisions by their contractors or subcontractors. The bill allows for incentive-based bonuses and excludes certain employees covered by specific collective bargaining agreements from these requirements.",
+   "The bill requires garment manufacturers and contractors to register with the Department of Labor, submitting detailed information about their business, employees, and compliance history. Registration must occur within six months of enactment and annually thereafter, with a registration fee of at least $200 per year. The Secretary of Labor may impose civil penalties of up to $50,000,000 for violations of these registration requirements.",
+   "The bill establishes an Undersecretary of the Garment Industry within the Department of Labor and authorizes funding for a National Domestic Garment Manufacturing Support Program. This program provides grants to eligible entities, including garment manufacturers and nonprofit workforce development organizations, to support domestic garment manufacturing through training, equipment acquisition, facility improvements, and employee education."
+  ]
+ },
+ "119-hr-10367": {
+  "date": "2026-12-04T05:18:03.121Z",
+  "problems": [
+   "the number \"$8,400\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to establish an affordability tax credit for eligible individuals, which provides a monthly credit against their taxes. The credit is $4,200 per eligible individual, or $8,400 for joint returns where both spouses are eligible individuals. The credit is subject to an income phaseout based on modified adjusted gross income.",
+   "The bill also eliminates deferral of tax for applicable taxpayers, which includes individuals and entities meeting specific income or asset thresholds. It requires immediate recognition of gain or loss on tradable and nontradable covered assets, and introduces rules for deferral recapture amounts on applicable transfers. Additionally, it modifies the treatment of capital losses for applicable taxpayers by allowing carrybacks of losses to prior years.",
+   "The bill applies various provisions of the tax code to applicable taxpayers and entities, including eliminating the adjusted gross income limitation on the net investment tax for applicable taxpayers, modifying rules for covered expatriates, and adjusting the treatment of like-kind exchanges, transfers in exchange for stock, and applicable trusts. It also includes provisions related to the treatment of foreign trusts and other entities."
+  ]
+ },
+ "119-hr-10372": {
+  "date": "2026-12-04T05:18:52.131Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Fair Labor Standards Act of 1938 to prohibit employers in the garment industry from paying employees by piece rate and requires them to pay hourly wages at least equal to the federal minimum wage.\"",
+   "not supported by the bill text: \"[2] The bill mandates that all garment manufacturers and contractors register with the Department of Labor, submitting detailed information about their business, employees, and compliance history. Registration requires payment of a fee and is subject to annual renewal.\""
+  ],
+  "summary": [
+   "This bill amends the Fair Labor Standards Act of 1938 to prohibit employers in the garment industry from paying employees by piece rate and requires them to pay hourly wages at least equal to the federal minimum wage. It also imposes joint and several liability on brand guarantors for violations of these wage requirements by their contractors or subcontractors. The bill creates exceptions for employees covered by certain collective bargaining agreements that meet specific wage and dispute resolution standards.",
+   "The bill mandates that all garment manufacturers and contractors register with the Department of Labor, submitting detailed information about their business, employees, and compliance history. Registration requires payment of a fee and is subject to annual renewal. The Secretary of Labor is authorized to issue civil penalties for noncompliance and to suspend or revoke registration certificates. A new Office of the Garment Industry is established within the Department of Labor, headed by an Undersecretary, to oversee these requirements and administer a grant program to support domestic garment manufacturing.",
+   "The grant program provides funding to eligible entities, including garment manufacturers and nonprofit workforce development organizations, to support training, equipment acquisition, facility improvements, and employee education. Grants are awarded on a competitive basis, with priority given to entities with collective bargaining agreements, minority- or women-owned businesses, and long-standing manufacturers. The bill also authorizes appropriations for the new Office and the grant program."
+  ]
+ },
+ "119-hr-10260": {
+  "date": "2026-12-04T05:22:25.507Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"It aims to ensure that individuals who choose to pursue programs of apprenticeship or on-job training receive assistance comparable to those who pursue a four-year college degree.\""
+  ],
+  "summary": [
+   "This bill amends title 38 and title 10 of the United States Code to modify provisions related to veterans' educational assistance. It aims to ensure that individuals who choose to pursue programs of apprenticeship or on-job training receive assistance comparable to those who pursue a four-year college degree.",
+   "Specifically, the bill revises the Post-9/11 Educational Assistance Program to provide a housing stipend based on the basic allowance for housing for a member with dependents in pay grade E-5. It also waives the minimum attendance requirement for individuals in Sector 23 of the North American Industry Classification System, which includes construction occupations.",
+   "The bill makes similar changes to the All-Volunteer Force Educational Assistance Program and the Educational Assistance for Members of the Selected Reserve, ensuring 100 percent monthly educational assistance and waiving the minimum attendance requirement for construction-related apprenticeship and on-job training programs."
+  ]
+ },
+ "119-hr-10337": {
+  "date": "2026-12-04T05:22:49.805Z",
+  "problems": [
+   "not supported by the bill text: \"[1] It also requires covered platforms to terminate existing accounts of covered users within 180 days of enactment and delete all personal data collected from such users within 30 days of notification.\""
+  ],
+  "summary": [
+   "This bill prohibits covered platforms from allowing individuals under the age of 16 to create or maintain an account or profile on such platforms if the platform knows the individual is a covered user. It also requires covered platforms to terminate existing accounts of covered users within 180 days of enactment and delete all personal data collected from such users within 30 days of notification.",
+   "The bill provides covered users with the ability to appeal a determination that they are a covered user through a review process implemented by the platform within 60 days of enactment. It also outlines enforcement mechanisms, including treatment of violations as unfair or deceptive acts under the Federal Trade Commission Act and allows states to bring civil actions on behalf of residents affected by violations of the bill.",
+   "Definitions in the bill specify that a covered platform is a website, software, application, or electronic service that facilitates user-generated content sharing and uses design features to promote user engagement. A covered user is an individual under the age of 16, and the bill takes effect one year after enactment."
+  ]
+ },
+ "119-hr-10332": {
+  "date": "2026-12-04T05:23:51.088Z",
+  "problems": [
+   "not supported by the bill text: \"This bill repeals Section 230 of the Communications Act of 1934, which previously provided protections for online platforms regarding liability for content created by third parties. The repeal removes these protections, potentially subjecting platforms to liability for user-generated content under other applicable laws.\""
+  ],
+  "summary": [
+   "This bill repeals Section 230 of the Communications Act of 1934, which previously provided protections for online platforms regarding liability for content created by third parties. The repeal removes these protections, potentially subjecting platforms to liability for user-generated content under other applicable laws.",
+   "The bill includes a number of conforming amendments to various statutes, including the Communications Act of 1934, the Trademark Act of 1946, Title 17 and Title 18 of the United States Code, the Controlled Substances Act, the Webb-Kenyon Act, Title 28 of the United States Code, the Daniel Anderl Judicial Security and Privacy Act of 2022, Title 31 of the United States Code, and the National Telecommunications and Information Administration Organization Act. These amendments adjust references to definitions and sections that previously relied on Section 230.",
+   "The amendments made by this bill take effect two years after the date of enactment."
+  ]
+ },
+ "119-hr-10349": {
+  "date": "2026-12-04T05:24:21.843Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The fellowships are intended to support training for mental health and substance use disorders treatment professionals who are culturally competent and familiar with the duties and stressors of emergency response providers.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to establish a pilot program known as the Public Safety Mental Health Fellowship Program. The program authorizes the Secretary of Health and Human Services to award fellowships, which may include stipends, for postbaccalaureate training in mental health and substance use disorders treatment for professionals in fields such as psychiatry, nursing, social work, psychology, and counseling.",
+   "The fellowships are intended to support training for mental health and substance use disorders treatment professionals who are culturally competent and familiar with the duties and stressors of emergency response providers. The bill defines an emergency response provider as personnel from federal, state, and local governmental and nongovernmental entities who provide emergency public safety, fire, law enforcement, emergency response, or emergency medical services.",
+   "The Secretary is required to establish the program within one year of the bill's enactment and to submit reports to Congress two and five years after the program's establishment. These reports must analyze the program's efficiency, assess its impact on patient outcomes and system costs, and include details on implementation, medical issues addressed, strategies developed, and recommendations for reauthorizing, reforming, or terminating the program. Authorization of appropriations for the program is $10,000,000 for each fiscal year from 2028 through 2033."
+  ]
+ },
+ "119-hr-10328": {
+  "date": "2026-12-04T05:24:44.304Z",
+  "problems": [
+   "not supported by the bill text: \"[2] An exception allows the Administrator to waive this prohibition if the cost to the Administration of making such loans is greater than zero for a fiscal year and directly attributable to the cost of guaranteeing the loans. The term 'qualified career law enforcement officer' is defined as an individual who has completed at least 10 years of service as a career law enforcement officer and is not the subject of a pending criminal investigation or administrative proceeding involving alleged misconduct relating to their official duties at the time of application or separation from service.\""
+  ],
+  "summary": [
+   "This bill amends the Small Business Act to provide no-collateral express loans for qualified career law enforcement officers. Specifically, it modifies section 7(a)(31) of the Act to prohibit the Administrator from collecting a guarantee fee for such loans made to qualified career law enforcement officers on or after January 1, 2027.",
+   "An exception allows the Administrator to waive this prohibition if the cost to the Administration of making such loans is greater than zero for a fiscal year and directly attributable to the cost of guaranteeing the loans. The term 'qualified career law enforcement officer' is defined as an individual who has completed at least 10 years of service as a career law enforcement officer and is not the subject of a pending criminal investigation or administrative proceeding involving alleged misconduct relating to their official duties at the time of application or separation from service."
+  ]
+ },
+ "119-hr-10323": {
+  "date": "2026-12-04T05:25:48.316Z",
+  "problems": [
+   "the number \"36\" is not in the bill text",
+   "the number \"34\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Fair Labor Standards Act of 1938 to reduce the standard workweek from 40 hours per week to 32 hours per week. It also establishes overtime pay requirements for workweeks longer than 32 hours and for workdays exceeding 8 or 12 hours, specifying different overtime pay rates for different ranges of hours worked.",
+   "The bill phases in the reduction of the standard workweek over a four-year period, beginning with a 38-hour workweek 180 days after enactment, followed by reductions to 36 hours in the second year, 34 hours in the third year, and finally 32 hours after the third year. Employers are prohibited from reducing total workweek compensation or employee benefits for employees brought under the new overtime provisions.",
+   "The bill also modifies provisions related to the application of overtime rules, ensuring that the changes apply to workweeks and workdays, and updates references to the new law throughout the text."
+  ]
+ },
+ "119-hr-10310": {
+  "date": "2026-12-04T05:26:47.608Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The revision is intended to prohibit politically-oriented recorded message telephone calls to numbers listed on the registry.\"",
+   "states an intent the bill text doesn't state: \"This type of call is intended to promote, advertise, campaign, or solicit donations for or against a political candidate or regarding a political issue, or includes the name of a political candidate.\""
+  ],
+  "summary": [
+   "This bill requires the Federal Trade Commission (FTC) to revise the regulations of the \"do-not-call\" registry under the Telemarketing Sales Rule. The revision is intended to prohibit politically-oriented recorded message telephone calls to numbers listed on the registry.",
+   "A \"politically-oriented recorded message telephone call\" is defined as an outbound call in which the person answering cannot speak directly with another person and instead hears a recorded message. This type of call is intended to promote, advertise, campaign, or solicit donations for or against a political candidate or regarding a political issue, or includes the name of a political candidate.",
+   "The FTC must complete this revision not later than 180 days after the enactment of this Act, and the changes apply to all telephone numbers listed on the \"do-not-call\" registry."
+  ]
+ },
+ "119-hr-10226": {
+  "date": "2026-12-04T05:29:10.372Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The prohibition also applies to state and local law enforcement officers who enforce immigration laws under section 287(g) of the Immigration and Nationality Act. This includes any law enforcement officer using such devices in the course of immigration enforcement activities.\""
+  ],
+  "summary": [
+   "This bill prohibits the use of shock gloves by Federal law enforcement officers when enforcing immigration laws. The Secretary of Homeland Security is required to implement this prohibition.",
+   "The prohibition also applies to state and local law enforcement officers who enforce immigration laws under section 287(g) of the Immigration and Nationality Act. This includes any law enforcement officer using such devices in the course of immigration enforcement activities.",
+   "The term 'shock glove' is defined as a glove that may deliver an electric shock when applied directly to the body of an individual, including the CTG-5 G.L.O.V.E conductive distraction and de-escalation device. The term 'immigration laws' is defined in accordance with section 101(a) of the Immigration and Nationality Act."
+  ]
+ },
+ "119-hr-10273": {
+  "date": "2026-12-04T05:29:42.458Z",
+  "problems": [
+   "the number \"40\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Fair Labor Standards Act of 1938 to increase labor protections for agricultural workers. It modifies the overtime requirements for agricultural employees, establishing a phased reduction in the maximum number of hours that can be worked in a workweek before overtime pay is required, beginning in 2027 and gradually decreasing to 40 hours by 2030. For employers with 25 or fewer employees, these changes are delayed until 2033.",
+   "The bill also removes certain exemptions for agricultural workers, including the exemption for family members of the employer and several other exemptions related to agricultural labor. It updates definitions and conforming provisions in the Fair Labor Standards Act and the Migrant and Seasonal Agricultural Worker Protection Act to align with these changes."
+  ]
+ },
+ "119-hr-10189": {
+  "date": "2026-12-04T05:45:20.051Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to apply to incidents and vulnerabilities arising from the development, testing, procurement, fielding, or operation of artificial intelligence systems.\""
+  ],
+  "summary": [
+   "This bill amends title 10, United States Code, to require the Secretary of Defense to establish a centralized program for the reporting, tracking, analysis, and remediation of covered AI incidents and covered AI vulnerabilities within the Department of Defense. The program is intended to apply to incidents and vulnerabilities arising from the development, testing, procurement, fielding, or operation of artificial intelligence systems.",
+   "The program must be designed using practices from established safety and vulnerability reporting programs, emphasize non-punitive reporting, and include mechanisms for timely access to logs and system data. The Secretary must designate an official to oversee the program, receive and standardize reports, and issue guidance or recommendations as needed. The bill also requires the protection of sensitive information and prohibits retaliation against individuals who report incidents or vulnerabilities in good faith.",
+   "The Secretary is required to submit an annual report to the congressional defense committees from 2027 through 2031, detailing the number of reports, categorizations, trends, corrective actions, and any recommendations for policy changes. Definitions for key terms, such as 'covered AI incident' and 'covered AI vulnerability,' are included in the bill."
+  ]
+ },
+ "119-hr-10175": {
+  "date": "2026-12-04T05:47:51.974Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill repeals section 338 of the Tariff Act of 1930, which granted the President authority to impose tariffs or other duties on imports from countries that impose trade restrictions on U.S. exports. The repeal removes this authority and renders any Presidential proclamations issued under section 338 void.\""
+  ],
+  "summary": [
+   "This bill repeals section 338 of the Tariff Act of 1930, which granted the President authority to impose tariffs or other duties on imports from countries that impose trade restrictions on U.S. exports. The repeal removes this authority and renders any Presidential proclamations issued under section 338 void.",
+   "The bill also requires the President to take actions necessary to refund any tariffs or other duties that were imposed and collected before, on, or after the enactment of this Act as a result of the implementation of a Presidential proclamation or other action issued under section 338 of the Tariff Act of 1930."
+  ]
+ },
+ "119-hr-10166": {
+  "date": "2026-12-04T05:50:47.743Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, it adds the term 'social media influencer' to the definition of individuals subject to the Act, requiring them to register if they act on behalf of foreign principals.\""
+  ],
+  "summary": [
+   "This bill amends the Foreign Agents Registration Act to include social media influencers within its scope. Specifically, it adds the term 'social media influencer' to the definition of individuals subject to the Act, requiring them to register if they act on behalf of foreign principals.",
+   "A 'social media influencer' is defined as any person with a monetized social media account on a social media platform. The term 'social media platform' is defined using the definition from the Trafficking Victims Prevention and Protection Reauthorization Act of 2022."
+  ]
+ },
+ "119-hr-10154": {
+  "date": "2026-12-04T05:52:02.955Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new standards or impose additional regulatory requirements beyond the concurrence process outlined in the Clean Air Act.\""
+  ],
+  "summary": [
+   "This bill amends the Clean Air Act to require concurrence from the Secretaries of Agriculture, Energy, Interior, and Transportation before the adoption and enforcement of certain state emissions standards. Specifically, it modifies Section 209 of the Clean Air Act by adding these concurrence requirements after the notice and opportunity for public hearing process.",
+   "The amendments apply to requests for waivers or authorizations submitted on or after the date of enactment of this Act. The bill does not establish new standards or impose additional regulatory requirements beyond the concurrence process outlined in the Clean Air Act."
+  ]
+ },
+ "119-hr-10150": {
+  "date": "2026-12-04T05:52:54.056Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The exclusivity period is intended to apply to botanical drugs that are approved under the same standards of safety and effectiveness as other drugs regulated by the Food and Drug Administration.\""
+  ],
+  "summary": [
+   "This bill amends the Federal Food, Drug, and Cosmetic Act to establish a 12-year period of market exclusivity for botanical drugs approved under section 505(b)(1) of the Act. This exclusivity period applies to applications submitted after the date of enactment of the amendment and prevents other applications referencing or relying on the approved botanical drug from becoming effective during this period.",
+   "The term 'botanical drug' is defined as a drug subject to section 505(a) of the Act, as determined by the Secretary of Health and Human Services through regulation. The exclusivity period is intended to apply to botanical drugs that are approved under the same standards of safety and effectiveness as other drugs regulated by the Food and Drug Administration."
+  ]
+ },
+ "119-hr-10147": {
+  "date": "2026-12-04T05:53:59.172Z",
+  "problems": [
+   "not supported by the bill text: \"The specific duty rates and applicable countries for both new subheadings are detailed in the text of the bill.\""
+  ],
+  "summary": [
+   "This bill amends the Harmonized Tariff Schedule of the United States to establish a new subheading in chapter 39 for silicone prosthetic breasts intended for use with mastectomy brassieres. The new subheading, 3926.20.61, is effective for goods entered for consumption or withdrawn from warehouse for consumption on or after January 1, 2027.",
+   "The bill also amends chapter 90 of the Harmonized Tariff Schedule to establish a new subheading, 9021.10.60, for mastectomy brassieres. This subheading is effective for goods entered for consumption or withdrawn from warehouse for consumption on or after January 1, 2027. The specific duty rates and applicable countries for both new subheadings are detailed in the text of the bill."
+  ]
  }
 }
