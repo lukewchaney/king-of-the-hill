@@ -508,5 +508,155 @@
    "This bill amends the Internal Revenue Code of 1986 to extend the small agri-biodiesel producer credit. Specifically, it modifies the expiration date of the credit from December 31, 2026, to December 31, 2029.",
    "The change applies to producers of biodiesel derived from agricultural sources who qualify for the credit under section 40A of the Internal Revenue Code. The extension does not alter the eligibility criteria or the amount of the credit, only its duration."
   ]
+ },
+ "119-sres-912": {
+  "date": "2026-12-03T23:41:11.157Z",
+  "problems": [
+   "describes the bill's progress in Congress: \"This resolution recognizes the 50th anniversary of the Hyde Amendment, which was introduced in 1976 and has been included in Federal appropriations bills for 50 years.\""
+  ],
+  "summary": [
+   "This resolution recognizes the 50th anniversary of the Hyde Amendment, which was introduced in 1976 and has been included in Federal appropriations bills for 50 years. It acknowledges the amendment's role in preventing the use of Federal taxpayer funds for elective abortions.",
+   "The resolution honors the legacy of Congressman Henry J. Hyde and affirms the principle that Federal taxpayers should not be compelled to fund abortions in violation of their religious, moral, medical, or ethical convictions. It also recognizes the lives saved by the Hyde Amendment and encourages reflection on the history and significance of the amendment.",
+   "The resolution commemorates the adoption of the Hyde Amendment and its continued inclusion in Federal appropriations bills. It affirms the bipartisan support for the policy and acknowledges the efforts of individuals and organizations that have worked to preserve protections for unborn children."
+  ]
+ },
+ "119-s-5504": {
+  "date": "2026-12-03T23:45:11.931Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to improve the cyber workforce pipeline, enhance military cyber training, and leverage existing scholarship and fellowship opportunities.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Defense to establish a pilot program within one year of enactment under the Defense Cyber Workforce Framework. The program involves partnerships between advanced cyberspace operations and information aggressor units of the Department of Defense and institutions of higher education recognized in the National Centers of Academic Excellence in Cybersecurity program for Cyber Research, Cyber Defense, or Cyber Operations by the National Security Agency.",
+   "The pilot program must include the establishment of a research cell, creation of an assessment framework, evaluation of curricula for participating students, and tracking of students' participation to assess future employment outcomes. The program is intended to improve the cyber workforce pipeline, enhance military cyber training, and leverage existing scholarship and fellowship opportunities.",
+   "The pilot program is scheduled to terminate on September 30, 2031."
+  ]
+ },
+ "119-hr-10532": {
+  "date": "2026-12-03T23:46:03.873Z",
+  "problems": [
+   "says what the bill does not do: \"The bill also includes a rule of construction clarifying that it does not apply to animals with terminal or untreatable conditions, those prohibited by other federal laws, or those involved in ongoing research.\""
+  ],
+  "summary": [
+   "This bill requires covered research facilities receiving federal funding to make reasonable efforts to transfer companion animals—dogs and cats no longer needed for research, testing, breeding, or educational purposes—to qualified animal adoption organizations. Such transfers are required unless a licensed veterinarian certifies that the animal cannot be transferred due to medical unsuitability, public health or safety risks, or an inability to adapt to a new environment.",
+   "The bill defines key terms, including 'covered research facility,' 'companion animal,' and 'qualified animal adoption organization,' and specifies that the Secretary of Health and Human Services, in consultation with the Secretary of Agriculture, must promulgate regulations to implement the provisions within one year of enactment. The bill also includes a rule of construction clarifying that it does not apply to animals with terminal or untreatable conditions, those prohibited by other federal laws, or those involved in ongoing research."
+  ]
+ },
+ "119-hr-10593": {
+  "date": "2026-12-03T23:48:21.347Z",
+  "problems": [
+   "says what the bill does not do: \"This change does not alter the eligibility criteria, payment amounts, or administrative procedures of the PILT program, but it ensures that the program remains in effect without requiring further legislative action.\""
+  ],
+  "summary": [
+   "This bill amends section 6906 of title 31, United States Code, to permanently authorize the Payment in Lieu of Taxes (PILT) program. Currently, the PILT program is authorized through fiscal year 2019, but this bill changes that to ensure the program is authorized for each fiscal year.",
+   "The amendment removes the limitation on the duration of the PILT program's authorization, making it a permanent feature of the United States Code. This change does not alter the eligibility criteria, payment amounts, or administrative procedures of the PILT program, but it ensures that the program remains in effect without requiring further legislative action."
+  ]
+ },
+ "119-hr-10596": {
+  "date": "2026-12-03T23:51:27.906Z",
+  "problems": [
+   "not supported by the bill text: \"The amendment applies to the grant program established under section 1465(d) of the Safe Drinking Water Act. The revised funding levels take effect beginning in fiscal year 2027 and continue through fiscal year 2029.\""
+  ],
+  "summary": [
+   "This bill amends the Safe Drinking Water Act by reauthorizing the drinking water fountain replacement for schools grant program. It changes the funding authorization for the program from $5,000,000 per fiscal year for 2019 through 2021 to $7,000,000 per fiscal year for 2027 through 2029.",
+   "The amendment applies to the grant program established under section 1465(d) of the Safe Drinking Water Act. The revised funding levels take effect beginning in fiscal year 2027 and continue through fiscal year 2029."
+  ]
+ },
+ "119-s-5557": {
+  "date": "2026-12-03T23:51:58.803Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program aims to support the development of technical standards, guidelines, best practices, and methodologies for these fields, as well as to improve the accuracy, interoperability, and reliability of biological data and materials.\""
+  ],
+  "summary": [
+   "This bill amends the National Institute of Standards and Technology (NIST) Act to establish a Biometrology Laboratory Program focused on measurement research in engineering biology, biomanufacturing, and biotechnology. The program aims to support the development of technical standards, guidelines, best practices, and methodologies for these fields, as well as to improve the accuracy, interoperability, and reliability of biological data and materials.",
+   "The Biometrology Laboratory Program includes activities such as supporting basic measurement science research, expanding measurement infrastructure, convening stakeholders to develop technical roadmaps, providing access to user facilities, and fostering collaborative partnerships. It also requires the Director of NIST to coordinate with relevant federal agencies, the Manufacturing USA Program, and the Biomass Research and Development Board. The program mandates the submission of an implementation plan and a report on the program's progress within specified timeframes.",
+   "The bill also includes definitions for key terms related to biotechnology, engineering biology, and the bioeconomy, and amends other sections of the Research and Development, Competition, and Innovation Act to repeal and reorganize certain provisions."
+  ]
+ },
+ "119-s-5518": {
+  "date": "2026-12-03T23:52:48.519Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also creates the National Service for America's Future Program, which provides paid service-to-career pathways into jobs requiring human judgment, trust, physical presence, communication, empathy, and relationship-based work. It includes provisions for entrepreneurship programs, small business support, and access to capital and technical assistance for emerging entrepreneurs. Additionally, it modifies unemployment insurance to provide a floor on the number of weeks, minimum replacement of wages, and maximum benefit, and includes provisions for training workers for the future workforce.\""
+  ],
+  "summary": [
+   "The bill establishes the Artificial Intelligence Horizon Fund, which is administered by the Secretary of Labor to invest in programs aimed at expanding economic security, quality jobs, and community benefits while mitigating harms from the increased adoption of artificial intelligence. The Fund is financed through taxes on digital advertising revenue, artificial intelligence services, and excess profits from artificial intelligence development, with additional funding provided as a repayable advance. The Artificial Intelligence Advisory Council is created to oversee the allocation of the Fund and provide guidance to the President and Secretary of Labor.",
+   "The bill also creates the National Service for America's Future Program, which provides paid service-to-career pathways into jobs requiring human judgment, trust, physical presence, communication, empathy, and relationship-based work. It includes provisions for entrepreneurship programs, small business support, and access to capital and technical assistance for emerging entrepreneurs. Additionally, it modifies unemployment insurance to provide a floor on the number of weeks, minimum replacement of wages, and maximum benefit, and includes provisions for training workers for the future workforce."
+  ]
+ },
+ "119-hr-10561": {
+  "date": "2026-12-03T23:56:10.093Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The grants are intended to support participating partnerships, which may include treatment providers, employers, education providers, and community-based organizations, in delivering services and activities to specific populations of workers affected by substance use disorder.\""
+  ],
+  "summary": [
+   "This bill amends the Workforce Innovation and Opportunity Act to establish a pilot program that provides grants to eligible entities, such as State or local boards, to address the economic and workforce impacts of substance use disorder. The grants are intended to support participating partnerships, which may include treatment providers, employers, education providers, and community-based organizations, in delivering services and activities to specific populations of workers affected by substance use disorder.",
+   "Eligible entities must apply for grants and demonstrate the economic and workforce impacts of substance use disorder in their service areas. Funds may be used to engage employers, provide supportive services, offer career and job training, and promote proven strategies. The program requires performance accountability through quarterly reports and independent evaluations to assess the impact on employment outcomes for individuals with substance use disorders.",
+   "The bill authorizes appropriations for the pilot program, with amounts increasing annually from $25 million in fiscal year 2027 to $37.5 million in fiscal year 2032. Administrative costs for the program are limited to 5 percent of the funds available under the authorization."
+  ]
+ },
+ "119-s-5524": {
+  "date": "2026-12-03T23:56:28.371Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The grants are intended to support participating partnerships, which may include treatment providers, employers, education providers, and community-based organizations, in delivering services and activities to specific populations of workers affected by substance use disorder.\""
+  ],
+  "summary": [
+   "This bill amends the Workforce Innovation and Opportunity Act to establish a pilot program that provides grants to eligible entities, such as State or local boards, to address the economic and workforce impacts of substance use disorder. The grants are intended to support participating partnerships, which may include treatment providers, employers, education providers, and community-based organizations, in delivering services and activities to specific populations of workers affected by substance use disorder.",
+   "Eligible entities must submit applications that demonstrate the economic and workforce impacts of substance use disorder in their service area and outline the services and activities they will carry out. These services may include engaging employers, providing supportive services, offering career and job training, and promoting proven strategies. Funds may be used for these activities, with limitations on administrative costs and supportive services.",
+   "The bill authorizes appropriations for the pilot program, with amounts increasing annually from $25 million in fiscal year 2027 to $37.5 million in fiscal year 2032. It also requires the Secretary to establish quarterly reporting requirements and ensure an independent evaluation of the program's impact on the employment of individuals with substance use disorders."
+  ]
+ },
+ "119-hr-10599": {
+  "date": "2026-12-03T23:57:58.948Z",
+  "problems": [
+   "says what the bill does not do: \"This change does not alter the requirement to pay premiums but allows for a broader interpretation of coverage loss in certain situations.\""
+  ],
+  "summary": [
+   "This bill amends title XVIII of the Social Security Act to provide flexibility in the treatment of nonpayment of Medicare prescription drug plan premiums. Specifically, it modifies section 1860D-1(b)(3)(A)(iii) by allowing the Secretary of Health and Human Services to specify through rulemaking circumstances under which a loss of coverage due to nonpayment of premiums may be treated as involuntary.",
+   "The amendment permits the Secretary to establish conditions through rulemaking that could result in coverage termination being considered involuntary, even if it arises from a failure to pay premiums. This change does not alter the requirement to pay premiums but allows for a broader interpretation of coverage loss in certain situations."
+  ]
+ },
+ "119-hres-1584": {
+  "date": "2026-12-03T23:59:03.010Z",
+  "problems": [
+   "describes the bill's progress in Congress: \"This resolution recognizes the 50th anniversary of the Hyde Amendment, which was introduced in 1976 and has been included in Federal appropriations bills for 50 years.\""
+  ],
+  "summary": [
+   "This resolution recognizes the 50th anniversary of the Hyde Amendment, which was introduced in 1976 and has been included in Federal appropriations bills for 50 years. It acknowledges the amendment's role in preventing the use of Federal taxpayer funds to pay for elective abortions.",
+   "The resolution honors the legacy of Congressman Henry J. Hyde and affirms the principle that Federal taxpayers should not be compelled to fund abortions in violation of their religious, moral, medical, or ethical convictions. It also recognizes the lives saved by the Hyde Amendment and encourages reflection on the history and significance of the amendment.",
+   "The resolution commemorates the adoption of the Hyde Amendment and its continued inclusion in Federal appropriations bills. It affirms the bipartisan support for the policy and acknowledges the efforts of individuals and organizations that have worked to preserve protections for unborn children over the past five decades."
+  ]
+ },
+ "119-hr-10607": {
+  "date": "2026-12-04T00:04:02.194Z",
+  "problems": [
+   "describes editing steps (punctuation, renumbering) instead of what the change means: \"It also makes conforming amendments to other sections of the Code to reflect these changes, including updating headings, removing outdated provisions, and redesignating sections where necessary.\""
+  ],
+  "summary": [
+   "The bill repeals excise taxes on diesel fuel under the Internal Revenue Code of 1986, including the repeal of section 4041(a)(1) and amendments to section 4081(a)(2)(A). It also makes conforming amendments to other sections of the Code to reflect these changes, including updating headings, removing outdated provisions, and redesignating sections where necessary.",
+   "The bill requires the Secretary of the Treasury to transfer amounts from the general fund to the Highway Trust Fund and the Leaking Underground Storage Tank Trust Fund to offset the revenue loss from the repealed excise taxes on diesel fuel.",
+   "The bill establishes a refinery construction investment credit, allowing a 35 percent credit for qualified investment in new refinery facilities constructed between the enactment date and January 1, 2032, and placed in service before January 1, 2037. It also creates a refinery production credit of 5 cents per gallon of gasoline or diesel produced at qualified newly constructed refineries and sold to unrelated persons. Additionally, it makes permanent a special allowance for new refinery construction under the Internal Revenue Code."
+  ]
+ },
+ "119-s-5501": {
+  "date": "2026-12-04T00:04:25.883Z",
+  "problems": [
+   "not supported by the bill text: \"[2] By removing these terms, the exemption that previously excluded the Snettisham Hydroelectric Project from the application of the Federal Power Act is no longer in effect for that project or its purchaser.\""
+  ],
+  "summary": [
+   "This bill amends the Alaska Power Administration Asset Sale and Termination Act to modify an exemption from the Federal Power Act. Specifically, it removes references to the Snettisham Hydroelectric Project and the Snettisham Purchaser from Section 104(b) of the Act.",
+   "By removing these terms, the exemption that previously excluded the Snettisham Hydroelectric Project from the application of the Federal Power Act is no longer in effect for that project or its purchaser."
+  ]
+ },
+ "119-hr-10578": {
+  "date": "2026-12-04T00:06:09.473Z",
+  "problems": [
+   "the number \"2031\" is not in the bill text",
+   "the number \"2031\" is not in the bill text",
+   "the number \"2031\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Wagner-Peyser Act to authorize the collection of labor market flow data through a monthly establishment survey, focusing on job openings, hiring, and separations, grouped by industry, occupation, and geographic area. The data will be published monthly and will be used to assess labor demand changes related to technological advancements, including artificial intelligence. Authorization of appropriations for this provision is $8 million annually for fiscal years 2027 through 2031.",
+   "The bill also mandates the collection of time-use and labor force participation data through a recurring household survey, measuring how individuals allocate time across various activities. This data will be used to evaluate the impact of emerging technologies on work patterns and labor force participation, with annual publication and an authorization of appropriations of $5 million annually for fiscal years 2027 through 2031.",
+   "Additionally, the bill requires the collection of longitudinal labor market data through surveys that follow individuals over extended periods, assessing employment, earnings, and occupational mobility. New survey cohorts will be initiated every 10 years, with an authorization of appropriations of $20 million annually for fiscal years 2027 through 2031. The bill also directs the Census Bureau to incorporate questions on artificial intelligence adoption into the Business Trends and Outlook Survey, with quarterly publication of data and a 10-year sunset provision."
+  ]
  }
 }
