@@ -1137,5 +1137,260 @@
    "This bill amends the Harmonized Tariff Schedule of the United States to establish a new subheading in chapter 39 for silicone prosthetic breasts intended for use with mastectomy brassieres. The new subheading, 3926.20.61, is effective for goods entered for consumption or withdrawn from warehouse for consumption on or after January 1, 2027.",
    "The bill also amends chapter 90 of the Harmonized Tariff Schedule to establish a new subheading, 9021.10.60, for mastectomy brassieres. This subheading is effective for goods entered for consumption or withdrawn from warehouse for consumption on or after January 1, 2027. The specific duty rates and applicable countries for both new subheadings are detailed in the text of the bill."
   ]
+ },
+ "119-hr-10135": {
+  "date": "2026-12-04T05:56:42.856Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This bill prohibits the Federal Government from exercising eminent domain over agricultural land if a feasible alternative to the public use for which the Government seeks to exercise eminent domain is available.\"",
+   "states an intent the bill text doesn't state: \"Agricultural land is defined as land in the United States that is used, as of the date on which the Government seeks to exercise eminent domain, or has been used during the previous 5-year period, for farming, ranching, forestry production, or timber production.\""
+  ],
+  "summary": [
+   "This bill prohibits the Federal Government from exercising eminent domain over agricultural land if a feasible alternative to the public use for which the Government seeks to exercise eminent domain is available. The prohibition does not apply to any exercise of eminent domain that commenced before the date of enactment of this Act.",
+   "Agricultural land is defined as land in the United States that is used, as of the date on which the Government seeks to exercise eminent domain, or has been used during the previous 5-year period, for farming, ranching, forestry production, or timber production. Land not exceeding ten acres in the aggregate, if the annual gross receipts from the sale of the farm, ranch, forestry, or timber products produced thereon do not exceed $1,000, is not included in this definition."
+  ]
+ },
+ "119-hr-10130": {
+  "date": "2026-12-04T05:57:05.098Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The Initiative is intended to prepare the Department of the Army for the integration of quantum computing, quantum-enabled technologies, and advanced computing capabilities into future operational, intelligence, logistics, and command-and-control missions.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of the Army to establish an Army Quantum Readiness and Advanced Computing Initiative. The Initiative is intended to prepare the Department of the Army for the integration of quantum computing, quantum-enabled technologies, and advanced computing capabilities into future operational, intelligence, logistics, and command-and-control missions.",
+   "The Initiative must identify Army operational applications of quantum computing, assess infrastructure requirements, evaluate acquisition pathways, leverage partnerships, develop a workforce strategy, and establish pilot projects. The Secretary may also conduct demonstration activities to evaluate advanced computing architectures, quantum-enabled artificial intelligence applications, post-quantum cybersecurity capabilities, resilient networking architectures, and necessary infrastructure.",
+   "Within 270 days of the enactment of this Act, the Secretary of the Army must submit a report to the congressional defense committees that includes descriptions of Army quantum readiness requirements, recommended infrastructure investments, workforce and educational requirements, recommended pilot and demonstration activities, and legislative or acquisition authorities necessary to accelerate Army quantum readiness."
+  ]
+ },
+ "119-hr-10120": {
+  "date": "2026-12-04T05:57:31.465Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This bill establishes the National Flood Impact Reduction and Resilience Program, which is designed to reduce losses of life and property from floods through a coordinated federal effort.\"",
+   "states an intent the bill text doesn't state: \"The Program is intended to work in cooperation with state, local, and tribal governments, academia, and the private sector to improve understanding of floods and their impacts and to develop and encourage the implementation of effective measures to reduce those impacts.\""
+  ],
+  "summary": [
+   "This bill establishes the National Flood Impact Reduction and Resilience Program, which is designed to reduce losses of life and property from floods through a coordinated federal effort. The Program is intended to work in cooperation with state, local, and tribal governments, academia, and the private sector to improve understanding of floods and their impacts and to develop and encourage the implementation of effective measures to reduce those impacts.",
+   "The Program's activities include developing effective measures for flood impact reduction and resilience, promoting the adoption of such measures through grants, contracts, cooperative agreements, and technical assistance, and improving understanding of floods through interdisciplinary research. The bill also creates an Interagency Coordinating Committee on Flood Impact Reduction and Resilience, chaired by the Chief of the Army Corps of Engineers, to oversee the planning, management, and coordination of the Program.",
+   "The Interagency Coordinating Committee is responsible for developing a strategic plan and management plan for the Program, creating a coordinated interagency budget, and developing memorandums of understanding with relevant federal agencies. An Advisory Committee on Flood Impact Reduction and Resilience is also established to provide advice on the Program's implementation and to assess its effectiveness and management."
+  ]
+ },
+ "119-hr-10127": {
+  "date": "2026-12-04T05:57:58.427Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not provide exceptions for research conducted outside of Federal funding or for research that does not fall under the defined categories of covered research.\""
+  ],
+  "summary": [
+   "This bill prohibits the use of Federal funds to conduct, support, or fund research that studies the effects of gender-related medical treatment or any other means of altering the body or physical appearance of a person to no longer correspond to the sex of such person. The prohibition applies to research that involves procedures such as surgeries, hormone treatments, or puberty blockers, as defined in the bill.",
+   "The bill defines key terms, including 'covered research,' 'gender-related medical treatment,' 'sex,' 'male,' and 'female.' These definitions specify the types of medical treatments and procedures that are subject to the prohibition. The bill does not provide exceptions for research conducted outside of Federal funding or for research that does not fall under the defined categories of covered research."
+  ]
+ },
+ "119-hr-10116": {
+  "date": "2026-12-04T05:59:19.352Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to support mental health, stress reduction, family services, and suicide prevention for emergency medical services (EMS) personnel and first responders.\""
+  ],
+  "summary": [
+   "This bill amends title 23, United States Code, by adding a new section, 409, to establish an EMS and First Responder Wellness Grant Program. The program is intended to support mental health, stress reduction, family services, and suicide prevention for emergency medical services (EMS) personnel and first responders.",
+   "Eligible entities for grants under the program include Federal, State, Tribal, or local fire services that supply emergency medical services, emergency medical services agencies, and dispatch centers. Funds may be used for evidence-based stress reduction and mental health services, suicide prevention and intervention services, confidential counseling and peer support, family support services, and outreach, education, and technical assistance.",
+   "The program is authorized to be appropriated $7,500,000 for each of fiscal years 2028 through 2032. The program is carried out through the Office of Emergency Medical Services of the National Highway Traffic Safety Administration."
+  ]
+ },
+ "119-hr-10110": {
+  "date": "2026-12-04T05:59:33.084Z",
+  "problems": [
+   "not supported by the bill text: \"[1] The disclosure must be made to renters.\""
+  ],
+  "summary": [
+   "This bill requires entities that use algorithms to recommend or set prices for rental accommodation to clearly disclose that an algorithm was used to determine monthly rates. The disclosure must be made to renters.",
+   "The Federal Trade Commission (FTC) is authorized to enforce this requirement as if it were a regulation under the FTC Act, including through penalties and legal actions. States may also bring civil actions on behalf of residents if they believe violations have occurred, with notice to the FTC.",
+   "Individuals who are injured by violations of this requirement may bring a private lawsuit in federal court to seek injunctive relief or damages, including a minimum of $10,000 per violation. The bill defines a 'pricing algorithm' as any computational process used to recommend or set prices, including those based on machine learning or artificial intelligence."
+  ]
+ },
+ "119-hr-10085": {
+  "date": "2026-12-04T05:59:53.866Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Workforce Innovation and Opportunity Act to increase the percentage of funds that must be reserved for incumbent worker training and transitional jobs programs from 20% to 30%, and increases the percentage of funds that must be reserved for dislocated worker programs from 10% to 15%.\""
+  ],
+  "summary": [
+   "This bill amends the Workforce Innovation and Opportunity Act to increase the percentage of funds that must be reserved for incumbent worker training and transitional jobs programs from 20% to 30%, and increases the percentage of funds that must be reserved for dislocated worker programs from 10% to 15%.",
+   "The bill also requires states implementing incumbent worker training programs to report performance levels achieved for those programs with respect to primary performance indicators, which will be used by the state and the Secretary of Labor, in conjunction with the Secretary of Education, to adjust performance levels for adult and dislocated worker programs.",
+   "Additionally, the bill expands the flexibility of one-stop operators by allowing local boards to serve as one-stop operators, provided they enter into a written agreement with the chief elected official and Governor, and comply with applicable conflict of interest policies and other requirements."
+  ]
+ },
+ "119-hr-10103": {
+  "date": "2026-12-04T06:01:32.206Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to support pre-filing efforts to resolve disputes between landlords and tenants before formal eviction proceedings are initiated.\""
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of Housing and Urban Development to establish a pilot program that provides grants to units of general local government to establish or expand eviction diversion programs. The program is intended to support pre-filing efforts to resolve disputes between landlords and tenants before formal eviction proceedings are initiated.",
+   "Eligible entities must use grant funds to implement programs that include written tenant notifications, a 30-day good-faith participation period, and dispute resolution procedures such as rental assistance, mediation, and housing counseling. The Secretary may provide technical assistance, including model forms for tenant notices. Eligible entities must submit annual reports to the Secretary, including data on cases, costs, and participant demographics.",
+   "The pilot program is authorized for fiscal years 2026 through 2030, with $300 million appropriated annually. The program will terminate on December 31, 2030. The Department of Housing and Urban Development's Inspector General is required to assess the program's implementation at least twice during the pilot period."
+  ]
+ },
+ "119-hr-10074": {
+  "date": "2026-12-04T06:08:20.181Z",
+  "problems": [
+   "says what the bill does not do: \"The bill also specifies that it does not alter the total funding amounts available for capital improvement projects in insular areas under the funding agreement or other applicable laws.\""
+  ],
+  "summary": [
+   "This bill, titled the 'Affordable Power for the Northern Marianas Act,' establishes specific allocations of funding for the Commonwealth of the Northern Mariana Islands (CNMI) under the funding agreement entered into pursuant to section 702 of the Covenant to Establish a Commonwealth of the Northern Mariana Islands in Political Union with the United States of America. For fiscal year 2027 and each fiscal year thereafter, $15,000,000 is allocated for capital improvement projects in the CNMI.",
+   "Of the allocated amount, not more than $3,000,000 is designated for addressing immigration, labor, or law enforcement issues in the CNMI. The remaining funds are to be used for capital infrastructure projects that improve the affordability, reliability, efficiency, resilience, and stability of the CNMI's electric energy generation system. The Secretary of the Interior is required to prioritize funds for immigration, labor, or law enforcement purposes before allocating funds for infrastructure projects.",
+   "For infrastructure projects, priority is given to those that reduce or stabilize electricity rates, reduce fuel or operating costs, improve system efficiency, or reduce the frequency and economic impact of service interruptions. These projects must be carried out by or for the benefit of the Commonwealth Utilities Corporation or its successor public utility. No local matching or cost-sharing requirements apply to such projects. The bill also specifies that it does not alter the total funding amounts available for capital improvement projects in insular areas under the funding agreement or other applicable laws."
+  ]
+ },
+ "119-s-5304": {
+  "date": "2026-12-04T06:16:54.627Z",
+  "problems": [
+   "the number \"40\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Fair Labor Standards Act of 1938 to provide increased labor protections for agricultural workers. It modifies the overtime requirements under section 7 by establishing a phased reduction in the maximum number of hours agricultural workers can be employed in a workweek before being entitled to overtime pay, beginning in 2027 and gradually decreasing to 40 hours by 2030. For employers with 25 or fewer employees, these changes are delayed until 2033.",
+   "The bill also removes certain exemptions for agricultural work by amending section 13 of the Fair Labor Standards Act. It eliminates exemptions that allowed family members of employers to be excluded from overtime and other protections, and removes specific exemptions related to agricultural labor. Additionally, it makes conforming amendments to the Fair Labor Standards Act and the Migrant and Seasonal Agricultural Worker Protection Act to align with these changes."
+  ]
+ },
+ "119-s-5279": {
+  "date": "2026-12-04T06:17:03.361Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The designation is intended to promote the observance of the month through appropriate programs, ceremonies, and activities that enhance civics education and historical literacy.\""
+  ],
+  "summary": [
+   "This bill amends title 36, United States Code, to designate November as National American History and Founders Month. The designation is intended to promote the observance of the month through appropriate programs, ceremonies, and activities that enhance civics education and historical literacy.",
+   "The bill adds a new section to chapter 1 of part A of subtitle I of title 36, United States Code, which designates November as National American History and Founders Month and requests the President and state and local officials to issue annual proclamations encouraging observance of the month. It also updates the table of sections for the chapter to reflect the addition of the new section."
+  ]
+ },
+ "119-sres-841": {
+  "date": "2026-12-04T06:18:47.171Z",
+  "problems": [
+   "not supported by the bill text: \"[3] The resolution encourages the United States Government to provide strong security guarantees for Ukraine and to incorporate lessons learned from Ukraine's defense innovations into U.S. military readiness. It also encourages Ukraine to continue implementing reforms to combat corruption, strengthen democracy, and build free markets.\""
+  ],
+  "summary": [
+   "The resolution celebrates the 35th anniversary of Ukraine's independence from the former Soviet Union and acknowledges key historical events in Ukraine's journey toward sovereignty and democracy, including the 1991 declaration of independence, the 2004 Orange Revolution, and the 2013-2014 Euromaidan protests.",
+   "It recognizes the courage of the Ukrainian people and affirms the United States' support for Ukraine's sovereignty, territorial integrity, and self-defense, particularly in response to the Russian Federation's 2022 invasion. The resolution also honors the Ukrainian civilians and servicemembers who have lost their lives since the invasion.",
+   "The resolution encourages the United States Government to provide strong security guarantees for Ukraine and to incorporate lessons learned from Ukraine's defense innovations into U.S. military readiness. It also encourages Ukraine to continue implementing reforms to combat corruption, strengthen democracy, and build free markets."
+  ]
+ },
+ "119-s-5336": {
+  "date": "2026-12-04T06:19:36.169Z",
+  "problems": [
+   "not supported by the bill text: \"The amendment modifies section 30103(e) of title 49 to clarify that such failure does not result in liability under common law.\""
+  ],
+  "summary": [
+   "This bill amends title 49, United States Code, to prohibit liability at common law for failure to manufacture or equip a motor vehicle in a way that exceeds applicable motor vehicle safety standards. The amendment modifies section 30103(e) of title 49 to clarify that such failure does not result in liability under common law.",
+   "The bill aims to ensure the uniform application of motor vehicle safety standards established by the National Highway Traffic Safety Administration. It also seeks to reduce the burden on interstate commerce by preventing common law suits from overriding these safety standards."
+  ]
+ },
+ "119-s-5294": {
+  "date": "2026-12-04T06:20:37.290Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill specifies that for railroad freight cars transporting Department of Defense cargo, only certain requirements apply. These requirements are phased in over a four-year period following the enactment of the National Defense Authorization Act for Fiscal Year 2027, beginning with a 2-year production period prior to enactment and gradually expanding to a 15-year period, with no restrictions after four years.\""
+  ],
+  "summary": [
+   "This bill amends title 49, United States Code, to establish requirements for railroad freight cars operating on the United States general railroad system of transportation. It defines 'Department of Defense cargo' as the movement of goods by a rail carrier arranged for, by, or on behalf of any of the Armed Forces.",
+   "The bill specifies that for railroad freight cars transporting Department of Defense cargo, only certain requirements apply. These requirements are phased in over a four-year period following the enactment of the National Defense Authorization Act for Fiscal Year 2027, beginning with a 2-year production period prior to enactment and gradually expanding to a 15-year period, with no restrictions after four years.",
+   "An exception is provided for railcars used for transporting Department of Defense cargo for clandestine purposes or when the railroad freight car owner has not been notified in advance of such cargo being shipped."
+  ]
+ },
+ "119-hr-10050": {
+  "date": "2026-12-04T06:21:51.890Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, it modifies section 30103 of title 49 by changing the language to exempt failure to exceed such standards from common law liability. This amendment is intended to align legal liability with the safety standards established by the National Highway Traffic Safety Administration.\""
+  ],
+  "summary": [
+   "This bill amends title 49, United States Code, to prohibit liability at common law for failure to manufacture or equip a motor vehicle in a way that exceeds applicable motor vehicle safety standards.",
+   "Specifically, it modifies section 30103 of title 49 by changing the language to exempt failure to exceed such standards from common law liability. This amendment is intended to align legal liability with the safety standards established by the National Highway Traffic Safety Administration."
+  ]
+ },
+ "119-sres-832": {
+  "date": "2026-12-04T06:28:00.414Z",
+  "problems": [
+   "the number \"12\" is not in the bill text"
+  ],
+  "summary": [
+   "This resolution establishes a process to ensure the long-term fiscal stability of the Federal Old-Age and Survivors Insurance Trust Fund and the Federal Disability Insurance Trust Fund. It requires the Senate Majority Leader to create a bipartisan working group within 4 days of the resolution's introduction to develop recommendations and legislative language aimed at achieving long-term solvency for these Trust Funds. The working group must include a total of 12 Senators, appointed by various Senate leaders, and may also include members from the House of Representatives.",
+   "The working group is tasked with issuing a request for information, holding public listening sessions, and consulting with federal agencies as needed. It must submit a report by October 1, 2026, containing at least two legislative proposals that meet the solvency requirements. The resolution outlines procedures for introducing and considering a Social Security bill in the Senate, including deadlines for introduction, committee consideration, and floor debate. It also specifies restrictions on amendments and motions during consideration of the bill, ensuring that all proposed changes are focused on achieving long-term solvency for the Trust Funds."
+  ]
+ },
+ "119-s-5327": {
+  "date": "2026-12-04T06:28:37.704Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The study is intended to identify and analyze various risk factors associated with such deaths.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Health and Human Services, through the Director of the Centers for Disease Control and Prevention, to conduct a study on suicide risk factors faced by construction workers who died by suicide. The study is intended to identify and analyze various risk factors associated with such deaths.",
+   "The study may consider a range of factors, including demographic information, employment status, type of construction work, union membership, health plan coverage, access to employee assistance programs, substance use history, financial difficulties, work-related injuries, and mental health diagnoses. The Secretary is required to maintain the confidentiality of collected information in accordance with applicable privacy laws.",
+   "Within three years of the bill's enactment, the Secretary must submit a report to the Senate Committee on Health, Education, Labor, and Pensions and the House Committee on Energy and Commerce, containing policy recommendations based on the findings of the study."
+  ]
+ },
+ "119-sres-837": {
+  "date": "2026-12-04T06:29:36.567Z",
+  "problems": [
+   "not supported by the bill text: \"[3] The resolution is based on the historical significance of the National Park Service and the role of national parks in preserving natural and cultural resources for the enjoyment and education of current and future generations.\""
+  ],
+  "summary": [
+   "This resolution designates the week of August 22 through August 30, 2026, as 'National Park Week.'",
+   "It encourages the people of the United States and the world to responsibly visit, experience, recreate in, and support the treasured national parks of the United States.",
+   "The resolution is based on the historical significance of the National Park Service and the role of national parks in preserving natural and cultural resources for the enjoyment and education of current and future generations."
+  ]
+ },
+ "119-s-5269": {
+  "date": "2026-12-04T06:34:15.766Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These payments are intended to support practice transformation, expanded care coordination, and services not historically recognized for separate payment, such as communications with patients and their caregivers and behavioral health integration services.\""
+  ],
+  "summary": [
+   "This bill establishes hybrid primary care payments under the Medicare program, allowing for a combination of prospective, per-member-per-month payments and fee-for-service payments for primary care providers. The prospective payments may represent between 40 and 70 percent of expected annual total allowed charges derived from the Medicare physician fee schedule for primary care services. These payments are intended to support practice transformation, expanded care coordination, and services not historically recognized for separate payment, such as communications with patients and their caregivers and behavioral health integration services.",
+   "The bill also allows the Secretary of Health and Human Services to identify quality measures for primary care providers receiving hybrid payments and to reward high-quality performance through mechanisms such as annual bonus payments. It provides for the establishment of a new technical advisory committee to advise on the determination of relative value units under the Medicare physician fee schedule. Additionally, the bill reduces beneficiary cost sharing by 50 percent for primary care services reimbursed through the hybrid payments, provided the beneficiary designates a primary care provider as their usual source of care. The bill appropriates $10 billion for fiscal years 2027 through 2031 to support hybrid payments and provides funding for the new technical advisory committee."
+  ]
+ },
+ "119-s-5234": {
+  "date": "2026-12-04T06:36:15.501Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The Program is designed to develop, implement, and coordinate nonlethal strategies to reduce conflicts between humans and wildlife, as well as between livestock and wildlife, including depredation of livestock.\""
+  ],
+  "summary": [
+   "This bill amends the Act of March 2, 1931, to establish the Human-Wildlife Conflict Reduction Program within the Department of Agriculture. The Program is designed to develop, implement, and coordinate nonlethal strategies to reduce conflicts between humans and wildlife, as well as between livestock and wildlife, including depredation of livestock.",
+   "The Secretary of Agriculture is required to prioritize deploying resources in states where the Nonlethal Initiative of the Animal and Plant Health Inspection Service operates, reducing livestock depredation and conflict with predator species, and reducing harms caused by wildlife to human infrastructure or agriculture. The Program also includes provisions for research and development, assistance to landowners and agricultural producers, and the sharing of best practices and training in nonlethal strategies.",
+   "The Secretary is authorized to submit an annual report to Congress detailing the use of funds, species impacted, and the effectiveness of nonlethal strategies. Authorization of appropriations is provided at $20,000,000 per fiscal year for each of fiscal years 2027 through 2031, with not more than 10 percent of each year's appropriation available for research activities."
+  ]
+ },
+ "119-s-5237": {
+  "date": "2026-12-04T06:37:50.142Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The grant is intended to facilitate the creation of a clinical research network focused on antibiotic resistance.\""
+  ],
+  "summary": [
+   "This bill requires the Director of the National Institute of Allergy and Infectious Diseases to award a competitive grant to the Antibiotic Resistance Leadership Group. The grant is intended to facilitate the creation of a clinical research network focused on antibiotic resistance.",
+   "The clinical research network must include activities such as supporting the rapid recruitment of clinical trial participants, conducting outreach for clinical trial recruitment in community settings, pairing diagnostic and pharmaceutical innovations during clinical trials, and developing patient-reported outcomes in clinical studies.",
+   "The bill authorizes the appropriation of such sums as may be necessary to carry out these activities."
+  ]
+ },
+ "119-hr-10017": {
+  "date": "2026-12-04T06:40:49.279Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill amends the Federal Reserve Act to remove provisions that would have allowed for the development or implementation of a CBDC, ensuring that such activity is not permitted under federal law.\""
+  ],
+  "summary": [
+   "This bill permanently prohibits the Board of Governors of the Federal Reserve System and any Federal Reserve bank from issuing or creating a central bank digital currency (CBDC).",
+   "The bill amends the Federal Reserve Act to remove provisions that would have allowed for the development or implementation of a CBDC, ensuring that such activity is not permitted under federal law."
+  ]
+ },
+ "119-hr-10026": {
+  "date": "2026-12-04T06:42:57.907Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"Markey National Courts Building in Washington, DC, as the \"Pauline Newman Courtroom.\" The designation is intended to honor Judge Pauline Newman's contributions to the law and her service on the United States Court of Appeals for the Federal Circuit.\""
+  ],
+  "summary": [
+   "This bill designates Courtroom 201 at the Howard T. Markey National Courts Building in Washington, DC, as the \"Pauline Newman Courtroom.\" The designation is intended to honor Judge Pauline Newman's contributions to the law and her service on the United States Court of Appeals for the Federal Circuit.",
+   "The bill requires that all references to Courtroom 201 at the Howard T. Markey National Courts Building be deemed references to the \"Pauline Newman Courtroom\" in all laws, maps, regulations, documents, papers, and other records of the United States."
+  ]
+ },
+ "119-hr-10022": {
+  "date": "2026-12-04T06:44:20.056Z",
+  "problems": [
+   "says what the bill does not do: \"It does not alter other provisions of section 404(f) or other sections of the Act beyond the inclusion of community hardening as an eligible use of assistance.\""
+  ],
+  "summary": [
+   "This bill amends the Robert T. Stafford Disaster Relief and Emergency Assistance Act to expand the list of eligible uses of assistance under section 404(f). Specifically, it adds 'community hardening or cluster hardening, including coordinated mitigation across private residential structures' as an eligible activity.",
+   "The amendment modifies existing paragraph numbering in section 404(f) to accommodate the new addition. It does not alter other provisions of section 404(f) or other sections of the Act beyond the inclusion of community hardening as an eligible use of assistance."
+  ]
  }
 }
