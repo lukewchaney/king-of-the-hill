@@ -44,7 +44,7 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 ## Waiting on the user
 - **Hourly light run in cron-job.org** (copy the edition job; schedule :30 past every hour; body
   `{"ref":"main","inputs":{"mode":"light"}}`). Also makes the Floor tab refresh more than 3 times a day.
-- **Say "start the local summaries"** (or "run overnight autopilot", see AUTOPILOT.md) when the PC is free for a long stretch (~30 h for ~11,000 bills left on 2026-12-04;
+- **Say "start the local summaries"** (or "run overnight autopilot", see AUTOPILOT.md) when the PC is free for a long stretch (~30 h for ~10,500 bills left on 2026-12-04 evening;
   ComfyUI closed, PC awake). Skill `koth-local-summaries`, runbook `docs/LOCAL_SUMMARIES.md`.
 - **Sign-up emails for other people:** Supabase's built-in sender only emails project team members.
   Gmail SMTP with an app password was blocked by Google ("couldn't verify it's you"); Brevo asks for a
@@ -77,6 +77,12 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
   every 3 months, gone until Dismiss is clicked. Schedule stays 9 / 12 / 6.
 
 ## Log
+
+### 2026-12-04 (evening, 17:31-18:30 ET; user: "write bill summaries ... at 6:30 finish up the task you're on and then stop")
+- Local summaries, 1 h window (shared the GPU with a Blender render job, so ~25 s/bill instead of ~9): 132 posted (commit
+  c0cf944), 6 held back by the check (left for Gemini), 20 needed one rewrite, 78 no text yet. 10,614 bills were left at the
+  start. Spot-check of 5 (hr-9411, hr-9407, s-5819, hr-9443, hr-9204): match their bills (hr-9443 = Saving FACE Act, the
+  summary's "removes abortion-access protections, keeps church protections" fits the title).
 
 ### 2026-12-04 (day: save protocol)
 - User decision: Gemini only for the editions until the bill backlog has summaries -> built (commit ee9f5f6, see "Decided").
