@@ -96,6 +96,11 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
   koth-local-summaries): Ollama qwen3:14b writes + double-checks (numbers in text, rule checks, model re-check, one
   rewrite) and posts via data/local-ai-bills (merged into the cache by scripts/merge-local-summaries.mjs in every run).
   20-bill test: 18 posted, 2 held back, ~8 s/bill -> ~30 h for the backlog. Waiting for the user to say start.
+- First real local run (user asked, 2 h, 22:06-00:06 UTC): 775 posted, 62 held back by the check (left for Gemini),
+  159 needed one rewrite, 61 had no text yet; ~8.6 s/bill. Spot-check of 5 (119-hr-10674, sres-958, hjres-218,
+  hr-10571, hr-10580) against bill text: all accurate, numbers all in the text; one imprecision (hjres-218 effective
+  date "one year after ratification" vs "one year after the first January 1 following ratification"). Live flag-4
+  count 1,004 right after the run (the last 175 arrive with the next GitHub run). ~12,500 bills left.
 
 ### 2026-12-02 (late evening)
 - Explained mobile install (Safari Share -> Add to Home Screen; Android Chrome -> Install app).
