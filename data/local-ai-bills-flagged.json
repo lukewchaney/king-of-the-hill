@@ -1880,5 +1880,70 @@
    "Under the bill, the Commission is required to classify certain propellants, specifically 1,1-difluoroethane (HFC-152a) and 1,1,1,2-tetrafluoroethane (HFC-134a), as hazardous substances under the Federal Hazardous Substances Act. Aerosol duster products containing more than 18 mg of these substances are prohibited and classified as banned hazardous substances. The Commission is also prohibited from allowing manufacturers to stockpile such products at a rate exceeding 105 percent of their base period manufacturing or importing rate.",
    "The Commission may add other harmful propellants to the list of hazardous substances through regulation if it determines that such addition is appropriate. The bill explicitly excludes drugs regulated by the Food and Drug Administration from its scope."
   ]
+ },
+ "119-hr-11189": {
+  "date": "2026-12-04T22:33:12.635Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also modifies the definition of eligible high deductible health plans to include certain drugs used for chronic conditions.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to expand the definition of a high deductible health plan to include certain employer-sponsored plans. Specifically, it adds a new subparagraph to section 223(c)(2) of the Code, which states that a high deductible health plan may include any eligible employer-sponsored plan if its share of the total allowed costs of benefits provided under the plan is more than 60 percent of such costs.",
+   "The bill also modifies the definition of eligible high deductible health plans to include certain drugs used for chronic conditions. It amends section 223(c)(2)(G) of the Code to add a new clause defining 'covered chronic care drug' as any drug or biological product used to prevent, treat, or manage a chronic condition. Additionally, it inserts 'or chronic care drugs' into the heading of section 223(c)(2)(G).",
+   "The amendments made by the bill apply to months beginning after December 31, 2026, and to plan years beginning after December 31, 2026."
+  ]
+ },
+ "119-sres-741": {
+  "date": "2026-12-04T22:43:25.999Z",
+  "problems": [
+   "says what the bill does not do: \"This resolution designates May 2026 as 'National Wildfire Preparedness Month.' It does not impose any new legal requirements or allocate funding, but it encourages increased awareness and preparedness for wildfires at the Federal, State, local, and Tribal levels, including Alaska Native and Native Hawaiian communities, as well as by nongovernmental organizations and communities.\""
+  ],
+  "summary": [
+   "This resolution designates May 2026 as 'National Wildfire Preparedness Month.' It does not impose any new legal requirements or allocate funding, but it encourages increased awareness and preparedness for wildfires at the Federal, State, local, and Tribal levels, including Alaska Native and Native Hawaiian communities, as well as by nongovernmental organizations and communities.",
+   "The resolution supports resources and educational initiatives that communicate how communities at risk of exposure to wildfire hazards can take preventative measures, including home hardening, land management practices that reduce or remove highly flammable vegetation, instituting or enhancing early warning systems, reducing unplanned human ignitions, reducing adverse health impacts from smoke and fire exposure, and safely and efficiently evacuating people and their animals."
+  ]
+ },
+ "119-s-4899": {
+  "date": "2026-12-04T22:55:01.877Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The Initiative is intended to support foreign countries in developing mechanisms to screen foreign investments for national security risks.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of State to establish the Initiative on Foreign Investment Screening within 180 days of enactment. The Initiative is intended to support foreign countries in developing mechanisms to screen foreign investments for national security risks.",
+   "The Initiative will provide technical assistance, training, and advisory services to foreign countries, facilitate coordination among U.S. government agencies and international partners, and support the development of investment screening mechanisms in partner countries. The Secretary will also assess progress in these efforts and conduct outreach and capacity-building activities.",
+   "The Initiative will terminate five years after its establishment. The Secretary must submit an annual report to the appropriate congressional committees, detailing the Initiative's activities, progress assessments, and evaluations of emerging national security risks related to foreign investment."
+  ]
+ },
+ "119-sres-786": {
+  "date": "2026-12-04T23:24:47.847Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This resolution designates July 15, 2026, as 'Glioblastoma Awareness Day.' It aims to increase public awareness of glioblastoma, a highly aggressive and deadly form of brain cancer, and to highlight the urgent medical needs of patients and the opportunities for research and treatment advances.\""
+  ],
+  "summary": [
+   "This resolution designates July 15, 2026, as 'Glioblastoma Awareness Day.' It aims to increase public awareness of glioblastoma, a highly aggressive and deadly form of brain cancer, and to highlight the urgent medical needs of patients and the opportunities for research and treatment advances.",
+   "The resolution honors individuals who have died from or are living with glioblastoma and supports efforts to develop better treatments that improve long-term prognosis and quality of life for those diagnosed. It also recognizes the importance of molecular biomarker testing in the diagnosis and treatment of glioblastoma.",
+   "The resolution encourages collaboration among governmental, private, and nonprofit organizations in brain tumor research and urges continued investment in glioblastoma research and treatments, including through existing resources such as the Glioblastoma Therapeutics Network."
+  ]
+ },
+ "119-hr-9413": {
+  "date": "2026-12-04T23:25:20.602Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is designed to provide support services for covered beneficiaries who have experienced limb loss or limb difference, including peer mentorship, education, community reintegration, coordination of nonclinical resources, and outreach activities.\""
+  ],
+  "summary": [
+   "This bill establishes the Military Family Limb Loss and Limb Difference Support Program within the Department of Defense, beginning in fiscal year 2028. The program is designed to provide support services for covered beneficiaries who have experienced limb loss or limb difference, including peer mentorship, education, community reintegration, coordination of nonclinical resources, and outreach activities.",
+   "The Secretary of Defense may enter into cooperative agreements or contracts with qualified organizations to implement the program's activities. An implementation plan must be submitted to the Committees on Armed Services within 180 days of enactment, detailing selection processes, cost estimates, staffing needs, existing resource assessments, performance metrics, and integration with military health system research.",
+   "The Secretary is required to submit annual reports to the Committees on Armed Services beginning one year after program implementation, detailing the number and demographics of covered beneficiaries, services provided, partnerships established, service gaps, and recommendations for legislative or administrative improvements."
+  ]
+ },
+ "119-hr-9405": {
+  "date": "2026-12-04T23:29:18.907Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The award is intended to honor efforts that sustainably prevent, mitigate, or resolve conflict, violence, or instability.\""
+  ],
+  "summary": [
+   "This bill establishes the Esther Coopersmith Award at the Department of State to recognize individuals or groups within the Civil Service or Foreign Service who have made significant contributions to advancing the purposes of the Women, Peace, and Security Act of 2017 or the Women's Entrepreneurship and Economic Empowerment Act of 2018. The award is intended to honor efforts that sustainably prevent, mitigate, or resolve conflict, violence, or instability.",
+   "The Secretary of State is required to administer the award through the Office of Global Women's Issues and to consult an award review panel composed of Assistant Secretaries of State and Chiefs of Missions. Recipients are to meet with the Secretary of State and include one honorable mention recipient annually. The bill also mandates that award recipients and honorable mentions present their work virtually to the Chiefs of Mission Conference and at least one entry-level training course for incoming Foreign Service officers.",
+   "Within 90 days of selecting recipients, the Secretary of State must submit a report to the Senate Committee on Foreign Relations and the House Committee on Foreign Affairs detailing the recipients' efforts, the United States' interests, and potential areas for further action. The provisions of this Act will cease to be in effect five years after its enactment."
+  ]
  }
 }
