@@ -78,6 +78,16 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-05 (afternoon, 13:55-16:59 ET; user: "continue with bill summaries until 5pm today")
+- Local summaries, 3.05 h window: only 182 posted (push b4205bd), 15 held back by the check, 42 needed one rewrite,
+  63 no text yet (2 congress.gov HTTP 599 skips). SLOW: ~54 s/bill vs ~8.4 s/bill in the morning run. Nothing else was
+  on the GPU when checked after the run (Ollama unloaded, 632 MiB used), so the cause is unknown; something else was
+  probably using the GPU during the window. Check speed in the log early in the next run.
+- Spot-check of 5 (s-3985, hr-7819, s-3969, hres-1108, hr-7822): all read correctly; checked against GovInfo text for
+  hr-7822 ($5M paid / $10M revenue thresholds), hr-7819 (Jan 6 2026 deal; briefing 30 days after the audit), s-3985
+  (search and rescue, safety, invasive species fees).
+- Live flag-4 count after the run: 5,653 (the last 182 arrive with the next GitHub run). Roughly 7,750 bills are left.
+
 ### 2026-12-05 (morning, 04:24-10:24 ET; user: "work on bill summaries ... until 10:30 am")
 - Local summaries, 6 h window, GPU to itself (~8.4 s/bill): 2,390 posted (last push b86ea07), 184 held back by the check
   (left for Gemini; data/local-ai-bills-flagged.json now lists 367), 460 needed one rewrite, 61 no text yet. 10,499 bills
