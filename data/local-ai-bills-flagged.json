@@ -3667,5 +3667,222 @@
    "This bill amends the Workforce Innovation and Opportunity Act to require the development of partnerships between educational institutions and employers in youth, statewide adult, and local adult workforce development programs. These partnerships are intended to create or improve workforce development programs that address education and skill needs of the workforce and employment needs of employers in specific regions.",
    "The amendments apply to youth workforce development programs, statewide adult workforce development programs, and local adult workforce development programs. They require the inclusion of partnership development as a specific activity in each of these programs, based on analyses conducted under specified sections of the Act."
   ]
+ },
+ "119-hr-8020": {
+  "date": "2026-12-05T14:42:07.398Z",
+  "problems": [
+   "the number \"1936\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends U.S. maritime law to exempt certain vessels transporting liquefied natural gas (LNG) from coastwise endorsement requirements under the Merchant Marine Act of 1936. Specifically, it allows a certificate of documentation to be issued for any vessel transporting LNG, regardless of the vessel's ownership or flag, provided the vessel is not owned or operated by Russian or Chinese nationals, the governments of Russia or China, or crewed by Russian or Chinese nationals.",
+   "The bill also modifies the definition of vessels subject to coastwise endorsement requirements to include LNG carriers, ensuring that such vessels are not required to meet the same coastwise trade restrictions as other vessels. These changes apply to vessels engaged in the transportation of LNG, but exclude those with any connection to Russia or China, as defined in the bill."
+  ]
+ },
+ "119-hr-8021": {
+  "date": "2026-12-05T14:42:16.814Z",
+  "problems": [
+   "says what the bill does not do: \"Additionally, it does not apply to vessels with any crew member who is a Russian or Chinese national.\""
+  ],
+  "summary": [
+   "This bill amends U.S. law to exempt certain vessels transporting crude oil and petroleum products from coastwise endorsement requirements under the Merchant Marine Act. Specifically, it allows the issuance of a certificate of documentation for any vessel engaged in the transportation of crude oil and petroleum products, regardless of the vessel's origin or the nationality of its owners or crew members, except in certain cases.",
+   "The exemption does not apply to vessels owned, in whole or in part, by Russian or Chinese nationals, the governments of Russia or China, or vessels flagged under Russia or China. Additionally, it does not apply to vessels with any crew member who is a Russian or Chinese national. The bill also modifies the definition of vessels eligible for a coastwise endorsement to include those that transport crude oil and petroleum products."
+  ]
+ },
+ "119-hr-8031": {
+  "date": "2026-12-05T14:42:22.969Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not create new policies or regulations related to artificial intelligence.\""
+  ],
+  "summary": [
+   "This bill repeals the Executive order titled 'Ensuring a National Policy Framework for Artificial Intelligence,' which was issued on December 11, 2025. The repeal makes the Executive order void and prevents any use of federal funds to implement, administer, enforce, or carry out the order.",
+   "The bill does not create new policies or regulations related to artificial intelligence. It solely focuses on the repeal of the specified Executive order and the prohibition of federal funding for its implementation."
+  ]
+ },
+ "119-s-4158": {
+  "date": "2026-12-05T14:42:31.394Z",
+  "problems": [
+   "not supported by the bill text: \"The Secretary of the Treasury is required to deposit into the SPR Petroleum Account established under the Energy Policy and Conservation Act an amount equal to the increase in revenues to the Treasury resulting from the suspension of the credit.\""
+  ],
+  "summary": [
+   "This bill temporarily suspends the clean electricity production credit under section 45Y of the Internal Revenue Code for electricity produced between October 1, 2025, and September 30, 2027.",
+   "The Secretary of the Treasury is required to deposit into the SPR Petroleum Account established under the Energy Policy and Conservation Act an amount equal to the increase in revenues to the Treasury resulting from the suspension of the credit."
+  ]
+ },
+ "119-hr-7997": {
+  "date": "2026-12-05T14:45:01.829Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The task force is composed of 15 members, including four federal government employees and 11 non-federal members with relevant expertise. Members appointed from outside the federal government must not be affiliated with entities that develop or provide AI technologies.\""
+  ],
+  "summary": [
+   "This bill establishes the AI Research and Oversight in Courts Task Force to assess the use of AI speech-to-text technology and automatic speech recognition technology in the United States judicial system. The task force is directed to evaluate the feasibility, accuracy, privacy, and civil liberty implications of using these technologies in court proceedings.",
+   "The task force is composed of 15 members, including four federal government employees and 11 non-federal members with relevant expertise. Members appointed from outside the federal government must not be affiliated with entities that develop or provide AI technologies. The task force is required to submit a final report within 18 months of its establishment, addressing issues such as the accuracy of court records, potential biases in transcription, cybersecurity risks, and recommendations for policy reforms.",
+   "The task force must also submit status reports every four months to the Committee on the Judiciary of the Senate and the House of Representatives. The task force will terminate after submitting the final report. The bill defines key terms, including AI speech-to-text technology, automatic speech recognition technology, and the United States judicial system."
+  ]
+ },
+ "119-s-4154": {
+  "date": "2026-12-05T14:46:14.375Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The task force consists of 15 members, including four federal government employees and 11 non-federal members with relevant expertise. Non-federal members must not be affiliated with entities that develop or provide AI technologies.\""
+  ],
+  "summary": [
+   "This bill establishes the AI Research and Oversight in Courts Task Force to assess the use of AI speech-to-text technology and automatic speech recognition technology in the United States judicial system. The task force is directed to evaluate the feasibility, accuracy, privacy, and civil liberty implications of using these technologies in court proceedings.",
+   "The task force consists of 15 members, including four federal government employees and 11 non-federal members with relevant expertise. Non-federal members must not be affiliated with entities that develop or provide AI technologies. The task force is required to submit a final report within 18 months of its establishment, addressing issues such as the accuracy of court records, potential biases in transcription, costs for litigants, cybersecurity risks, and recommendations for policy reforms.",
+   "The task force must also provide status reports every four months to the Committees on the Judiciary in both the Senate and the House of Representatives. The task force will terminate after submitting the final report. The bill defines key terms, including AI speech-to-text technology, automatic speech recognition technology, and the United States judicial system."
+  ]
+ },
+ "119-s-4150": {
+  "date": "2026-12-05T14:49:10.509Z",
+  "problems": [
+   "not supported by the bill text: \"[1] During this period, Congress may disapprove these actions through a joint resolution, which must be transmitted to the President for approval.\""
+  ],
+  "summary": [
+   "This bill amends the District of Columbia Home Rule Act to establish a uniform 60-day congressional review period for District of Columbia laws, executive orders, and regulations. During this period, Congress may disapprove these actions through a joint resolution, which must be transmitted to the President for approval. The review period begins on the later of the day a law, executive order, or regulation is transmitted to the Speaker of the House or the President of the Senate, and excludes days when either House of Congress is adjourned for more than three days during a session.",
+   "The bill clarifies and modifies the procedures for considering resolutions of disapproval in both the House of Representatives and the Senate, including time limits for committee action, debate, and voting. It also authorizes the use of resolutions of disapproval to disapprove specific provisions of District of Columbia laws, as well as executive orders and regulations. Additionally, the bill prohibits the Council from transmitting acts that are substantially the same as previously disapproved acts, unless specifically authorized by subsequent legislation.",
+   "The bill requires the Chair of the Council and the Mayor of the District of Columbia to appear before specified congressional committees at least once each year to present a report on the state of the District, including recommendations for measures deemed necessary and expedient. It also includes provisions to prevent the withdrawal of acts already transmitted to Congress and to ensure that the expedited procedures for resolutions of disapproval apply consistently across different types of actions."
+  ]
+ },
+ "119-s-4132": {
+  "date": "2026-12-05T14:52:56.578Z",
+  "problems": [
+   "not supported by the bill text: \"It modifies the campaign's focus to include pregnant and postpartum individuals, and it broadens the scope of activities to include obstetric care.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to expand the Maternal Vaccination Awareness and Equity Campaign. It modifies the campaign's focus to include pregnant and postpartum individuals, and it broadens the scope of activities to include obstetric care. The bill also increases the funding for the campaign from $15,000,000 to $17,000,000 per fiscal year, effective for fiscal years 2027 through 2031.",
+   "Additionally, the bill amends another section of the Public Health Service Act to include an activity aimed at increasing vaccination rates among pregnant and postpartum individuals, including those from racial and ethnic minority groups, and their children. This amendment adds a new provision to the list of activities under the existing section."
+  ]
+ },
+ "119-s-3737": {
+  "date": "2026-12-05T14:58:56.207Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The assistance is intended to support projects that keep agricultural land in production, provide affordable or redundant water supplies, and rely on non-federal funding over the long term.\""
+  ],
+  "summary": [
+   "This bill amends the Reclamation States Emergency Drought Relief Act of 1991 to authorize the Secretary of the Interior to provide technical and financial assistance to qualified applicants for the planning and implementation of innovative voluntary water sharing agreements and the use of water-thrifty crops. The assistance is intended to support projects that keep agricultural land in production, provide affordable or redundant water supplies, and rely on non-federal funding over the long term.",
+   "Qualified applicants must propose voluntary partnerships between agricultural entities and other entities such as municipal water providers, industrial or commercial entities, or nonprofit conservation organizations. Applications must include agreements signed by at least one agricultural entity and one other entity. The Secretary may also provide assistance to projects without such partnerships if they meet specific criteria, including the use of innovative approaches or efforts to reverse declining groundwater or freshwater inflows.",
+   "The bill sets a 75 percent federal cost-sharing requirement for assisted activities, with a waiver available for Tribal entities. Funding for the program is limited to 10 percent of amounts available under the Omnibus Public Land Management Act of 2009, plus an annual authorization of $5,000,000 for fiscal years 2028 through 2034."
+  ]
+ },
+ "119-hr-7944": {
+  "date": "2026-12-05T15:02:57.836Z",
+  "problems": [
+   "says what the bill does not do: \"It does not alter the definition of floor plan financing interest rules themselves or change the existing rules for other types of property.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to expand the application of floor plan financing interest rules to semi-trailers. Specifically, it modifies section 163(j)(9)(C) to include truck trailers and semi-trailer chassis and bodies in the definition of property subject to these rules.",
+   "The amendment applies to taxable years beginning after the date of enactment of the bill. It does not alter the definition of floor plan financing interest rules themselves or change the existing rules for other types of property."
+  ]
+ },
+ "119-hr-7936": {
+  "date": "2026-12-05T15:03:27.605Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These facilities are intended to support the development, demonstration, and commercial application of biotechnology products to enhance energy resiliency.\""
+  ],
+  "summary": [
+   "This bill amends the Energy Policy Act of 2005 to establish bioindustrial technology maturation facilities. These facilities are intended to support the development, demonstration, and commercial application of biotechnology products to enhance energy resiliency. The facilities will be precommercial and available to both governmental and nongovernmental users.",
+   "The Secretary of Energy is required to establish not fewer than two such facilities by September 30, 2030. The facilities will conduct research, pilot projects, and scale-up efforts, and will collaborate with industry, academia, and other federal agencies. The Secretary must also develop a strategic plan and submit regular reports to Congress on the progress of the facilities.",
+   "The bill authorizes $225,500,000 for fiscal years 2026 through 2030 to carry out these activities. It also outlines considerations for the location, type, and number of facilities, as well as provisions for intellectual property protections and data sharing."
+  ]
+ },
+ "119-hr-7940": {
+  "date": "2026-12-05T15:04:44.718Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The amendment applies to the process of prescribing fishways and is intended to ensure that potential risks posed by invasive species are taken into account during the planning and implementation of such structures.\""
+  ],
+  "summary": [
+   "This bill amends the Federal Power Act to require the consideration of invasive species when prescribing fishways. Specifically, it mandates that the Secretary of Commerce or the Secretary of the Interior, as appropriate, evaluate the threat of invasive species in consultation with the state where the fishway is located.",
+   "The amendment applies to the process of prescribing fishways and is intended to ensure that potential risks posed by invasive species are taken into account during the planning and implementation of such structures. The requirement is added to section 18 of the Federal Power Act."
+  ]
+ },
+ "119-s-4099": {
+  "date": "2026-12-05T15:05:11.280Z",
+  "problems": [
+   "not supported by the bill text: \"The change alters the scope of provisions that may affect whistleblower rights by including nondisclosure policies, forms, or agreements under subsection (b)(13) in the context of the existing statutory language.\""
+  ],
+  "summary": [
+   "This bill amends title 5, United States Code, by modifying section 2302(a)(2)(C)(i). The amendment adds a reference to 'nondisclosure policy, form, or agreement described under subsection (b)(13)' immediately after '(D)' in that section.",
+   "The change alters the scope of provisions that may affect whistleblower rights by including nondisclosure policies, forms, or agreements under subsection (b)(13) in the context of the existing statutory language. This modification is limited to the specific textual addition described and does not otherwise alter the structure or intent of the section."
+  ]
+ },
+ "119-s-4077": {
+  "date": "2026-12-05T15:10:36.839Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also amends title 49, United States Code, by establishing a National Security Registry for motor carriers handling Department of Defense freight. The registry, to be created by the Secretary of Transportation in coordination with the Secretary of Defense, will include motor carriers that meet eligibility requirements such as holding valid operating authority, meeting Department of Defense qualification standards, and undergoing enhanced national security vetting.\""
+  ],
+  "summary": [
+   "The bill amends title 10, United States Code, by adding a new section requiring motor carriers transporting Department of Defense freight to certify that they are not owned or controlled by, and do not have significant business relationships with, entities identified as Chinese military companies. This certification must be provided by prime contractors, subcontractors, and owner-operators at all tiers, and must be included in subcontracts and lease agreements. The certification requirement is enforced through penalties for false submissions and must be implemented within 180 days of enactment.",
+   "The bill also amends title 49, United States Code, by establishing a National Security Registry for motor carriers handling Department of Defense freight. The registry, to be created by the Secretary of Transportation in coordination with the Secretary of Defense, will include motor carriers that meet eligibility requirements such as holding valid operating authority, meeting Department of Defense qualification standards, and undergoing enhanced national security vetting. Beginning one year after enactment, only motor carriers included in the registry may bid on or perform Department of Defense freight transportation contracts, with exceptions allowed for exigent circumstances."
+  ]
+ },
+ "119-s-4081": {
+  "date": "2026-12-05T15:10:49.087Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, it revises the definition of exempt employment under section 13(a)(15) to exclude babysitting services provided on a casual basis, while retaining the exemption for other domestic service employment.\""
+  ],
+  "summary": [
+   "This bill amends the Fair Labor Standards Act of 1938 to modify the exemption of certain caregiving employees from overtime and minimum wage protections. Specifically, it revises the definition of exempt employment under section 13(a)(15) to exclude babysitting services provided on a casual basis, while retaining the exemption for other domestic service employment.",
+   "The bill also repeals the exemption for home care workers under section 13(b)(21). Additionally, it adds definitions to section 3 of the Act, including 'babysitting services' and 'casual basis,' which clarify the scope of employment related to babysitting services. The definition of 'casual basis' includes employment that is irregular or intermittent and does not constitute the vocation of babysitting, with an exception allowing up to 20 percent of total hours worked to be spent on unrelated household work."
+  ]
+ },
+ "119-s-4072": {
+  "date": "2026-12-05T15:13:17.399Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, the bill changes the funding amount from $10,000,000 for each of fiscal years 2014 through 2023 to $15,000,000 for each of fiscal years 2027 through 2031. This adjustment applies to the same section of the Act, which governs the financial support for these research centers.\""
+  ],
+  "summary": [
+   "This bill reauthorizes the funding for Agricultural and Food Policy Research Centers under the National Agricultural Research, Extension, and Teaching Policy Act of 1977. It amends the provision that sets the annual funding level for these centers.",
+   "Specifically, the bill changes the funding amount from $10,000,000 for each of fiscal years 2014 through 2023 to $15,000,000 for each of fiscal years 2027 through 2031. This adjustment applies to the same section of the Act, which governs the financial support for these research centers."
+  ]
+ },
+ "119-s-4033": {
+  "date": "2026-12-05T15:19:20.197Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not alter any other provisions of the Internal Revenue Code.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to adjust the percentage depletion rate for certain rare earths. Specifically, it modifies Section 613(b)(1)(B) by inserting a definition of 'rare earths' as the 15 lanthanide elements and scandium before the reference to 'tantalum'.",
+   "The amendment applies to taxable years beginning after the date of enactment of this Act. The change affects the depletion rate applicable to rare earths, but does not address other minerals or substances. The bill does not alter any other provisions of the Internal Revenue Code."
+  ]
+ },
+ "119-hr-7862": {
+  "date": "2026-12-05T15:20:49.694Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, it states that Section 7(a) of the ESA does not apply to actions taken under several sections of the Act, including those related to flood insurance policies, floodplain management, and flood insurance reform.\""
+  ],
+  "summary": [
+   "This bill amends the National Flood Insurance Act of 1968 to limit the application of the Endangered Species Act (ESA) to certain actions taken by the Administrator under the National Flood Insurance Program. Specifically, it states that Section 7(a) of the ESA does not apply to actions taken under several sections of the Act, including those related to flood insurance policies, floodplain management, and flood insurance reform.",
+   "The bill also requires the Director of the United States Fish and Wildlife Service and the Assistant Administrator for Fisheries to withdraw any existing biological opinions under Section 7(a)(2) of the ESA that evaluate the impacts of the National Flood Insurance Program within 30 days of the enactment of this provision. These withdrawn biological opinions will have no effect and will not be reissued.",
+   "Additionally, the bill modifies Section 1361(c) of the National Flood Insurance Act of 1968 to include a requirement that local measures must be for the sole purpose of protecting property and human health."
+  ]
+ },
+ "119-s-4032": {
+  "date": "2026-12-05T15:21:02.430Z",
+  "problems": [
+   "the number \"30,\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to establish a gasoline tax holiday for the period beginning on the date of enactment and ending on September 30, 2026. During this period, the federal excise tax on gasoline is set to zero, and the Leaking Underground Storage Tank Trust Fund financing rate does not apply to gasoline sold during this time.",
+   "The bill requires the Secretary of the Treasury to transfer amounts from the general fund to the Highway Trust Fund and the Leaking Underground Storage Tank Trust Fund to offset the reduction in tax revenues caused by the tax holiday. These transferred amounts are treated as taxes received under section 4081 of the Code for purposes of funding these trust funds.",
+   "The bill also establishes a policy that the benefits of the tax reduction should be passed on to consumers through lower gasoline prices. It mandates that the Secretary of the Treasury use all applicable authorities to ensure that the tax savings are reflected in reduced prices for transportation motor fuels."
+  ]
+ },
+ "119-s-4029": {
+  "date": "2026-12-05T15:22:37.428Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not apply to offenses committed during the five-year period ending on the date of enactment.\""
+  ],
+  "summary": [
+   "This bill modifies the limitations period for prosecuting antibribery offenses under the Foreign Corrupt Practices Act of 1977 and the Securities Exchange Act of 1934. It establishes a 10-year statute of limitations for such offenses, meaning that criminal proceedings must be initiated within 10 years after the offense is committed.",
+   "The bill does not apply to offenses committed during the five-year period ending on the date of enactment. It becomes effective on the date of enactment and remains in effect for eight years from that date."
+  ]
+ },
+ "119-hr-7861": {
+  "date": "2026-12-05T15:23:22.723Z",
+  "problems": [
+   "not supported by the bill text: \"This change applies to insurers and requires them to allocate a higher percentage of premium revenue to healthcare-related expenses, including medical care and health plan administration.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to increase the medical loss ratio requirement for health insurance coverage offered in small group and individual markets from 80% to 85%, effective for plan years beginning on or after January 1, 2026. This change applies to insurers and requires them to allocate a higher percentage of premium revenue to healthcare-related expenses, including medical care and health plan administration.",
+   "The bill also modifies the Patient Protection and Affordable Care Act to impose civil and criminal penalties on agents and brokers who provide incorrect, false, or fraudulent information in applications for enrollment in qualified health plans offered through an Exchange. Civil penalties range from $10,000 to $50,000 per individual for negligence or disregard of regulations, and up to $200,000 per individual for knowing and willful violations. Criminal penalties include fines under title 18 of the United States Code and imprisonment for up to 10 years. These provisions apply to applications for plan years beginning on or after January 1, 2027."
+  ]
  }
 }
