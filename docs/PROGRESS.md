@@ -78,6 +78,15 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-05 (morning, 04:24-10:24 ET; user: "work on bill summaries ... until 10:30 am")
+- Local summaries, 6 h window, GPU to itself (~8.4 s/bill): 2,390 posted (last push b86ea07), 184 held back by the check
+  (left for Gemini; data/local-ai-bills-flagged.json now lists 367), 460 needed one rewrite, 61 no text yet. 10,499 bills
+  were left at the start, so roughly 8,000 are left now (about 22 more hours of local runs).
+- Spot-check of 5 (hr-6834, s-4108, s-4113, hr-9301, s-4560): all read correctly; numbers checked against the GovInfo text
+  (EFAP grants $15M -> $25M; VA burial $2,000 -> $3,000 + CPI adjustment; S. 4113 = AI Guardrails Act, nuclear + waiver
+  clauses present).
+- Live flag-4 count right after the run: 5,370 (the last 290 arrive with the next GitHub run). data/local-ai-bills: 4,736 files.
+
 ### 2026-12-04 (evening, 17:31-18:30 ET; user: "write bill summaries ... at 6:30 finish up the task you're on and then stop")
 - Local summaries, 1 h window (shared the GPU with a Blender render job, so ~25 s/bill instead of ~9): 132 posted (commit
   c0cf944), 6 held back by the check (left for Gemini), 20 needed one rewrite, 78 no text yet. 10,614 bills were left at the
