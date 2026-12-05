@@ -2384,5 +2384,217 @@
    "This bill prohibits the United States Postal Service from finalizing, implementing, or enforcing a proposed rule titled 'Revised Mailing Standards for Firearms,' published in the Federal Register on April 2, 2026 (91 Fed. Reg. 16601).",
    "The prohibition applies specifically to the mailing of pistols, revolvers, and other firearms capable of being concealed on the person. The bill does not address other rules or regulations related to the mailing of firearms, nor does it affect the mailing of firearms that are not capable of being concealed on the person."
   ]
+ },
+ "119-hr-8993": {
+  "date": "2026-12-05T10:51:07.877Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The new provision applies to civil actions that seek to vacate the termination of a federal grant.\"",
+   "says what the bill does not do: \"The amendment does not alter the jurisdiction of district courts in any other respects.\""
+  ],
+  "summary": [
+   "This bill amends title 28, United States Code, to modify the jurisdiction of district courts over certain civil actions. Specifically, it adds a new provision to section 1346(a) of title 28, granting original and concurrent jurisdiction to district courts over civil actions against the United States.",
+   "The new provision applies to civil actions that seek to vacate the termination of a federal grant. This applies only when the termination results from agency action that is the subject of a civil action seeking review under chapter 7 of title 5. The amendment does not alter the jurisdiction of district courts in any other respects."
+  ]
+ },
+ "119-hr-8940": {
+  "date": "2026-12-05T10:53:48.188Z",
+  "problems": [
+   "not supported by the bill text: \"[1] It applies to all individuals who commit Federal offenses, regardless of the nature of the offense.\""
+  ],
+  "summary": [
+   "This bill prohibits the imposition of the death penalty for any violation of Federal law on or after the date of enactment. It applies to all individuals who commit Federal offenses, regardless of the nature of the offense.",
+   "The bill also requires that any person who was sentenced to death before the date of enactment for any violation of Federal law be resentenced. This provision applies regardless of other provisions of law."
+  ]
+ },
+ "119-s-4608": {
+  "date": "2026-12-05T10:53:55.875Z",
+  "problems": [
+   "not supported by the bill text: \"It applies to all individuals who commit Federal offenses, regardless of the nature of the offense, and prevents any person from being sentenced to death or executed for such violations.\""
+  ],
+  "summary": [
+   "This bill prohibits the imposition of the death penalty for any violation of Federal law on or after the date of enactment. It applies to all individuals who commit Federal offenses, regardless of the nature of the offense, and prevents any person from being sentenced to death or executed for such violations.",
+   "The bill also requires that any person who was sentenced to death before the date of enactment for a Federal offense be resentenced. This provision applies to all individuals previously sentenced to death under Federal law, irrespective of the specific offense for which they were convicted."
+  ]
+ },
+ "119-hr-8044": {
+  "date": "2026-12-05T10:56:01.374Z",
+  "problems": [
+   "not supported by the bill text: \"Additionally, it amends the Omnibus Crime Control and Safe Streets Act of 1968 to require the collection and annual reporting of data on incarcerated veterans by the Director of the Office of Justice Programs, beginning 180 days after enactment.\""
+  ],
+  "summary": [
+   "This bill establishes a pilot program within the Department of Veterans Affairs to provide mental health care to incarcerated veterans, with a focus on those with service-connected disabilities related to post-traumatic stress disorder, traumatic brain injury, or military sexual trauma. The program includes telemental health services, mobile mental health units, or other means as determined by the Secretary, and prohibits copayments for these services. It also requires the creation of a dedicated hub of health care providers for incarcerated veterans, separate from existing medical facilities.",
+   "The bill amends federal law to require the Bureau of Prisons to establish dedicated housing units for incarcerated veterans in federal correctional institutions, where feasible, to support mental health treatment and rehabilitation. It also mandates the automatic resumption of compensation and dependency and indemnity compensation payments for veterans upon release from incarceration following a felony conviction. Additionally, it amends the Omnibus Crime Control and Safe Streets Act of 1968 to require the collection and annual reporting of data on incarcerated veterans by the Director of the Office of Justice Programs, beginning 180 days after enactment."
+  ]
+ },
+ "119-hr-8934": {
+  "date": "2026-12-05T11:00:11.895Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The provision applies to RPA crew members who conduct combat operations and is intended to provide them with a formal recognition equivalent to that of other combat personnel.\""
+  ],
+  "summary": [
+   "This bill requires the Secretaries of the military departments to establish a status identifier equivalent in merit to a combat status identifier for remotely piloted aircraft (RPA) crew members who conduct combat operations.",
+   "The status identifier must be established not later than 180 days after the enactment of this Act. The bill does not specify the form or content of the identifier, only that it must be of equivalent merit to existing combat status identifiers.",
+   "The provision applies to RPA crew members who conduct combat operations and is intended to provide them with a formal recognition equivalent to that of other combat personnel."
+  ]
+ },
+ "119-hr-8944": {
+  "date": "2026-12-05T11:07:05.124Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The prohibition applies to all actions taken by the Department, including policies, programs, or decisions made by the Secretary in the course of fulfilling the Department's responsibilities, as described in the bill text.\""
+  ],
+  "summary": [
+   "This bill prohibits the Secretary of Housing and Urban Development from considering disparate impact in carrying out any actions of the Department of Housing and Urban Development.",
+   "The prohibition applies to all actions taken by the Department, including policies, programs, or decisions made by the Secretary in the course of fulfilling the Department's responsibilities, as described in the bill text."
+  ]
+ },
+ "119-hr-8920": {
+  "date": "2026-12-05T11:09:07.955Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The amended provision authorizes the disclosure of an individual's name, address, ITIN, filing status, and information about dependents and spouses who are over 18 years of age, if applicable. It also permits the disclosure of other identifying information deemed necessary by the Secretary of the Treasury to verify identity or immigration status.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to require the Secretary of the Treasury to disclose certain information related to Individual Taxpayer Identification Numbers (ITINs) to the Secretary of Homeland Security for the purpose of enforcing immigration laws.",
+   "The amended provision authorizes the disclosure of an individual's name, address, ITIN, filing status, and information about dependents and spouses who are over 18 years of age, if applicable. It also permits the disclosure of other identifying information deemed necessary by the Secretary of the Treasury to verify identity or immigration status.",
+   "The information disclosed under this provision is to be used solely for the purposes of enforcing applicable immigration laws, as determined by the Secretary of Homeland Security, and must be protected by all safeguards and penalties that apply to taxpayer information under the Internal Revenue Code."
+  ]
+ },
+ "119-hr-6819": {
+  "date": "2026-12-05T11:11:27.422Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill, titled the Bridge to Summer Nutrition Act of 2025, modifies the payment structure for State administrative costs related to two nutrition assistance programs. It applies to States that operate both the summer electronic benefits transfer program for children under the Richard B. Russell School Lunch Act and the supplemental nutrition assistance program under the Food and Nutrition Act of 2008.\""
+  ],
+  "summary": [
+   "This bill, titled the Bridge to Summer Nutrition Act of 2025, modifies the payment structure for State administrative costs related to two nutrition assistance programs. It applies to States that operate both the summer electronic benefits transfer program for children under the Richard B. Russell School Lunch Act and the supplemental nutrition assistance program under the Food and Nutrition Act of 2008.",
+   "For each fiscal year in which a State operates the summer electronic benefits transfer program, the Secretary of Agriculture is required to pay 90 percent of the monthly administrative costs incurred by the State for that program. The same payment rate applies to the supplemental nutrition assistance program for the same fiscal year."
+  ]
+ },
+ "119-hr-8903": {
+  "date": "2026-12-05T11:15:44.435Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The resource is intended to help renters notify federal agencies about disputes, share information about such disputes with other federal agencies, monitor disputes, and resolve them where practicable.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Housing and Urban Development to establish a renter outreach resource, including a toll-free telephone number and a public website, to assist renters of residential properties owned by covered large institutional investors. The resource is intended to help renters notify federal agencies about disputes, share information about such disputes with other federal agencies, monitor disputes, and resolve them where practicable.",
+   "The bill also requires covered large institutional investors to provide renters with written notice about the renter outreach resource at the time they first occupy a home and annually thereafter. Additionally, it mandates that such investors prominently feature information about the resource on their public websites. The Secretary must submit an annual report to Congress that includes aggregated and anonymized data on disputes received through the outreach resource.",
+   "Definitions in the bill specify that a 'covered large institutional investor' is an entity that has direct or indirect investment control of at least 350 covered single-family homes, and a 'covered single-family home' is a property with two or fewer dwelling units intended for residential occupancy by a single household, subject to certain exclusions. The bill also outlines exceptions to the definition of a covered single-family home, including properties purchased under specific programs or conditions."
+  ]
+ },
+ "119-s-4569": {
+  "date": "2026-12-05T11:17:40.413Z",
+  "problems": [
+   "not supported by the bill text: \"The bill defines key terms, including 'fabricated' and 'printed circuit board,' and requires the Secretary of the Treasury, in consultation with the Secretaries of Commerce and Labor, to issue regulations and guidance to implement the credit.\""
+  ],
+  "summary": [
+   "The bill amends the Internal Revenue Code to establish a tax credit for the purchase or acquisition of printed circuit boards manufactured in the United States. The credit is equal to 25 percent of the amount paid or incurred by the taxpayer for such purchases during the taxable year.",
+   "The bill defines key terms, including 'fabricated' and 'printed circuit board,' and requires the Secretary of the Treasury, in consultation with the Secretaries of Commerce and Labor, to issue regulations and guidance to implement the credit. The credit is added to the general business credit under section 38 of the Code.",
+   "The amendments apply to amounts paid or incurred after December 31, 2025."
+  ]
+ },
+ "119-s-4550": {
+  "date": "2026-12-05T11:19:08.122Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These funds are intended to support efforts such as providing guidance to health care providers, collecting and analyzing clinical data, and improving data collection systems.\""
+  ],
+  "summary": [
+   "This bill authorizes appropriations for data collection, surveillance, and research on maternal health outcomes during public health emergencies. It provides funding for several programs at the Centers for Disease Control and Prevention, including the Surveillance for Emerging Threats to Mothers and Babies program, the ERASE MM program, the PRAMS system, and research initiatives at the National Institute of Child Health and Human Development. These funds are intended to support efforts such as providing guidance to health care providers, collecting and analyzing clinical data, and improving data collection systems.",
+   "The bill also requires the Secretary of Health and Human Services to make public health emergency maternal health data available on the CDC website, with specific requirements for data disaggregation by race, ethnicity, gender, and other factors. It mandates regular updates to this data and ensures privacy protections for individuals. Additionally, the bill establishes a task force to develop Federal recommendations on respectful, responsive, and empowering maternity care during public health emergencies, with a focus on addressing disparities and improving outcomes for underserved populations."
+  ]
+ },
+ "119-hr-8868": {
+  "date": "2026-12-05T11:19:53.171Z",
+  "problems": [
+   "not supported by the bill text: \"[3] The bill also requires the Bureau of Labor Statistics to publish data on the weekly earnings of full-time salaried workers by census region not later than 21 days after the end of each calendar quarter. Additionally, the bill modifies the duties limit for bona fide executive, administrative, or professional employees by requiring that they perform not less than 20 percent of their primary duties in activities directly or closely related to the performance of executive or administrative activities.\""
+  ],
+  "summary": [
+   "This bill amends the Fair Labor Standards Act of 1938 to establish a minimum salary threshold for bona fide executive, administrative, and professional employees who are exempt from federal overtime compensation requirements. Beginning on the effective date of the bill, the Secretary of Labor must require that such employees be compensated at a weekly rate not less than the applicable annualized salary threshold, which is initially set at $45,000 for the effective date and increases annually through 2029.",
+   "Starting in 2030, the salary threshold will be automatically updated each year to equal the 55th percentile of weekly earnings of full-time salaried workers nationally, as determined by the Bureau of Labor Statistics based on data from the second quarter of the preceding year. The Secretary may also establish a higher salary threshold through notice and comment rulemaking, provided the methodology used can be updated annually.",
+   "The bill also requires the Bureau of Labor Statistics to publish data on the weekly earnings of full-time salaried workers by census region not later than 21 days after the end of each calendar quarter. Additionally, the bill modifies the duties limit for bona fide executive, administrative, or professional employees by requiring that they perform not less than 20 percent of their primary duties in activities directly or closely related to the performance of executive or administrative activities."
+  ]
+ },
+ "119-hr-8856": {
+  "date": "2026-12-05T11:21:09.543Z",
+  "problems": [
+   "says what the bill does not do: \"The amendment does not establish new funding mechanisms or grant eligibility criteria but modifies the existing reporting requirements under the Byrne-JAG program.\""
+  ],
+  "summary": [
+   "This bill amends Section 505(f) of title I of the Omnibus Crime Control and Safe Streets Act of 1968 to require jurisdictions to include information on offenses suspected to be gang-related in their reporting to the Federal Bureau of Investigation, including the National Gang Intelligence Center.",
+   "The amendment does not establish new funding mechanisms or grant eligibility criteria but modifies the existing reporting requirements under the Byrne-JAG program. It does not explicitly link the provision of gang affiliation information to priority consideration in the allocation of Byrne-JAG grants.",
+   "The bill applies to units of local government and modifies the statutory language related to the reporting obligations of these jurisdictions to the FBI."
+  ]
+ },
+ "119-hr-8858": {
+  "date": "2026-12-05T11:21:32.318Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends Section 1979 of the Revised Statutes (42 U.S.C. 1983) to allow Americans to bring civil actions against individuals acting under federal election or election enforcement authority for constitutional violations of voting rights and election law.\""
+  ],
+  "summary": [
+   "This bill amends Section 1979 of the Revised Statutes (42 U.S.C. 1983) to allow Americans to bring civil actions against individuals acting under federal election or election enforcement authority for constitutional violations of voting rights and election law.",
+   "The amendment inserts the phrase 'of any Federal election or election enforcement authority or' before 'of any State' in Section 1979. This change expands the scope of individuals who can be sued under this section, enabling private citizens to seek legal remedies against federal officials who may have violated voting rights or election laws."
+  ]
+ },
+ "119-hr-8853": {
+  "date": "2026-12-05T11:22:01.164Z",
+  "problems": [
+   "not supported by the bill text: \"Additionally, under the Federal-State Partnership for Intercity Passenger Rail Grants, Amtrak may satisfy non-Federal share requirements using revenues from operations, grant funds for the National Network, or grant funds for the Northeast Corridor.\""
+  ],
+  "summary": [
+   "This bill amends title 49, United States Code, to allow Amtrak to use Federal grant funds to satisfy non-Federal share requirements under certain grant programs. Specifically, it modifies the National Infrastructure Project Assistance Grants, Consolidated Rail Infrastructure and Safety Improvements Grants, and the Federal-State Partnership for Intercity Passenger Rail Grants.",
+   "Under the National Infrastructure Project Assistance Grants, Amtrak may use Federal grant funds, excluding those subject to specific terms, to carry out activities described in subsection (h)(1), provided Amtrak's involvement is not limited to monetary contributions. These funds will not be treated as Federal assistance for the purposes of the non-Federal share requirements.",
+   "For the Consolidated Rail Infrastructure and Safety Improvements Grants, Amtrak may use Federal funds to satisfy non-Federal share requirements. Additionally, under the Federal-State Partnership for Intercity Passenger Rail Grants, Amtrak may satisfy non-Federal share requirements using revenues from operations, grant funds for the National Network, or grant funds for the Northeast Corridor."
+  ]
+ },
+ "119-hr-8867": {
+  "date": "2026-12-05T11:22:34.427Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The initiative aims to provide the public with information on the need to plan for long-term care, including details on care options, financial planning, and available resources.\""
+  ],
+  "summary": [
+   "The bill amends the Deficit Reduction Act of 2005 to require the Secretary of Health and Human Services to develop and implement a public education initiative as part of the National Clearinghouse for Long-Term Care Information. The initiative aims to provide the public with information on the need to plan for long-term care, including details on care options, financial planning, and available resources.",
+   "The initiative includes outreach through traditional and digital media, community-based education programs, and partnerships with various government and non-government entities. It also requires the Secretary to produce an initial report to Congress within one year of enactment, followed by annual reports on the initiative's progress and effectiveness.",
+   "The bill also amends the Older Americans Act of 1965 to authorize activities related to the long-term care public education initiative, including funding from amounts appropriated for section 411 of that Act."
+  ]
+ },
+ "119-hr-8836": {
+  "date": "2026-12-05T11:24:19.907Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This bill amends title 31, United States Code, to require certain financial institutions, including insured depository institutions and insured credit unions, to verify the citizenship and legal status of individuals who seek to open or maintain accounts.\"",
+   "says what the bill does not do: \"The bill does not apply to nonresident aliens or foreign entities not physically present in the United States.\""
+  ],
+  "summary": [
+   "This bill amends title 31, United States Code, to require certain financial institutions, including insured depository institutions and insured credit unions, to verify the citizenship and legal status of individuals who seek to open or maintain accounts. Covered individuals must present specific documentation, such as a driver's license, passport, or permanent resident card, to open an account. Exceptions apply for individuals who already have an account at the same institution and for legal entities.",
+   "The bill establishes procedures for freezing or closing accounts of individuals who are not lawfully present in the United States. It also provides for a grace period during which individuals with temporary authorized stay may update their documentation. The Secretary of the Treasury is required to issue interim guidance within 30 days of enactment and final regulations within 90 days. The bill does not apply to nonresident aliens or foreign entities not physically present in the United States.",
+   "The bill also imposes criminal penalties on individuals who are not lawfully present in the United States and who open or maintain an active account at a covered institution. These penalties include fines of up to $1,000,000 or imprisonment for up to one year, or both. The enforcement of these provisions is carried out by the Secretary of the Treasury, with coordination from the National Credit Union Administration for insured credit unions."
+  ]
+ },
+ "119-hr-8819": {
+  "date": "2026-12-05T11:27:44.905Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These standards and guidelines are intended to cover the development, procurement, and use of AI systems, as well as the management of risks associated with their trustworthiness, the authentication and labeling of synthetic content, and the evaluation of AI systems.\""
+  ],
+  "summary": [
+   "This bill amends the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 to require the Director of the National Institute of Standards and Technology (NIST) to develop Federal standards and guidelines for artificial intelligence (AI) systems used by Federal agencies, including contractors and other organizations acting on behalf of agencies, except for national security systems. These standards and guidelines are intended to cover the development, procurement, and use of AI systems, as well as the management of risks associated with their trustworthiness, the authentication and labeling of synthetic content, and the evaluation of AI systems.",
+   "The bill also requires NIST to conduct research and analysis, develop performance indicators, and recommend training on AI standards for agencies. It mandates the submission of standards and guidelines to the Secretary of Commerce for promulgation, where appropriate, and requires NIST to evaluate the effectiveness of these standards. Additionally, the bill directs NIST to conduct a gap analysis on existing standards for testing and evaluating AI acquisitions and to develop updated standards for such activities."
+  ]
+ },
+ "119-hr-8828": {
+  "date": "2026-12-05T11:29:33.635Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The provision applies specifically to the United States attorney for the Western District of Washington and mandates the creation of an official station in Clark County. No other provisions or requirements are included in the text.\""
+  ],
+  "summary": [
+   "This bill requires the Attorney General to establish an official station for the United States attorney for the Western District of Washington in Clark County, Washington.",
+   "The provision applies specifically to the United States attorney for the Western District of Washington and mandates the creation of an official station in Clark County. No other provisions or requirements are included in the text."
+  ]
+ },
+ "119-s-4537": {
+  "date": "2026-12-05T11:34:09.452Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill repeals the Military Selective Service Act, which established the system for drafting individuals into the military. The repeal takes effect upon enactment of the bill.\""
+  ],
+  "summary": [
+   "This bill repeals the Military Selective Service Act, which established the system for drafting individuals into the military. The repeal takes effect upon enactment of the bill.",
+   "Upon repeal, the Office of Selective Service Records will not be reestablished. Within 180 days of enactment, the assets, contracts, property, and records of the Selective Service System, along with any unexpended balances of appropriations, will be transferred to the Administrator of General Services. The Director of the Office of Personnel Management will assist in transferring Selective Service System employees to other positions within the executive branch.",
+   "The bill ensures that individuals who failed to register under the Military Selective Service Act before its repeal will not face denial of rights, privileges, benefits, or employment positions under Federal law. It also prohibits states and political subdivisions from enacting laws that penalize or deny benefits based on prior failure to register. Additionally, the bill affirms the rights of conscientious objectors under existing U.S. laws and regulations."
+  ]
  }
 }
