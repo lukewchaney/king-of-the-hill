@@ -2123,5 +2123,266 @@
    "The resolution references information about sarcoma, including its prevalence, impact, and challenges related to diagnosis and treatment, but does not impose any legal requirements or actions.",
    "It does not establish new programs, allocate funds, or create any new authorities, but rather conveys the Senate's endorsement of the designation for awareness purposes."
   ]
+ },
+ "119-hr-9223": {
+  "date": "2026-12-05T10:08:30.034Z",
+  "problems": [
+   "not supported by the bill text: \"The original four-year waiver period is not altered, but the new provision introduces flexibility by allowing the Secretary to extend the waiver as needed.\""
+  ],
+  "summary": [
+   "This bill amends the Individuals with Disabilities Education Act (IDEA) to allow the Secretary of Education to extend paperwork reduction waivers granted to states. Specifically, it modifies Section 609(a)(2) of IDEA to permit the Secretary to extend the initial waiver period, which was previously limited to four years.",
+   "The amendment inserts a new subparagraph (C) that authorizes the Secretary to grant one or more extensions of a waiver, with each extension not exceeding four years. The original four-year waiver period is not altered, but the new provision introduces flexibility by allowing the Secretary to extend the waiver as needed."
+  ]
+ },
+ "119-hr-9172": {
+  "date": "2026-12-05T10:09:33.414Z",
+  "problems": [
+   "says what the bill does not do: \"The bill includes rules of construction to clarify that the amendments do not affect the application of other provisions of law regarding the classification of digital assets.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to apply the wash sale rules and constructive sale rules to digital assets. It modifies Section 1091 to replace references to 'stock or securities' with 'specified assets,' which include digital assets except for qualified U.S. dollar stablecoins. The bill also adds definitions for terms such as 'specified asset,' 'traded digital asset,' 'widely traded digital asset,' and 'tokenized digital asset,' and provides rules for how these assets are treated under the wash sale rules.",
+   "The bill amends Section 1259 to apply the constructive sale rules to digital assets, including digital assets other than qualified U.S. dollar stablecoins. It also adds definitions related to digital assets, such as 'wrapped digital asset,' 'reference digital asset,' and 'stablecoin,' and provides rules for how these assets are treated under the constructive sale rules. The bill includes provisions for adjusting requirements related to widely traded digital assets and provides for inflation adjustments to the market capitalization threshold.",
+   "The bill includes rules of construction to clarify that the amendments do not affect the application of other provisions of law regarding the classification of digital assets. It also provides definitions for terms used throughout the bill and specifies that the amendments apply to dispositions and constructive sales after the date of introduction of the bill."
+  ]
+ },
+ "119-s-4703": {
+  "date": "2026-12-05T10:11:45.521Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This funding is intended to counteract the effects of the funding and eligibility cuts enacted in Public Law 119-21.\""
+  ],
+  "summary": [
+   "This bill prohibits the use of Federal funds for legal financial settlements benefiting the President or for the personal or political benefit of the President. It also prohibits the establishment or maintenance of any commission, fund, or mechanism used to provide such compensation.",
+   "The bill appropriates $1,776,000,000 from the Treasury to the Secretary of Health and Human Services to address health care costs through funding for the Medicaid program under title XIX of the Social Security Act. This funding is intended to counteract the effects of the funding and eligibility cuts enacted in Public Law 119-21."
+  ]
+ },
+ "119-hr-9190": {
+  "date": "2026-12-05T10:11:57.682Z",
+  "problems": [
+   "not supported by the bill text: \"[1] It defines an eligible patient as someone who has been diagnosed with such a condition, has considered approved treatment options as certified by a physician, and has provided informed consent to the treating physician.\""
+  ],
+  "summary": [
+   "This bill amends the Federal Food, Drug, and Cosmetic Act to authorize the use of investigational individualized medical treatments by patients diagnosed with a life-threatening disease or condition or severely debilitating illness. It defines an eligible patient as someone who has been diagnosed with such a condition, has considered approved treatment options as certified by a physician, and has provided informed consent to the treating physician.",
+   "The bill allows manufacturers of investigational individualized medical treatments, which are based on a patient's unique genomic profile, to make such treatments available to eligible patients at eligible health care facilities. It also provides exemptions for investigational individualized medical treatments from certain requirements related to investigational drugs under the Act.",
+   "The bill includes provisions for additional informed consent specific to investigational individualized medical treatments, requiring explanations of approved treatments, the patient's agreement that approved treatments are unlikely to improve their condition, and a description of the proposed treatment and its potential outcomes."
+  ]
+ },
+ "119-s-4699": {
+  "date": "2026-12-05T10:13:08.234Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Homeland Security Act of 2002 to establish a cooperative agreement between the Director of the Cybersecurity and Infrastructure Security Agency (CISA) and the operator of the Multi-State Information Sharing and Analysis Center (MS-ISAC).\"",
+   "not supported by the bill text: \"[3] The bill mandates the development and implementation of a plan by CISA and the MS-ISAC operator to identify and re-engage former members, retain current members, and recruit new members, particularly those facing elevated cyber risk.\""
+  ],
+  "summary": [
+   "This bill amends the Homeland Security Act of 2002 to establish a cooperative agreement between the Director of the Cybersecurity and Infrastructure Security Agency (CISA) and the operator of the Multi-State Information Sharing and Analysis Center (MS-ISAC). The agreement authorizes Federal support for cybersecurity services, cyber threat intelligence collection and dissemination, and technical assistance to state, local, tribal, and territorial (SLTT) entities.",
+   "The bill requires the operator of the MS-ISAC to provide no-cost membership and access to core cybersecurity services to all SLTT entities that apply for membership, prioritize outreach to under-resourced SLTT entities, maintain interoperability with federal agencies, and submit annual reports to the Director and congressional committees.",
+   "The bill mandates the development and implementation of a plan by CISA and the MS-ISAC operator to identify and re-engage former members, retain current members, and recruit new members, particularly those facing elevated cyber risk. It also authorizes $50,000,000 for fiscal year 2027 and each subsequent fiscal year to carry out these provisions."
+  ]
+ },
+ "119-hr-9188": {
+  "date": "2026-12-05T10:13:49.976Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These agreements are intended to facilitate the execution of review processes under specified environmental laws for priority military programs or projects.\""
+  ],
+  "summary": [
+   "This bill amends title 10, United States Code, by adding a new section to chapter 159 that authorizes the Secretary of Defense or the Secretary of a military department to enter into interagency agreements with the Director of the National Marine Fisheries Service or the Director of the United States Fish and Wildlife Service. These agreements are intended to facilitate the execution of review processes under specified environmental laws for priority military programs or projects.",
+   "Under the new section, the Secretary of Defense or the Secretary of a military department may enter into an agreement only if the Secretary determines that a review process is necessary for national defense within a specific timeframe and the relevant agency director indicates insufficient funds or personnel to complete the review without assistance. The agreements allow the Secretary to provide direct financial assistance to the agency for hiring personnel to execute the review process.",
+   "The review processes covered by the agreements include those under the Marine Mammal Protection Act of 1972, the Endangered Species Act of 1973, and the Magnuson-Stevens Fishery Conservation and Management Act. The term 'review process' is defined as the process of assessing potential environmental impacts of a program or project to determine compliance with the requirements of the applicable law."
+  ]
+ },
+ "119-hr-9179": {
+  "date": "2026-12-05T10:14:55.747Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The Secretary of the Treasury is required to determine and publish an applicable multiplier for each statistical area by December 15 of each calendar year.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to adjust individual income tax rate brackets based on regional differences in the cost of living. For taxable years beginning after 2026, the minimum and maximum dollar amounts for each tax rate bracket are adjusted by multiplying them with an applicable multiplier determined by the Secretary of the Treasury. This multiplier is based on the cost-of-living differential for the individual's primary place of abode during the taxable year.",
+   "The Secretary of the Treasury is required to determine and publish an applicable multiplier for each statistical area by December 15 of each calendar year. The multiplier is calculated as 90 percent of the cost-of-living differential if it exceeds 125 percent, 1.05 if it exceeds 97 percent but does not exceed 125 percent, and 1 if it does not exceed 97 percent. The cost-of-living differential is determined by dividing the cost-of-living for a statistical area by the average cost-of-living for the United States.",
+   "The cost-of-living index for each statistical area is determined by the Secretary of Commerce using average market prices for the 12-month period ending August 31 of each calendar year. The term 'statistical area' includes metropolitan statistical areas and portions of states not within such areas. Adjustments to the tax amounts must be rounded to the nearest multiple of $50 if necessary."
+  ]
+ },
+ "119-hr-9165": {
+  "date": "2026-12-05T10:16:57.821Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to assess the feasibility of maintaining a reserve cadre of trained personnel who can be temporarily activated to support foreign affairs contingencies.\""
+  ],
+  "summary": [
+   "This bill establishes the Diplomatic Reserve Corps Pilot Program within the Department of State. The program is intended to assess the feasibility of maintaining a reserve cadre of trained personnel who can be temporarily activated to support foreign affairs contingencies.",
+   "The Secretary of State is required to appoint retired Foreign Service members to the Pilot Program, with an initial membership of at least 250 individuals. The program may expand by up to 250 members annually for the next three fiscal years. Members must complete training determined by the Secretary of State, and the Secretary may activate them for temporary service during crises, evacuations, or other foreign affairs contingencies.",
+   "The Secretary must submit a report to Congress within six months of enactment detailing the plan to implement the Pilot Program and a final evaluation report three years after its establishment. The Pilot Program will terminate three years after enactment unless reauthorized by Congress."
+  ]
+ },
+ "119-hr-9124": {
+  "date": "2026-12-05T10:20:49.049Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill establishes the Office of Legal Access Programs within the Executive Office for Immigration Review, under the Department of Justice.\""
+  ],
+  "summary": [
+   "This bill establishes the Office of Legal Access Programs within the Executive Office for Immigration Review, under the Department of Justice. The Office is tasked with developing and administering legal orientation programs to educate noncitizens on immigration procedures and legal rights, with the goal of improving the efficiency and cost-effectiveness of immigration proceedings.",
+   "Legal orientation programs must be available in English and the five most common languages spoken by detained persons at each facility. They must also identify vulnerable noncitizens, such as unaccompanied children and those with serious mental disabilities, for special consideration. The programs apply to noncitizens in or released from custody and must be provided within five days of arrival into custody.",
+   "The Attorney General must submit a plan to Congress within 180 days of enactment, including a schedule to deploy legal orientation programs for all detained persons within one year. The Secretary of Homeland Security, in consultation with the Attorney General, must establish procedures to ensure the availability of these programs. The bill also provides for the necessary funding to carry out these provisions."
+  ]
+ },
+ "119-s-4670": {
+  "date": "2026-12-05T10:22:50.420Z",
+  "problems": [
+   "not supported by the bill text: \"The bill also adds training and educational programs for law enforcement and other relevant entities on how to respond effectively to reports of missing adults and children with developmental disabilities.\""
+  ],
+  "summary": [
+   "This bill amends Kristen's Act to include information related to developmental disabilities, Alzheimer's disease, and dementia in alerts issued through the Ashanti Alert communications network. It modifies the criteria for identifying individuals who may be at risk of being missing by expanding the definition to include those with developmental disabilities, Alzheimer's disease, or dementia.",
+   "The bill also adds training and educational programs for law enforcement and other relevant entities on how to respond effectively to reports of missing adults and children with developmental disabilities. These provisions apply to States, territories of the United States, and Tribal governments, and are based on the definition of developmental disability provided in the Developmental Disabilities Assistance and Bill of Rights Act of 2000."
+  ]
+ },
+ "119-hr-9118": {
+  "date": "2026-12-05T10:23:25.190Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These provisions apply to States, territories, and tribal governments, and are intended to enhance the effectiveness of responses to such cases.\""
+  ],
+  "summary": [
+   "This bill amends Kristen's Act to include information related to developmental disabilities, Alzheimer's disease, and dementia in alerts issued through the Ashanti Alert communications network. It modifies the criteria for identifying individuals who are missing to include those with developmental disabilities, Alzheimer's disease, or dementia, rather than focusing solely on mental or physical disabilities.",
+   "The bill also adds training and educational programs for responding to missing adults with developmental disabilities under Kristen's Act and for responding to missing children with developmental disabilities under the PROTECT Act. These provisions apply to States, territories, and tribal governments, and are intended to enhance the effectiveness of responses to such cases."
+  ]
+ },
+ "119-s-4660": {
+  "date": "2026-12-05T10:26:27.190Z",
+  "problems": [
+   "not supported by the bill text: \"The definition of specialty crop used in this bill is referenced from section 3 of the Specialty Crops Competitiveness Act of 2004.\""
+  ],
+  "summary": [
+   "This bill provides $5,000,000,000 in appropriations for fiscal year 2027 to the Secretary of Agriculture for making payments to producers of specialty crops. The funds are to be used under the Assistance for Specialty Crop Farmers program or any substantially similar subsequent assistance program initiated by the Secretary of Agriculture under the authority of the Commodity Credit Corporation Charter Act.",
+   "Payments under this provision must be made in accordance with the terms and conditions specified in the notice entitled \"Notice; Marketing Assistance for Specialty Crops\" (90 Fed. Reg. 1434 (January 8, 2025)). The definition of specialty crop used in this bill is referenced from section 3 of the Specialty Crops Competitiveness Act of 2004."
+  ]
+ },
+ "119-hr-9097": {
+  "date": "2026-12-05T10:27:19.377Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The Program aims to enhance U.S.\""
+  ],
+  "summary": [
+   "This bill establishes the American Manufacturing Revitalization Exchange Program, an international exchange program administered by the Assistant Secretary for Educational and Cultural Affairs. The Program aims to enhance U.S. manufacturing workforce education by sending U.S. citizens with manufacturing or trade backgrounds to allied nations for training in manufacturing sectors such as robotics, semiconductors, aeronautics, and others. Participants are selected based on eligibility criteria, including prior apprenticeship experience, trade curriculum completion, or enrollment in higher education or vocational institutions, and must demonstrate language proficiency or a plan to obtain it.",
+   "The Program includes work plans, professional development activities, and opportunities for participants to gain industry-recognized credentials. Participants receive a stipend to cover living expenses, training materials, visa costs, relocation, in-country travel, healthcare, and digital tools. The Assistant Secretary is required to submit annual reports to Congress on the Program's implementation, including participant backgrounds, placements, and outcomes. The Program is limited to no more than 10 participants per year and may last up to 12 months, with a possible one-time renewal of up to six months. The Program is set to expire two years after enactment."
+  ]
+ },
+ "119-s-4658": {
+  "date": "2026-12-05T10:28:46.527Z",
+  "problems": [
+   "not supported by the bill text: \"The addition of Parkinson's disease to the list modifies the classification of illnesses associated with fire protection employment, which may affect eligibility for certain benefits under federal law. The bill does not specify the nature of these benefits or the procedures for claiming them, but it changes the legal categorization of Parkinson's disease in relation to fire protection work.\""
+  ],
+  "summary": [
+   "This bill amends title 5, United States Code, to include Parkinson's disease in the list of illnesses and diseases deemed to be proximately caused by employment in fire protection activities. The amendment applies to section 8143b(b) of title 5, United States Code, and involves updating the subsection heading, correcting a typographical error in paragraph (1), and adding Parkinson's disease to the list of specified diseases in paragraph (2).",
+   "The addition of Parkinson's disease to the list modifies the classification of illnesses associated with fire protection employment, which may affect eligibility for certain benefits under federal law. The bill does not specify the nature of these benefits or the procedures for claiming them, but it changes the legal categorization of Parkinson's disease in relation to fire protection work."
+  ]
+ },
+ "119-hr-9108": {
+  "date": "2026-12-05T10:28:55.292Z",
+  "problems": [
+   "not supported by the bill text: \"The amendment changes the eligibility period to begin on January 1, 2015, and end on a date that is not specified in the text.\""
+  ],
+  "summary": [
+   "This bill amends title XVIII of the Social Security Act to adjust the eligibility criteria for the rural emergency hospital designation under the Medicare program. Specifically, it modifies the period during which a facility must meet eligibility requirements to qualify for the designation.",
+   "The amendment changes the eligibility period to begin on January 1, 2015, and end on a date that is not specified in the text. Additionally, the bill ensures that changes in ownership of a facility, which may result in a change to its national provider identification number, do not disqualify the facility from eligibility under this provision."
+  ]
+ },
+ "119-s-4644": {
+  "date": "2026-12-05T10:30:49.201Z",
+  "problems": [
+   "not supported by the bill text: \"The bill does not specify how existing cases or claims are affected prior to this date.\""
+  ],
+  "summary": [
+   "This bill amends section 1304 of title 31, United States Code, by adding a new subsection (e) that prohibits the authorization of judgments, awards, compromise settlements, interest, or costs for payments arising out of a lawsuit or claim filed by the President or Vice President.",
+   "The amendments apply to any pending case or any cause of action arising on or after January 20, 2025. The bill does not specify how existing cases or claims are affected prior to this date."
+  ]
+ },
+ "119-hr-9048": {
+  "date": "2026-12-05T10:31:39.787Z",
+  "problems": [
+   "says what the bill does not do: \"The change does not affect the existing list of major food allergens, but adds gluten-containing grain as a new category within that list.\""
+  ],
+  "summary": [
+   "This bill amends the Federal Food, Drug, and Cosmetic Act to include gluten-containing grain in the definition of a major food allergen. The term 'gluten-containing grain' is defined to include wheat, rye, barley, and their crossbred hybrids, such as triticale, along with any species of the respective genera.",
+   "The amendment applies to food introduced or delivered for introduction into interstate commerce on or after 18 months following the enactment of this Act. The change does not affect the existing list of major food allergens, but adds gluten-containing grain as a new category within that list."
+  ]
+ },
+ "119-hr-9052": {
+  "date": "2026-12-05T10:32:05.045Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, it requires these centers to provide information and assistance to small business concerns on how to establish and improve various workforce development initiatives.\""
+  ],
+  "summary": [
+   "This bill amends the Small Business Act to add a new provision related to apprenticeship program assistance for small business development centers. Specifically, it requires these centers to provide information and assistance to small business concerns on how to establish and improve various workforce development initiatives.",
+   "The assistance includes guidance on work-based learning opportunities, registered apprenticeship programs, pre-apprenticeship programs, and job training programs. Information is to be sourced from the Department of Labor and other federal agencies. The amendment is part of a broader revision to section 21(c)(3) of the Small Business Act, which includes other editorial and structural changes to existing provisions."
+  ]
+ },
+ "119-hr-9071": {
+  "date": "2026-12-05T10:33:19.606Z",
+  "problems": [
+   "not supported by the bill text: \"The bill increases the minimum prison term for violations of the amended statute to 10 years, with an additional 5-year increase if the minor is under 14 years of age.\""
+  ],
+  "summary": [
+   "This bill amends title 18, United States Code, to expand the prohibition on coercion and enticement by including the act of patronizing or soliciting a minor for a commercial sex act. It also clarifies that the offense includes engaging in a commercial sex act with a minor, paying for such an act, entering a place with the intent to engage in a commercial sex act with a minor, and attempting to commit any of these acts.",
+   "The bill removes the requirement to prove force, fraud, or coercion in cases involving minors and eliminates the defense that the defendant reasonably believed the victim was 18 years of age or older. It also specifies that the use of an undercover law enforcement officer or individual acting at the direction of law enforcement as a minor does not serve as a defense. Definitions for key terms such as `commercial sex act`, `minor`, and `sex act` are included in the amendment.",
+   "The bill increases the minimum prison term for violations of the amended statute to 10 years, with an additional 5-year increase if the minor is under 14 years of age. The Act takes effect 180 days after the date of enactment and applies to offenses committed on or after that date. It includes a severability clause to ensure that if any provision is held unconstitutional, the rest of the Act remains in effect."
+  ]
+ },
+ "119-hres-1325": {
+  "date": "2026-12-05T10:36:28.473Z",
+  "problems": [
+   "says what the bill does not do: \"It does not impose any new requirements, mandates, or funding obligations, but rather promotes awareness and education related to stroke prevention and response.\""
+  ],
+  "summary": [
+   "This resolution expresses the support of the House of Representatives for designating May 2026 as 'American Stroke Month.' It encourages individuals to learn the warning signs of stroke, understand personal risk factors, and take action to improve stroke prevention, response, and recovery in communities. The resolution highlights the importance of recognizing stroke symptoms using the B.E.F.A.S.T. acronym and emphasizes the role of managing risk factors such as high blood pressure in reducing stroke risk.",
+   "The resolution also acknowledges the efforts of the American Stroke Association's 'Together to End Stroke' initiative during 'American Stroke Month' to educate communities about the preventability, treatability, and beatability of stroke. It does not impose any new requirements, mandates, or funding obligations, but rather promotes awareness and education related to stroke prevention and response."
+  ]
+ },
+ "119-hr-9044": {
+  "date": "2026-12-05T10:37:05.588Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, it modifies section 597(c) of the Public Health Service Act by adding funding of $27,000,000 for each fiscal year from 2028 through 2032.\""
+  ],
+  "summary": [
+   "This bill amends title V of the Public Health Service Act to reauthorize the Minority Fellowship Program.",
+   "Specifically, it modifies section 597(c) of the Public Health Service Act by adding funding of $27,000,000 for each fiscal year from 2028 through 2032.",
+   "The amendment applies to the existing funding levels for the program and ensures that the specified amounts are available for those fiscal years."
+  ]
+ },
+ "119-hr-9028": {
+  "date": "2026-12-05T10:38:36.841Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These restrictions are intended to limit the involvement of Chinese-connected entities in U.S.\""
+  ],
+  "summary": [
+   "This bill amends the Securities Exchange Act of 1934 and the Investment Advisers Act of 1940 to prohibit the registration of certain brokers, dealers, and investment advisers with connections to the People's Republic of China. Specifically, it prevents entities organized under Chinese law, entities controlled by Chinese entities or nationals, or entities with associated persons providing infrastructure, network, or software services from registering with the Securities and Exchange Commission.",
+   "The prohibitions apply to both brokers and dealers under the Securities Exchange Act and to investment advisers under the Investment Advisers Act. These restrictions are intended to limit the involvement of Chinese-connected entities in U.S. securities markets. The provisions are scheduled to expire five years after the bill's enactment."
+  ]
+ },
+ "119-hr-8980": {
+  "date": "2026-12-05T10:42:39.294Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also modifies several sections of the Fair Labor Standards Act to ensure that compensation for work performed on legal public holidays is not counted toward overtime pay calculations. It adds legal public holiday compensation to the list of violations that can be enforced by the Department of Labor, including provisions related to back wages and penalties for noncompliance.\""
+  ],
+  "summary": [
+   "This bill amends the Fair Labor Standards Act of 1938 to require employers to pay employees who work on a legal public holiday at a rate not less than one and one-half times their regular rate of pay. A legal public holiday is defined as any holiday specified in section 6103(a) of title 5, United States Code.",
+   "The bill also modifies several sections of the Fair Labor Standards Act to ensure that compensation for work performed on legal public holidays is not counted toward overtime pay calculations. It adds legal public holiday compensation to the list of violations that can be enforced by the Department of Labor, including provisions related to back wages and penalties for noncompliance."
+  ]
+ },
+ "119-hr-8968": {
+  "date": "2026-12-05T10:48:35.464Z",
+  "problems": [
+   "not supported by the bill text: \"[1] It applies to any President currently in office and prevents them from initiating or continuing such legal action.\""
+  ],
+  "summary": [
+   "This bill prohibits the President from filing a civil action against the United States. It applies to any President currently in office and prevents them from initiating or continuing such legal action.",
+   "The bill also declares the settlement agreement in the case Trump v. Internal Revenue Service, No. 1:26-cv-20609 (S.D. Fla.), to be void. Additionally, it prohibits the establishment of a compensation fund to settle a civil action brought against the United States by a President or former President, and prohibits the use of Federal funds for the settlement agreement in the referenced case.",
+   "The Secretary of the Treasury is authorized to take necessary actions to recover any Federal funds used in violation of the prohibition on establishing a compensation fund."
+  ]
+ },
+ "119-hr-9003": {
+  "date": "2026-12-05T10:48:44.695Z",
+  "problems": [
+   "not supported by the bill text: \"The bill does not address other rules or regulations related to the mailing of firearms, nor does it affect the mailing of firearms that are not capable of being concealed on the person.\""
+  ],
+  "summary": [
+   "This bill prohibits the United States Postal Service from finalizing, implementing, or enforcing a proposed rule titled 'Revised Mailing Standards for Firearms,' published in the Federal Register on April 2, 2026 (91 Fed. Reg. 16601).",
+   "The prohibition applies specifically to the mailing of pistols, revolvers, and other firearms capable of being concealed on the person. The bill does not address other rules or regulations related to the mailing of firearms, nor does it affect the mailing of firearms that are not capable of being concealed on the person."
+  ]
  }
 }
