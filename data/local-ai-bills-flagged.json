@@ -3104,5 +3104,380 @@
    "The plaques must be obtained within one year of the enactment of the bill and placed at specific locations: one at White Sands Missile Range, one at Holloman Air Force Base, and one at White Sands National Park, New Mexico.",
    "The placement of the plaques is to be carried out in consultation with other federal agencies as determined appropriate by the Secretaries."
   ]
+ },
+ "119-s-4362": {
+  "date": "2026-12-05T13:08:31.947Z",
+  "problems": [
+   "not supported by the bill text: \"[3] The change modifies the provisions related to the calculation of annuities, though the exact impact on benefit amounts is not detailed in the text of the bill.\""
+  ],
+  "summary": [
+   "This bill amends the Railroad Retirement Act of 1974 by eliminating a specific deduction for annuities under the Act.",
+   "The amendment involves removing subdivision (6) from section 2(f) of the Act, which is located in 45 U.S.C. 231a(f).",
+   "The change modifies the provisions related to the calculation of annuities, though the exact impact on benefit amounts is not detailed in the text of the bill."
+  ]
+ },
+ "119-s-4348": {
+  "date": "2026-12-05T13:09:25.773Z",
+  "problems": [
+   "not supported by the bill text: \"By repealing these provisions, the bill alters the regulatory framework governing the revenue sources of such institutions, though the exact implications of this repeal are not detailed in the text.\""
+  ],
+  "summary": [
+   "This bill amends the Higher Education Act of 1965 by repealing specific provisions related to the 90/10 rule for proprietary schools. Specifically, it removes paragraph (24) of subsection (a) and subsection (d) of section 487 of the Act.",
+   "The changes apply to proprietary schools under title IV of the Higher Education Act of 1965. By repealing these provisions, the bill alters the regulatory framework governing the revenue sources of such institutions, though the exact implications of this repeal are not detailed in the text."
+  ]
+ },
+ "119-hr-8374": {
+  "date": "2026-12-05T13:10:11.152Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also prohibits the Department of Agriculture from providing any preference, priority consideration, or enhanced benefits to individuals or entities based on race or gender in any of its programs. It repeals or amends specific sections of multiple agricultural laws to ensure that no federal agricultural program includes provisions that favor individuals based on race, gender, or social disadvantage.\""
+  ],
+  "summary": [
+   "This bill amends multiple federal agricultural laws to remove references to socially disadvantaged farmers and ranchers. It revises provisions in acts such as the Federal Crop Insurance Act, the Agricultural Marketing Act of 1946, and the Consolidated Farm and Rural Development Act, among others, by eliminating language that provides special considerations or benefits to socially disadvantaged individuals in agricultural programs.",
+   "The bill also prohibits the Department of Agriculture from providing any preference, priority consideration, or enhanced benefits to individuals or entities based on race or gender in any of its programs. It repeals or amends specific sections of multiple agricultural laws to ensure that no federal agricultural program includes provisions that favor individuals based on race, gender, or social disadvantage."
+  ]
+ },
+ "119-hr-8392": {
+  "date": "2026-12-05T13:13:50.265Z",
+  "problems": [
+   "not supported by the bill text: \"The amendment specifies that the court may not grant a motion to dismiss the prosecution during trial without the defendant's consent. This provision applies to motions made by the government in federal criminal proceedings.\""
+  ],
+  "summary": [
+   "This bill amends Rule 48(a) of the Federal Rules of Criminal Procedure to allow the government to move the court to dismiss an indictment, information, or complaint. The court may grant or deny such a motion based on the interests of justice.",
+   "The amendment specifies that the court may not grant a motion to dismiss the prosecution during trial without the defendant's consent. This provision applies to motions made by the government in federal criminal proceedings."
+  ]
+ },
+ "119-s-4346": {
+  "date": "2026-12-05T13:14:52.088Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The bill establishes presumptions and conclusive presumptions for determining subjective bad faith, including when the debtor manufactured the venue for the case, or when the filing is intended to gain a tactical litigation advantage, delay creditors, or cap liability.\""
+  ],
+  "summary": [
+   "This bill amends title 11 of the United States Code, specifically chapter 11, to provide for the dismissal of bankruptcy cases where the filing of a petition for relief is deemed objectively futile or in subjective bad faith. It adds a new cause for dismissal under section 1112(b)(4)(Q) of title 11, which includes situations where the petition is objectively futile or filed in subjective bad faith.",
+   "The bill establishes presumptions and conclusive presumptions for determining subjective bad faith, including when the debtor manufactured the venue for the case, or when the filing is intended to gain a tactical litigation advantage, delay creditors, or cap liability. It also modifies the automatic stay provisions under section 362(b) to include protections for nondebtor entities in certain circumstances. Additionally, the bill makes technical amendments to other sections of title 11, including references to the automatic stay and relief provisions under chapters 15 and 11."
+  ]
+ },
+ "119-s-4343": {
+  "date": "2026-12-05T13:15:10.610Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, it adds exceptions to the requirements for receiving retirement benefits for individuals convicted of specified offenses, including sexual abuse, sexual exploitation of children, trafficking of children, and other related crimes under federal, state, or tribal law.\""
+  ],
+  "summary": [
+   "This bill amends title 5, United States Code, to modify the eligibility of Members of Congress for retirement benefits under the Civil Service Retirement System (CSRS) or the Federal Employees' Retirement System (FERS) following a conviction for certain felony offenses related to sexual abuse. Specifically, it adds exceptions to the requirements for receiving retirement benefits for individuals convicted of specified offenses, including sexual abuse, sexual exploitation of children, trafficking of children, and other related crimes under federal, state, or tribal law.",
+   "The amendments apply to offenses committed after the enactment of this Act and specifically target individuals who are or were Members of Congress, Delegates to the House of Representatives, or the Resident Commissioner from Puerto Rico. The bill modifies the conditions under which retirement benefits may be forfeited for such individuals, ensuring that convictions for the listed offenses result in the loss of retirement benefits based on their service as a Member of Congress."
+  ]
+ },
+ "119-hr-8354": {
+  "date": "2026-12-05T13:20:22.595Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new requirements or obligations for state and local governments.\"",
+   "says what the bill does not do: \"It does not create new procedures or mechanisms for state and local input in broadband development.\""
+  ],
+  "summary": [
+   "This bill provides that certain actions taken by the Federal Communications Commission (FCC) shall have no force or effect. Specifically, it targets the FCC's actions in \"Accelerating Wireless and Wireline Broadband Deployment by Removing Barriers to Infrastructure Investment\" (83 Fed. Reg. 51867) and the FCC's Declaratory Ruling in \"Third Report and Order and Declaratory Ruling\" (FCC 18-111).",
+   "The bill does not establish new requirements or obligations for state and local governments. It does not create new procedures or mechanisms for state and local input in broadband development. It only nullifies the specified FCC actions, as described in the text."
+  ]
+ },
+ "119-hr-8348": {
+  "date": "2026-12-05T13:20:43.493Z",
+  "problems": [
+   "says what the bill does not do: \"It does not alter the existing guarantees but adds a new minimum threshold for State apportionments.\""
+  ],
+  "summary": [
+   "This bill amends title 23, United States Code, to modify the amounts States are guaranteed under the highway apportionment formula. Specifically, it changes section 104(c)(1)(B) to include a new provision guaranteeing each State at least 0.5 percent of the total apportionment under the formula.",
+   "The amendment adjusts the structure of the existing clauses in section 104(c)(1)(B) to accommodate the addition of the new guarantee. It does not alter the existing guarantees but adds a new minimum threshold for State apportionments."
+  ]
+ },
+ "119-hr-8318": {
+  "date": "2026-12-05T13:21:24.536Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The pilot program is intended to be used by individuals who elect to participate and have opted into the use of additional credit information.\""
+  ],
+  "summary": [
+   "This bill authorizes a pilot program under section 258 of the National Housing Act to establish an automated process for providing additional credit rating information for mortgagors and prospective mortgagors under certain mortgages. The pilot program is intended to be used by individuals who elect to participate and have opted into the use of additional credit information.",
+   "The bill requires the Secretary to select one or more commercially available credit scoring models that utilize additional data, after consultation with the Government National Mortgage Association. It also mandates the development of a notice for prospective mortgagors, informing them of the option to use the selected credit scoring model and differences from current FHA models. The Secretary must submit detailed reports to Congress on the effectiveness of the pilot program, including participation rates, demographic data, and impacts on the Mutual Mortgage Insurance Fund.",
+   "The bill provides for the authorization of appropriations, including $3,000,000 for fiscal year 2023 and $1,500,000 for each of fiscal years 2024 through 2027, to carry out the pilot program. It also prohibits the disclosure or sharing of proprietary information and allows the Secretary to limit participation in the pilot program."
+  ]
+ },
+ "119-s-4336": {
+  "date": "2026-12-05T13:23:56.296Z",
+  "problems": [
+   "not supported by the bill text: \"The exemption, which was previously in effect, allowed these programs to operate without being subject to antitrust laws that typically prohibit anti-competitive behavior.\""
+  ],
+  "summary": [
+   "This bill amends the Pension Funding Equity Act of 2004 by repealing the antitrust exemption that applies to graduate medical resident matching programs. The exemption, which was previously in effect, allowed these programs to operate without being subject to antitrust laws that typically prohibit anti-competitive behavior.",
+   "The repeal of this exemption means that graduate medical resident matching programs will now be subject to the same antitrust laws that apply to other entities. This change alters the legal framework governing these programs but does not specify any new requirements or prohibitions beyond the removal of the exemption."
+  ]
+ },
+ "119-s-4327": {
+  "date": "2026-12-05T13:24:42.038Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The review aims to determine whether the sponsor is a PRC-, CCP-, or PLA-affiliated entity.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Health and Human Services, in coordination with the Office of National Security, to review drug applications submitted on or after the date of enactment by sponsors that are Chinese entities or entities licensing products owned by Chinese entities. The review aims to determine whether the sponsor is a PRC-, CCP-, or PLA-affiliated entity.",
+   "The Secretary is prohibited from approving any drug application submitted on or after the date of enactment if the sponsor is determined to be a PRC-, CCP-, or PLA-affiliated entity. Additionally, the bill amends the Federal Food, Drug, and Cosmetic Act to require the Secretary to provide a list of drugs sponsored by PRC-, CCP-, or PLA-affiliated entities to U.S. Customs and Border Protection, which must refuse the import of such drugs unless specific compliance measures are met or a waiver is granted.",
+   "The bill authorizes $5,000,000 to carry out the provisions of the bill and related amendments. It also requires the review of drug applications submitted between January 1, 2016, and the day before the enactment of the bill to determine if the sponsor or holder of the approved application is a PRC-, CCP-, or PLA-affiliated entity."
+  ]
+ },
+ "119-s-4314": {
+  "date": "2026-12-05T13:25:23.010Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not change the overall structure of the program but modifies specific provisions to enhance support for foster youth in pursuing postsecondary education and workforce training.\""
+  ],
+  "summary": [
+   "This bill amends the John H. Chaffee Foster Care Program for Successful Transition to Adulthood to expand education and workforce training opportunities for youth who have experienced foster care. It modifies eligibility criteria to include youth who experienced foster care at age 14 or older and adjusts the age for certain program benefits to 14.",
+   "The bill increases the maximum education and training voucher amount to $12,000 and expands the types of eligible education and training programs to include registered apprenticeships, general equivalency degrees, and remedial education. It also requires states to improve youth awareness of voucher benefits, provide simplified application forms, and use funds to assist eligible youth with transportation barriers to education and training opportunities.",
+   "The amendments take effect one year after the enactment of this Act. The bill does not change the overall structure of the program but modifies specific provisions to enhance support for foster youth in pursuing postsecondary education and workforce training."
+  ]
+ },
+ "119-s-4305": {
+  "date": "2026-12-05T13:27:46.115Z",
+  "problems": [
+   "says what the bill does not do: \"It does not alter the existing penalties for other types of assault covered under section 111.\""
+  ],
+  "summary": [
+   "This bill amends title 18, United States Code, to increase criminal penalties for assaulting a Bureau of Prisons correctional officer. Specifically, it modifies section 111 by inserting a new subsection (c) that doubles the applicable maximum term of imprisonment for such offenses and adjusts the maximum fine accordingly.",
+   "The amendment applies to any violation of section 111 that involves a correctional officer of the Bureau of Prisons. It does not alter the existing penalties for other types of assault covered under section 111."
+  ]
+ },
+ "119-hr-8313": {
+  "date": "2026-12-05T13:28:06.108Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Internal Revenue Code of 1986 to make permanent a contribution pilot program previously established under section 6434. The program, which was previously set to expire before January 1, 2029, is now made permanent without an expiration date.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to make permanent a contribution pilot program previously established under section 6434. The program, which was previously set to expire before January 1, 2029, is now made permanent without an expiration date.",
+   "The bill also introduces an inflation adjustment for the contribution limit under the program. For taxable years beginning after 2028, the $1,000 contribution limit will be increased by an amount determined using a cost-of-living adjustment calculated under section 1(f)(3) of the Code. The adjustment will substitute 'calendar year 2027' for 'calendar year 2016' in the calculation. If the increase is not a multiple of $100, it will be rounded to the next lowest multiple of $100.",
+   "The bill includes conforming amendments to remove references to the word 'pilot' in various sections and tables of the Code, ensuring consistency with the program's permanent status. These changes apply to the heading of section 6434, section 6213(g)(2)(AA), section 6659, and related items in the Code's table of sections."
+  ]
+ },
+ "119-hr-8293": {
+  "date": "2026-12-05T13:31:40.475Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill repeals Section 1115A of the Social Security Act, which provided the legal authority for the CMMI to operate.\"",
+   "not supported by the bill text: \"[3] These actions remove the statutory basis for the CMMI's activities and functions.\""
+  ],
+  "summary": [
+   "This bill abolishes the Center for Medicare and Medicaid Innovation (CMMI).",
+   "The bill repeals Section 1115A of the Social Security Act, which provided the legal authority for the CMMI to operate.",
+   "These actions remove the statutory basis for the CMMI's activities and functions."
+  ]
+ },
+ "119-hr-8292": {
+  "date": "2026-12-05T13:32:50.993Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The pilot program is designed to evaluate the use of credit scoring models that incorporate data beyond traditional credit reports, and it applies to individuals who have opted in and have not used mortgage proceeds to pay off an existing loan on the same property.\""
+  ],
+  "summary": [
+   "This bill amends section 258 of the National Housing Act to authorize a pilot program that allows the use of additional credit information in assessing the creditworthiness of mortgagors and prospective mortgagors who opt into the program. The pilot program is designed to evaluate the use of credit scoring models that incorporate data beyond traditional credit reports, and it applies to individuals who have opted in and have not used mortgage proceeds to pay off an existing loan on the same property.",
+   "The Secretary of Housing and Urban Development is required to select one or more credit scoring models that use additional data, consult with the Government National Mortgage Association, and notify prospective mortgagors of their option to participate. The pilot program includes provisions for reporting to Congress on its effectiveness, including demographic data, participation rates, and impacts on the Mutual Mortgage Insurance Fund. The Secretary may also limit participation in the program.",
+   "Funding is authorized for the pilot program, with $3,000,000 for fiscal year 2023 and $1,500,000 for each of fiscal years 2024 through 2027. Reports must be submitted to Congress within specified timeframes, including a report on the selection of credit scoring models and a final evaluation of the pilot program's outcomes."
+  ]
+ },
+ "119-s-3192": {
+  "date": "2026-12-05T13:34:02.887Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The rulemaking is intended to ensure that the provisions related to aggregator bidding in organized power markets are carried out in accordance with the law.\""
+  ],
+  "summary": [
+   "This bill requires Transmission Organizations to allow aggregators of retail customers to submit bids to organized wholesale electric markets. These bids must aggregate demand flexibility from customers of utilities that distributed more than 4,000,000 megawatt-hours in the previous fiscal year. This requirement applies regardless of any state law or commission rule that may otherwise prohibit such bidding, provided that applicable market rules do not establish such a prohibition.",
+   "The Federal Energy Regulatory Commission is required to issue a rule within one year of the bill's enactment to implement the requirements outlined in the bill. The rulemaking is intended to ensure that the provisions related to aggregator bidding in organized power markets are carried out in accordance with the law."
+  ]
+ },
+ "119-s-4301": {
+  "date": "2026-12-05T13:34:54.399Z",
+  "problems": [
+   "not supported by the bill text: \"Additionally, the bill requires leagues to provide local fans with free access to view all games of a league team at no cost, with service quality not less than the best available, through a singular method of viewing, supported by advertisements.\""
+  ],
+  "summary": [
+   "This bill establishes definitions for terms related to professional sports leagues, league streamers, and local fans. It defines a 'league' as a professional sports team organization for various sports, including baseball, basketball, football, hockey, soccer, and others determined by the Federal Trade Commission. A 'league streamer' is a streaming service that streams league games under specific conditions, and a 'local fan' is an individual located in the same state as a league team or in a locality determined by the Federal Communications Commission.",
+   "The bill prohibits league streamers from implementing any type of blackout, including geographic blackouts, that would prevent customers from viewing live games. It authorizes the Federal Trade Commission to enforce this provision as an unfair or deceptive act or practice under the Federal Trade Commission Act. Additionally, the bill requires leagues to provide local fans with free access to view all games of a league team at no cost, with service quality not less than the best available, through a singular method of viewing, supported by advertisements. This requirement does not apply to minor league teams or leagues with fewer than 8 teams. Enforcement of this provision is assigned to the Federal Communications Commission and state attorneys general."
+  ]
+ },
+ "119-hr-8263": {
+  "date": "2026-12-05T13:37:00.238Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The grants are intended to support the implementation of evidence-based activities, strategies, and interventions, or the design and replication of field- and educator-initiated proposals, aimed at addressing academic, social-emotional, mental, behavioral, and physical health needs, including those associated with the COVID-19 pandemic.\""
+  ],
+  "summary": [
+   "This bill establishes the Educational Equity Challenge Grant program, administered by the Department of Education, to award grants to eligible entities such as local educational agencies, State educational agencies, educational service agencies, and certain nonprofit partnerships. The grants are intended to support the implementation of evidence-based activities, strategies, and interventions, or the design and replication of field- and educator-initiated proposals, aimed at addressing academic, social-emotional, mental, behavioral, and physical health needs, including those associated with the COVID-19 pandemic.",
+   "Funds are allocated with specific distribution requirements: up to 5 percent for administrative expenses, 5 percent reserved for tribes and outlying areas, 75 percent for evidence-based proposals, and 25 percent for field- and educator-initiated proposals. At least 25 percent of the grant funds must be awarded to eligible entities in rural areas, and at least 50 percent must be awarded to entities serving student populations where 20 percent or more of school-age children live in low-income families. Eligible entities in both rural areas and those serving low-income students may count toward both requirements.",
+   "Eligible entities must submit applications that include assessments of student inequities, evidence-based strategies, methods for measuring outcomes, and plans for community engagement. Grants must be used for specific activities, such as social-emotional learning, culturally responsive practices, extended instructional time, and professional development. Recipients are required to conduct independent evaluations of field- and educator-initiated proposals and to submit annual reports to the Secretary detailing the use of funds and program outcomes."
+  ]
+ },
+ "119-hr-8257": {
+  "date": "2026-12-05T13:37:35.215Z",
+  "problems": [
+   "the number \"205\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends section 6903 of title 31, United States Code, to adjust the population tiers used in calculating the limitation for low-population units of general local government under the Public Law 93-205 (PILT) program. The amendment lowers the initial population threshold from 5,000 to 500.",
+   "The bill revises the table that determines the limitation based on population, replacing the previous values with new ones that apply to populations ranging from 500 to 50,000. Each population tier is assigned a specific dollar amount per person, which is used to calculate the limitation for eligible units of local government.",
+   "The new table includes specific dollar amounts for each population tier, with the limitation decreasing as the population increases. The adjustments apply to all units of general local government with populations within the specified ranges."
+  ]
+ },
+ "119-hr-8264": {
+  "date": "2026-12-05T13:37:59.670Z",
+  "problems": [
+   "not supported by the bill text: \"The Clearinghouse is to be created within the Department of Education\""
+  ],
+  "summary": [
+   "This bill amends the Higher Education Act of 1965 to establish a Federal Clearinghouse on Research Capacity and Grant Opportunities for Historically Black Colleges and Universities (HBCUs). The Clearinghouse is to be created within the Department of Education and operated in coordination with several Federal agencies, including the Departments of Commerce, Energy, Defense, and Agriculture, as well as the National Science Foundation, Environmental Protection Agency, and National Aeronautics and Space Administration.",
+   "The Clearinghouse is to provide comprehensive information on Federal grant opportunities for which HBCUs are eligible or exclusively eligible, with a focus on research and development and building institutional research capacity. It will include best practices and recommendations for HBCUs to access Federal research funding, drawing from Federal, State, and local organizations. The Secretary of Education is required to notify each eligible HBCU and Congress of the Clearinghouse's publication and to provide an annual report on its contents.",
+   "Each relevant Federal agency is required to review its grant programs to identify those that may be used to implement the Clearinghouse's best practices and recommendations. Agencies must also identify any best practices or recommendations for which there is no existing Federal grant program and report these findings annually to the appropriate committees of Congress."
+  ]
+ },
+ "119-s-4288": {
+  "date": "2026-12-05T13:43:08.633Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The grants are intended to support the implementation of evidence-based activities or field- and educator-initiated proposals that address academic, social-emotional, mental, behavioral, and physical health needs, including those associated with the COVID-19 pandemic.\""
+  ],
+  "summary": [
+   "This bill establishes the Educational Equity Challenge Grant program, administered by the Department of Education, to award grants to eligible entities, including local and State educational agencies, educational service agencies, and certain nonprofit partnerships. The grants are intended to support the implementation of evidence-based activities or field- and educator-initiated proposals that address academic, social-emotional, mental, behavioral, and physical health needs, including those associated with the COVID-19 pandemic.",
+   "Funds are allocated with specific percentages reserved for administrative expenses, tribal grants, evidence-based proposals, field-initiated proposals, and entities serving rural areas or low-income students. Eligible entities must submit applications that include information on identified inequities, strategies to address them, and methods for measuring outcomes. Priority is given to applicants serving high-need student populations. Grantees must use funds for specific activities, including assessments, social-emotional learning, mental health services, and culturally responsive practices, and must conduct independent evaluations for field-initiated proposals.",
+   "Grantees are required to submit annual reports to the Secretary detailing the use of funds, outcomes, and distribution of resources. The Secretary must also submit annual reports to Congress on the basis for awarding grants, the use of funds, and program outcomes. Authorization of appropriations is provided for fiscal years 2027 through 2036, with amounts decreasing over time."
+  ]
+ },
+ "119-sjres-159": {
+  "date": "2026-12-05T13:47:26.649Z",
+  "problems": [
+   "not supported by the bill text: \"The rule in question was published in the Federal Register on September 20, 2022, and later withdrawn on May 12, 2025.\""
+  ],
+  "summary": [
+   "This joint resolution provides for congressional disapproval of a rule submitted by the Bureau of Consumer Financial Protection. The rule in question relates to the withdrawal of a prior rule titled 'Consumer Financial Protection Circular 2022-05: Debt Collection and Consumer Reporting Practices Involving Invalid Nursing Home Debts.'",
+   "The resolution explicitly states that Congress disapproves the rule submitted by the Bureau of Consumer Financial Protection. As a result, the rule shall have no force or effect. The rule in question was published in the Federal Register on September 20, 2022, and later withdrawn on May 12, 2025."
+  ]
+ },
+ "119-hr-8213": {
+  "date": "2026-12-05T13:48:56.594Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The clarification applies to the enforcement and interpretation of Title VII by relevant federal agencies and courts, and it is intended to guide how the law is applied in employment-related matters.\""
+  ],
+  "summary": [
+   "This bill clarifies the interpretation of Title VII of the Civil Rights Act of 1964 by specifying that the terms 'because of sex' and 'on the basis of sex' do not include discrimination based on gender identity.",
+   "The clarification applies to the enforcement and interpretation of Title VII by relevant federal agencies and courts, and it is intended to guide how the law is applied in employment-related matters."
+  ]
+ },
+ "119-hr-8245": {
+  "date": "2026-12-05T13:49:33.151Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The grants are intended to support the costs associated with recording and retaining these interviews for a period of five years.\""
+  ],
+  "summary": [
+   "This bill, known as the GRACIE Act of 2026, authorizes the Associate Commissioner of the Children's Bureau to award grants to states for the purpose of recording and retaining all child welfare interviews conducted by state agencies responsible for such interviews. The grants are intended to support the costs associated with recording and retaining these interviews for a period of five years.",
+   "States seeking a grant must submit an application that includes information about their lead agency, current requirements for recording interviews, challenges faced, and a description of how grant funds will be used. Recipient states are required to have a statute, ordinance, policy, or practice mandating that all child welfare interviews be recorded using electronic audio recording, body camera video, or other reasonable means, and that the recordings be retained for at least five years in a secure manner.",
+   "The bill also establishes accountability measures, requiring states to maintain records related to the grant and allowing the Associate Commissioner access to such records for audit purposes. It provides for the use of up to $30,000,000 annually from fiscal years 2026 through 2031 to carry out the provisions of the bill."
+  ]
+ },
+ "119-hres-1162": {
+  "date": "2026-12-05T13:49:45.782Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This resolution supports the goals and ideals of Glisten's (formerly GLSEN's) 2026 Day of Silence, which seeks to highlight anti-LGBTQI+ bullying, harassment, discrimination, and other forms of victimization faced by students in K-12 schools.\""
+  ],
+  "summary": [
+   "This resolution supports the goals and ideals of Glisten's (formerly GLSEN's) 2026 Day of Silence, which seeks to highlight anti-LGBTQI+ bullying, harassment, discrimination, and other forms of victimization faced by students in K-12 schools. It recognizes the efforts of students, families, educators, and community members who participate in the Day of Silence to raise awareness about the challenges faced by LGBTQI+ youth.",
+   "The resolution encourages each State, city, and local educational agency to adopt laws and policies that prohibit bullying of and discrimination against students, teachers, and other school staff based on their sexual orientation, gender identity, or sex characteristics, including intersex traits. It emphasizes the importance of creating safe and inclusive learning environments for all students, particularly those who identify as LGBTQI+.",
+   "The resolution acknowledges the findings of Glisten's 2025 National School Climate Survey, which highlight the prevalence of harassment, assault, and discrimination against LGBTQI+ students, as well as the disproportionate impact on students of color, transgender and nonbinary students, and those with disabilities. It calls for action to ensure equal educational opportunity and basic civil rights protections for all students."
+  ]
+ },
+ "119-hr-8238": {
+  "date": "2026-12-05T13:50:25.088Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These activities are intended to support economic revitalization before, during, and after environmental remediation.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Commerce and the Administrator of the Environmental Protection Agency to collaborate in promoting the economic revitalization of environmentally contaminated sites. The collaboration is to be carried out through interagency activities, including the establishment of a memorandum of understanding or other interagency agreement.",
+   "The bill authorizes the Assistant Secretary of Commerce for Economic Development and the Administrator of the Environmental Protection Agency to engage in various interagency activities, such as establishing processes to support economic revitalization, collecting public input, developing best practices, supporting data collection and sharing, and providing education and training opportunities. These activities are intended to support economic revitalization before, during, and after environmental remediation.",
+   "The bill also requires the Assistant Secretary and the Administrator to consult with other federal, state, local, tribal, or territorial governmental entities and to submit a report to appropriate congressional committees within three years of enactment, detailing interagency activities, achievements, education and training efforts, and potential opportunities for expanding collaboration."
+  ]
+ },
+ "119-hr-8243": {
+  "date": "2026-12-05T13:51:16.698Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"It is intended to address how virtual constructive training could be used to optimize the amount of in-air training utilized by the Armed Forces.\""
+  ],
+  "summary": [
+   "This bill, known as the Virtual Readiness Act of 2026, requires the Secretary of Defense to provide a briefing to the congressional defense committees on the feasibility of using virtual constructive training.",
+   "The briefing must be submitted not later than 180 days after the enactment of this Act. It is intended to address how virtual constructive training could be used to optimize the amount of in-air training utilized by the Armed Forces."
+  ]
+ },
+ "119-hr-8221": {
+  "date": "2026-12-05T13:51:44.213Z",
+  "problems": [
+   "not supported by the bill text: \"[1] These accounts allow eligible individuals to make cash contributions, up to a maximum of $10,000 per calendar year, which can be used to pay qualified homebuyer expenses related to the purchase or construction of a principal residence. Contributions to these accounts are deductible from taxable income, provided the individual meets the eligibility criteria.\"",
+   "not supported by the bill text: \"[2] Distributions from these accounts used for qualified expenses are not includible in gross income, but amounts not used for such purposes may be subject to income tax and an additional 10 percent tax. The bill also provides for the transfer of funds from these accounts to individual retirement accounts under certain conditions.\""
+  ],
+  "summary": [
+   "This bill establishes first-time homebuyer savings accounts under the Internal Revenue Code of 1986. These accounts allow eligible individuals to make cash contributions, up to a maximum of $10,000 per calendar year, which can be used to pay qualified homebuyer expenses related to the purchase or construction of a principal residence. Contributions to these accounts are deductible from taxable income, provided the individual meets the eligibility criteria.",
+   "Eligible individuals are defined as those who did not have a present ownership interest in a residential property during the three-year period ending on the present date. Qualified homebuyer expenses include costs associated with purchasing or constructing a principal residence. Distributions from these accounts used for qualified expenses are not includible in gross income, but amounts not used for such purposes may be subject to income tax and an additional 10 percent tax. The bill also provides for the transfer of funds from these accounts to individual retirement accounts under certain conditions.",
+   "The Secretary of the Treasury is required to publish the estimated national average price of a single-family home each year. The bill also outlines rules for the administration of these accounts, including requirements for trustees, investment restrictions, and the treatment of excess contributions. These accounts are generally exempt from taxation unless they cease to meet the requirements of the law."
+  ]
+ },
+ "119-hr-8232": {
+  "date": "2026-12-05T13:52:05.415Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends title 49, United States Code, by repealing subsection (b) of section 5333. The repeal removes the provisions contained in subsection (b) from the code, effectively eliminating any protections or requirements that were previously established under that subsection.\"",
+   "not supported by the bill text: \"[2] The bill does not make any other changes to section 5333 beyond the repeal of subsection (b). It applies to the entire United States and pertains to employee protective arrangements governed by title 49.\""
+  ],
+  "summary": [
+   "This bill amends title 49, United States Code, by repealing subsection (b) of section 5333. The repeal removes the provisions contained in subsection (b) from the code, effectively eliminating any protections or requirements that were previously established under that subsection.",
+   "The bill does not make any other changes to section 5333 beyond the repeal of subsection (b). It applies to the entire United States and pertains to employee protective arrangements governed by title 49."
+  ]
+ },
+ "119-hr-8233": {
+  "date": "2026-12-05T13:52:14.167Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These changes are intended to align the remaining provisions of the law with the repeal of the grant program.\""
+  ],
+  "summary": [
+   "This bill repeals section 5309 of title 49, United States Code, which authorizes fixed guideway capital investment grants. These grants are used to fund the construction of public transportation systems, including subways and commuter rail. The repeal removes the authority for the federal government to provide these grants for such projects.",
+   "The bill also includes conforming amendments to section 5338 of title 49, United States Code. It removes subsection (b) and modifies paragraph (1) by eliminating subparagraph (C) and renumbering subparagraph (D) as (C). These changes are intended to align the remaining provisions of the law with the repeal of the grant program."
+  ]
+ },
+ "119-hr-8237": {
+  "date": "2026-12-05T13:52:25.075Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These grants are intended to upgrade research facilities and improve access to equipment and instrumentation necessary for quantum information science, technology, and engineering research and development.\""
+  ],
+  "summary": [
+   "This bill amends the National Quantum Initiative Act to enhance research facilities and improve access to quantum research resources. It modifies section 301 of Title III to include a new subparagraph that requires efforts to enhance research facilities and access to resources to advance quantum information science, technology, and engineering research.",
+   "The bill adds a new section, 303, to Title III, which authorizes the Director of the National Science Foundation to award grants to institutions of higher education or eligible nonprofit organizations. These grants are intended to upgrade research facilities and improve access to equipment and instrumentation necessary for quantum information science, technology, and engineering research and development.",
+   "The new section outlines specific purposes for the grants, including upgrading research resources, enhancing access to equipment, and enabling professional staff to support research and training. It also requires applicants to submit proposals to the National Science Foundation according to guidelines established by the Director."
+  ]
+ },
+ "119-hr-7724": {
+  "date": "2026-12-05T13:54:20.580Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Child Care and Development Block Grant Act of 1990 to remove the authority of states to request or receive waivers for sanctions imposed under the Act for noncompliance. It modifies Section 658I(c) of the Act by removing references to the ability to waive sanctions in several provisions.\"",
+   "not supported by the bill text: \"[2] Specifically, the bill eliminates language that allows states to request or obtain waivers related to sanctions imposed for noncompliance. This applies to provisions concerning the imposition of sanctions, the process for requesting waivers, and the conditions under which sanctions may be lifted.\""
+  ],
+  "summary": [
+   "This bill amends the Child Care and Development Block Grant Act of 1990 to remove the authority of states to request or receive waivers for sanctions imposed under the Act for noncompliance. It modifies Section 658I(c) of the Act by removing references to the ability to waive sanctions in several provisions.",
+   "Specifically, the bill eliminates language that allows states to request or obtain waivers related to sanctions imposed for noncompliance. This applies to provisions concerning the imposition of sanctions, the process for requesting waivers, and the conditions under which sanctions may be lifted."
+  ]
+ },
+ "119-hr-7722": {
+  "date": "2026-12-05T13:54:41.116Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Child Care and Development Block Grant Act of 1990 to require the Secretary of Health and Human Services to conduct comprehensive reviews of the performance of each State that receives assistance under the Act at three-year intervals.\"",
+   "not supported by the bill text: \"[2] The Secretary must designate a State as high risk if it has a high level of unresolved or repeated adverse audit findings, unresolved issues or repeated performance failures related to corrective action plans, or unresolved or repeated findings of noncompliance with the State plan approved under the Act.\"",
+   "not supported by the bill text: \"[3] If a State is designated as high risk, the Secretary may determine that the State's performance is subject to additional monitoring.\""
+  ],
+  "summary": [
+   "This bill amends the Child Care and Development Block Grant Act of 1990 to require the Secretary of Health and Human Services to conduct comprehensive reviews of the performance of each State that receives assistance under the Act at three-year intervals.",
+   "The Secretary must designate a State as high risk if it has a high level of unresolved or repeated adverse audit findings, unresolved issues or repeated performance failures related to corrective action plans, or unresolved or repeated findings of noncompliance with the State plan approved under the Act.",
+   "If a State is designated as high risk, the Secretary may determine that the State's performance is subject to additional monitoring."
+  ]
+ },
+ "119-hr-8204": {
+  "date": "2026-12-05T13:55:02.274Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The reserve is to be created not later than 6 months after enactment and is intended to store refined petroleum products, specifically gasoline, diesel, and jet fuel, in salt cavern formations located in designated Western States.\""
+  ],
+  "summary": [
+   "This bill amends the Energy Policy and Conservation Act to establish a Western Refined Fuel Storage Reserve as part of the Strategic Petroleum Reserve. The reserve is to be created not later than 6 months after enactment and is intended to store refined petroleum products, specifically gasoline, diesel, and jet fuel, in salt cavern formations located in designated Western States.",
+   "The Secretary of Energy is required to identify and select one storage location in a Western State, considering factors such as proximity to distribution systems, areas dependent on imported petroleum products, and the cost of establishing the reserve. The reserve must be filled and maintained at not less than 75 percent of its minimum capacity for each refined petroleum product during the 5 fiscal years following its establishment.",
+   "The Secretary may withdraw refined petroleum products from the reserve to respond to emergencies or supply disruptions. Additionally, the Secretary must submit annual reports to Congress on the establishment and operations of the reserve, including evaluations of mechanisms used and recommendations for future storage."
+  ]
  }
 }
