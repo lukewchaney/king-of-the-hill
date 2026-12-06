@@ -4661,5 +4661,309 @@
    "The bill also reforms individual income tax rates by revising the tax brackets and rates for joint returns, surviving spouses, heads of households, and other individuals. It eliminates reduced tax rates on capital gains and modifies the tax brackets for estates and trusts. These changes apply to taxable years beginning after December 31, 2025.",
    "Conforming amendments are made to ensure consistency with the new tax rates and deductions, including updates to references and effective dates. These amendments apply to the same taxable years as the other provisions of the bill."
   ]
+ },
+ "119-hr-7270": {
+  "date": "2026-12-06T10:30:28.298Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The grants are intended to support the development of digital identity solutions, including digital versions of driver's licenses and other identity credentials, that comply with guidelines for identity and attribute validation services.\""
+  ],
+  "summary": [
+   "This bill establishes a government-wide approach to address identity fraud and theft in the financial services industry. It creates a grant program administered by the Secretary of the Treasury to provide identity fraud prevention innovation grants to states. The grants are intended to support the development of digital identity solutions, including digital versions of driver's licenses and other identity credentials, that comply with guidelines for identity and attribute validation services.",
+   "States receiving grants must use them to enhance privacy and security, protect against deepfake attacks, develop more resilient and interoperable identity solutions, reduce identity theft, and ensure the integrity of government benefit programs. At least 10 percent of grant funds must be used to assist individuals in obtaining identity credentials or verification services. States may not use grant funds to require the use of digital credentials, eliminate physical credentials, or issue credentials to unauthorized immigrants.",
+   "The bill also defines key terms, including 'identity credential' and 'unauthorized immigrant,' and clarifies that no state is required to develop or issue digital versions of driver's licenses or other identity credentials."
+  ]
+ },
+ "119-hr-7252": {
+  "date": "2026-12-06T10:31:31.689Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill repeals section 642 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 (8 U.S.C. 1373), which required state and local governments to communicate, cooperate, or share information with federal immigration authorities.\""
+  ],
+  "summary": [
+   "This bill repeals section 642 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 (8 U.S.C. 1373), which required state and local governments to communicate, cooperate, or share information with federal immigration authorities. The repeal removes this requirement, allowing state and local governments to establish their own policies regarding the receipt, use, and disclosure of information by their public institutions.",
+   "The bill includes findings that emphasize the constitutional principle of dual sovereignty, the role of state and local governments in internal operations, and the impact of section 642 on trust between residents and public institutions. It also clarifies that the repeal does not limit the federal government's authority to enforce immigration law or obtain information through other legal means."
+  ]
+ },
+ "119-s-3689": {
+  "date": "2026-12-06T10:32:56.237Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The designation applies to all references in any law, regulation, map, document, paper, or other record of the United States to the clinic. The name change does not alter the functions or operations of the clinic.\""
+  ],
+  "summary": [
+   "This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the 'Rodney C. Hamilton Sr. VA Clinic.'",
+   "The designation applies to all references in any law, regulation, map, document, paper, or other record of the United States to the clinic. The name change does not alter the functions or operations of the clinic.",
+   "The bill includes findings about Rodney C. Hamilton Sr., including his military service, civic contributions, and role in securing the clinic's establishment, but these findings do not constitute legislative action or intent beyond the designation itself."
+  ]
+ },
+ "119-hr-7215": {
+  "date": "2026-12-06T10:40:06.249Z",
+  "problems": [
+   "not supported by the bill text: \"Within two years, the FBI must develop and report a governmentwide estimate of the number of consumers affected by scams annually and the total dollar losses resulting from such scams.\""
+  ],
+  "summary": [
+   "This bill requires the Director of the Federal Bureau of Investigation (FBI), the Bureau of Consumer Financial Protection (Bureau), and the Federal Trade Commission (Commission) to develop and implement a governmentwide strategy to counter scams. The strategy must include a unified definition of scam types, coordination across federal agencies, and harmonized data collection practices to better identify scams.",
+   "Within one year of enactment, each agency must report the number of scam-related complaints received and the estimated dollar losses associated with those scams. Additionally, each agency must establish metrics and a plan to measure the effectiveness of anti-scam training provided through in-person events and webinars. Within two years, the FBI must develop and report a governmentwide estimate of the number of consumers affected by scams annually and the total dollar losses resulting from such scams.",
+   "The bill defines key terms, including 'agency,' 'Bureau,' 'Commission,' and 'Director,' and requires that annual reports on scams be made publicly available, including the estimates of complaints and losses for each agency."
+  ]
+ },
+ "119-hr-7216": {
+  "date": "2026-12-06T10:45:55.225Z",
+  "problems": [
+   "the number \"$10,000\" is not in the bill text",
+   "the number \"$500,000\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to establish a new housing affordability credit. The credit allows eligible individuals who purchase a principal residence during a taxable year to claim a tax credit of $5,000 (or $10,000 for a joint return) against the tax imposed by the Internal Revenue Code.",
+   "An eligible individual is defined as someone who purchases a principal residence during the taxable year and has not previously received a credit under this provision in the four preceding taxable years. The credit is subject to a phaseout based on the individual's modified adjusted gross income. The phaseout begins when the individual's modified adjusted gross income exceeds $250,000 (or $500,000 for a joint return).",
+   "The amendments also include conforming changes to the Internal Revenue Code and related statutes to reflect the addition of the new credit. The provisions apply to taxable years beginning after the date of enactment of the bill."
+  ]
+ },
+ "119-hr-4368": {
+  "date": "2026-12-06T10:51:01.169Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The initiative aims to promote citizen safety, counter transnational criminal organizations, build law enforcement and justice sector capacity, prevent crime, enhance natural disaster resilience, combat corruption, promote the rule of law, and support public diplomacy efforts in the region.\""
+  ],
+  "summary": [
+   "This bill authorizes the Caribbean Basin Security Initiative, which is to be carried out by the Secretary of State and the Administrator of the United States Agency for International Development in designated beneficiary countries. The initiative aims to promote citizen safety, counter transnational criminal organizations, build law enforcement and justice sector capacity, prevent crime, enhance natural disaster resilience, combat corruption, promote the rule of law, and support public diplomacy efforts in the region.",
+   "The bill requires the submission of an implementation plan within 180 days of enactment, outlining a multi-year strategy, roles of federal agencies, coordination mechanisms, and benchmarks for measuring progress. It also authorizes $88 million per year for fiscal years 2025 through 2029 for the initiative. Additionally, the bill mandates the development of a strategy to increase natural disaster response and resilience, including the submission of a strategy and annual progress reports to Congress."
+  ]
+ },
+ "119-hr-7176": {
+  "date": "2026-12-06T10:51:29.267Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The system is designed to enable veterans to reconnect with other veterans they served with, while limiting the disclosure of personal contact information such as phone numbers, email addresses, physical addresses, or social media identifiers unless the veteran explicitly authorizes it.\""
+  ],
+  "summary": [
+   "This bill amends title 38, United States Code, to require the Secretary of Veterans Affairs to establish and maintain a secure, privacy-preserving database and messaging platform known as the Vets Connect System. The system is designed to enable veterans to reconnect with other veterans they served with, while limiting the disclosure of personal contact information such as phone numbers, email addresses, physical addresses, or social media identifiers unless the veteran explicitly authorizes it.",
+   "The Vets Connect System will include only the minimum information necessary for service-based matching, such as branch of service, units, dates of service, deployments, occupational specialty, and rank, along with a display name chosen by the veteran. Access to the system is restricted to individuals whose military service has been verified by the Department of Veterans Affairs or the Department of Defense. Veterans may control their visibility settings, restrict communications, opt out of participation, or delete their information at any time.",
+   "The bill prohibits the use of information from the Vets Connect System for commercial solicitation, advertising, marketing, or data-brokerage activities. It also mandates the implementation of industry-standard cybersecurity protections, the maintenance of audit logs, and oversight by the Inspector General of the Department of Veterans Affairs. Violations of these provisions may result in penalties prescribed by the Secretary or other applicable legal penalties."
+  ]
+ },
+ "119-hr-7163": {
+  "date": "2026-12-06T10:58:14.928Z",
+  "problems": [
+   "not supported by the bill text: \"The program is administered by the Attorney General and provides funding for grants to jurisdictions through September 30, 2030, for use in accordance with the Omnibus Crime Control and Safe Streets Act of 1968.\""
+  ],
+  "summary": [
+   "This bill amends the Act titled 'An Act to provide for reconciliation pursuant to title II of H. Con. Res. 14' (Public Law 119-21) to rename and reassign funding from the U.S. Immigration and Customs Enforcement to a new 'Cops Hiring Program.' The program is administered by the Attorney General and provides funding for grants to jurisdictions through September 30, 2030, for use in accordance with the Omnibus Crime Control and Safe Streets Act of 1968.",
+   "The bill also waives certain requirements under the Omnibus Crime Control and Safe Streets Act of 1968 for jurisdictions that employ fewer than 175 law enforcement officers, including counties, municipalities, and Tribal governments. Additionally, the bill increases the appropriation for the Edward Byrne Memorial Justice Assistance Grant Program to $45,000,000,000 for fiscal year 2025, to be available until September 30, 2029."
+  ]
+ },
+ "119-hr-7160": {
+  "date": "2026-12-06T10:59:44.535Z",
+  "problems": [
+   "not supported by the bill text: \"The credit is equal to 10 percent of the purchase price of a primary residence, divided by 5, with a maximum of $25,000 for most taxpayers and $12,500 for married individuals filing separately.\"",
+   "not supported by the bill text: \"Special rules apply to teachers, childcare workers, and first responders, who may have a shorter credit period and a higher applicable credit amount.\"",
+   "not supported by the bill text: \"The credit may be transferred to the mortgage lender under certain conditions, and the Secretary of the Treasury is authorized to issue regulations to implement the provisions of the bill.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to establish a refundable tax credit for first-time homebuyers. The credit is equal to 10 percent of the purchase price of a primary residence, divided by 5, with a maximum of $25,000 for most taxpayers and $12,500 for married individuals filing separately. The credit is subject to phaseouts based on the taxpayer's income relative to the area median income and the purchase price relative to the area median purchase price.",
+   "The credit applies to individuals who purchase a principal residence in the United States and have no prior ownership interest in a residence during the three years before the purchase. Special rules apply to teachers, childcare workers, and first responders, who may have a shorter credit period and a higher applicable credit amount. The credit may be transferred to the mortgage lender under certain conditions, and the Secretary of the Treasury is authorized to issue regulations to implement the provisions of the bill."
+  ]
+ },
+ "119-hr-7145": {
+  "date": "2026-12-06T11:06:49.966Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also requires the Medicare Advisory Commission (MACPAC) to prepare and submit a list of essential health systems to Congress and to establish and publish an essential health system index value for each subsection (d) hospital.\""
+  ],
+  "summary": [
+   "The bill amends title XIX of the Social Security Act to establish a statutory definition of an 'essential health system.' An essential health system is defined as a hospital that is a subsection (d) hospital, a non-Federal governmental or private nonprofit hospital, and meets one of three specified criteria in at least two of the three most recent fiscal years, demonstrating a high volume of care to Medicaid and other low-income patients. These criteria include Medicare disproportionate patient percentage, Medicare disproportionate share hospital uncompensated care payment factor, and state-adjusted low-income care percentile rankings.",
+   "The bill also requires the Medicare Advisory Commission (MACPAC) to prepare and submit a list of essential health systems to Congress and to establish and publish an essential health system index value for each subsection (d) hospital. The index value is based on percentile rankings for the most recent fiscal year compared to other subsection (d) hospitals in the same core-based statistical area, state, and nationally. The composite index value is calculated as the average of these individual index values.",
+   "The designation of an essential health system is effective for five years, provided the hospital continues to meet the criteria each year. The bill adds a new provision to the MACPAC agenda to consider payment policies that use the essential health system criteria to provide targeted support and ensure access to essential community services."
+  ]
+ },
+ "119-hr-6650": {
+  "date": "2026-12-06T11:17:26.868Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is designed to provide information about individuals who are veterans or members of the Armed Forces eligible for preseparation counseling to entities seeking to employ them.\""
+  ],
+  "summary": [
+   "This bill amends title 38, United States Code, to establish a program known as the Veterans Transition Talent Hub. The program is designed to provide information about individuals who are veterans or members of the Armed Forces eligible for preseparation counseling to entities seeking to employ them.",
+   "The program allows entities determined appropriate by the Secretary of Veterans Affairs to search data related to covered individuals. This data includes anticipated discharge dates, military and civilian skills, certifications, geographic and employment preferences, and resumes or other profiles.",
+   "In implementing the program, the Secretary is required to consult with the Secretary of Defense, the Secretary of Labor, employers, veterans service organizations, and state workforce agencies."
+  ]
+ },
+ "119-hr-7117": {
+  "date": "2026-12-06T11:20:21.450Z",
+  "problems": [
+   "the number \"2030\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Higher Education Act of 1965 to establish a new subpart aimed at increasing college completion rates and reducing college costs by accelerating time to degree, aligning secondary and postsecondary education, and improving credit transfer. It defines key terms such as 'early college fast track pathway,' 'early high school graduation fast track pathway,' and 'eligible entity,' which refers to partnerships involving state educational agencies, higher education systems, and local educational agencies, including high-need ones.",
+   "The bill authorizes competitive grants to eligible entities to implement activities that align high school and postsecondary education, including developing early college fast track pathways and early high school graduation fast track pathways. It requires states to adopt early high school graduation policies and establish statewide articulation agreements to ensure credit transferability between high school and postsecondary institutions. The bill also allows eligible students participating in these pathways to receive Federal Pell Grants, with specific provisions regarding the amount and duration of such grants.",
+   "The bill mandates reporting requirements for eligible entities receiving grants, including progress in aligning education systems, participation rates in fast track pathways, and outcomes for subgroups of students. It also includes evaluation requirements, supplement not supplant, and maintenance of effort provisions to ensure that states maintain their own funding for advanced coursework. Authorization of appropriations is provided for fiscal years 2026 through 2030."
+  ]
+ },
+ "119-hr-7093": {
+  "date": "2026-12-06T11:20:47.077Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The term 'community learning center' is defined as an organization described in subsection (c) of Section 170 that is a community learning center under the Elementary and Secondary Education Act of 1965.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to provide a charitable deduction for the contribution of the use of certain property by community learning centers. Specifically, it modifies Section 170 to exclude qualified community learning center contributions from the application of certain rules related to the valuation of charitable contributions.",
+   "A qualified community learning center contribution includes the use of real property (and related tangible personal property) by a community learning center for its educational purposes, or the use of a motor vehicle for transporting children to or from a community learning center. The term 'community learning center' is defined as an organization described in subsection (c) of Section 170 that is a community learning center under the Elementary and Secondary Education Act of 1965.",
+   "The value of a qualified community learning center contribution is determined based on the rental value of the property, calculated on a fair market basis, for the use described during the taxable year."
+  ]
+ },
+ "119-hr-7088": {
+  "date": "2026-12-06T11:21:20.565Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The prohibition applies to any purchase of a NATO member country or territory that is protected under the terms of the treaty. The bill does not specify exceptions or provide for alternative procedures for such purchases.\""
+  ],
+  "summary": [
+   "This bill prohibits any Federal department or agency from taking actions or expending funds to purchase a North Atlantic Treaty Organization (NATO) member country or a NATO-protected territory as defined in the North Atlantic Treaty, signed on April 4, 1949.",
+   "The prohibition applies to any purchase of a NATO member country or territory that is protected under the terms of the treaty. The bill does not specify exceptions or provide for alternative procedures for such purchases."
+  ]
+ },
+ "119-hr-7113": {
+  "date": "2026-12-06T11:23:56.682Z",
+  "problems": [
+   "not supported by the bill text: \"[3] The bill does not specify any changes to the functions or responsibilities of the office, only its name.\""
+  ],
+  "summary": [
+   "This bill redesignates the Congressional Budget Office as the 'China Budget Office'.",
+   "All references to the Congressional Budget Office in any law, rule, regulation, certificate, directive, instruction, or other official paper in force on the date of enactment of this Act are deemed to refer to the China Budget Office.",
+   "The bill does not specify any changes to the functions or responsibilities of the office, only its name."
+  ]
+ },
+ "119-s-3675": {
+  "date": "2026-12-06T11:29:45.138Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends title 18, United States Code, to enhance penalties for individuals who use a deadly or dangerous weapon, including a motor vehicle, in the commission of an act that threatens or assaults a U.S. Immigration and Customs Enforcement (ICE) agent or other federal law enforcement officer.\""
+  ],
+  "summary": [
+   "This bill amends title 18, United States Code, to enhance penalties for individuals who use a deadly or dangerous weapon, including a motor vehicle, in the commission of an act that threatens or assaults a U.S. Immigration and Customs Enforcement (ICE) agent or other federal law enforcement officer.",
+   "Under the amended provision, if a motor vehicle is used as a deadly or dangerous weapon and results in bodily injury, the offender faces a minimum prison term of 5 years. If the injury is substantial, the minimum term increases to 7 years, and if the injury is serious, the minimum term is 10 years. These penalties apply in addition to any applicable fines."
+  ]
+ },
+ "119-s-3671": {
+  "date": "2026-12-06T11:31:04.158Z",
+  "problems": [
+   "not supported by the bill text: \"[1] The bill amends the Investment Company Act of 1940 to allow closed-end companies to invest in private funds, subject to certain conditions. It prohibits the Securities and Exchange Commission from limiting or restricting such investments, except for conditions unrelated to the nature of private funds.\"",
+   "not supported by the bill text: \"[2] The bill defines 'private fund' in the Investment Company Act using the definition from the Investment Advisers Act of 1940. It also amends the Securities Exchange Act of 1934 to prevent national securities exchanges from imposing restrictions on the listing or trading of securities of closed-end companies that invest in private funds, provided the exchange's rules are consistent with the Investment Company Act.\"",
+   "not supported by the bill text: \"[3] The bill modifies the investment limitation provisions in the Investment Company Act to include a new subparagraph (C) in relevant sections. It also includes a rules of construction section that clarifies the scope of the amendments, though it does not address fiduciary duties, valuation, liquidity, or redemption requirements.\""
+  ],
+  "summary": [
+   "The bill amends the Investment Company Act of 1940 to allow closed-end companies to invest in private funds, subject to certain conditions. It prohibits the Securities and Exchange Commission from limiting or restricting such investments, except for conditions unrelated to the nature of private funds.",
+   "The bill defines 'private fund' in the Investment Company Act using the definition from the Investment Advisers Act of 1940. It also amends the Securities Exchange Act of 1934 to prevent national securities exchanges from imposing restrictions on the listing or trading of securities of closed-end companies that invest in private funds, provided the exchange's rules are consistent with the Investment Company Act.",
+   "The bill modifies the investment limitation provisions in the Investment Company Act to include a new subparagraph (C) in relevant sections. It also includes a rules of construction section that clarifies the scope of the amendments, though it does not address fiduciary duties, valuation, liquidity, or redemption requirements."
+  ]
+ },
+ "119-hr-7105": {
+  "date": "2026-12-06T11:34:51.890Z",
+  "problems": [
+   "not supported by the bill text: \"Additionally, such aliens are ineligible for immigration relief, protection, or benefits that would allow them to remain in the United States, including asylum, withholding of removal, and other forms of relief specified by the Secretary of Homeland Security.\""
+  ],
+  "summary": [
+   "This bill amends the Immigration and Nationality Act to provide the President with authority to declare an invasion at the southern border of the United States, defined as the international land border between the United States and Mexico. The President must notify Congress within seven days of issuing or terminating such a proclamation.",
+   "During a declared invasion, the President is authorized to suspend the entry of any alien who unlawfully enters or attempts to enter the United States across the southern border. Additionally, such aliens are ineligible for immigration relief, protection, or benefits that would allow them to remain in the United States, including asylum, withholding of removal, and other forms of relief specified by the Secretary of Homeland Security.",
+   "The bill also requires aliens to provide necessary information for immigration determinations during a declared invasion, and failure to do so renders them inadmissible. The Secretary of Homeland Security, in coordination with the Secretary of State and the Attorney General, may take actions to repel the invasion, detain, expel, or remove aliens involved, and prevent further entry. These authorities terminate upon a presidential proclamation that the invasion has ended."
+  ]
+ },
+ "119-s-3678": {
+  "date": "2026-12-06T11:40:54.126Z",
+  "problems": [
+   "says what the bill does not do: \"It does not alter the definition of 'adoption service' or impose any new requirements on intercountry adoption service providers beyond the introduction of the limited accreditation option.\""
+  ],
+  "summary": [
+   "This bill amends the Intercountry Adoption Act of 2000 to introduce a new option for limited accreditation of adoption service providers. Limited accreditation would allow entities to perform specific services, including background studies on children, home studies on prospective adoptive parents, and post-placement reports, without requiring full accreditation.",
+   "The bill modifies definitions in the Act to include 'limited accreditation' and updates provisions related to accreditation and approval processes. It also ensures that limited accreditation is voluntary and does not replace existing requirements for full accreditation. The amendments apply to agencies and persons providing adoption services in cases subject to the Convention or the Intercountry Adoption Universal Accreditation Act of 2012.",
+   "The bill takes effect 90 days after enactment. It does not alter the definition of 'adoption service' or impose any new requirements on intercountry adoption service providers beyond the introduction of the limited accreditation option."
+  ]
+ },
+ "119-hr-7114": {
+  "date": "2026-12-06T11:47:24.994Z",
+  "problems": [
+   "not supported by the bill text: \"The bill also modifies the heading of chapter 204 of title 18 to include 'offering of bounties' alongside 'espionage' and 'rewards for information concerning terrorist acts.'\""
+  ],
+  "summary": [
+   "This bill amends title 18, United States Code, to authorize the Attorney General to reward individuals who provide information leading to the arrest or conviction of individuals who deliberately target law enforcement officials with acts of violence or intimidation, or who conspire or attempt to commit such acts.",
+   "The bill also modifies the heading of chapter 204 of title 18 to include 'offering of bounties' alongside 'espionage' and 'rewards for information concerning terrorist acts.' Additionally, it adds a new subsection to section 3071, which allows the Attorney General to reward individuals for information that leads to the prevention or frustration of acts involving the offering of bounties for harming or killing law enforcement officers."
+  ]
+ },
+ "119-hr-926": {
+  "date": "2026-12-06T11:51:16.212Z",
+  "problems": [
+   "not supported by the bill text: \"The bill does not specify any additional actions to be taken following the study, nor does it provide funding for the study or any related activities.\""
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of the Interior to conduct a special resource study of Fort Pillow Historic State Park in Henning, Tennessee. The study is to evaluate the site's national significance and determine the suitability and feasibility of designating it as a unit of the National Historic Park System.",
+   "The study will focus on the historical significance of Fort Pillow, including its role in the American Civil War and the events of the Fort Pillow Massacre. The bill does not specify any additional actions to be taken following the study, nor does it provide funding for the study or any related activities."
+  ]
+ },
+ "119-hr-7070": {
+  "date": "2026-12-06T11:52:12.076Z",
+  "problems": [
+   "says what the bill does not do: \"The changes do not affect the credit amount or eligibility criteria for the refined coal production credit.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to extend the period during which the production of refined coal may qualify for the refined coal production credit. Specifically, it changes the timeframe for claiming the credit from a 10-year period beginning when a facility is originally placed in service to a period ending before January 1, 2033.",
+   "The bill also makes conforming amendments to related sections of the Code to align them with the extended credit period. These amendments adjust references to the credit period in other provisions to ensure consistency with the new deadline of January 1, 2033.",
+   "The amendments apply to refined coal produced and sold after December 31, 2025. The changes do not affect the credit amount or eligibility criteria for the refined coal production credit."
+  ]
+ },
+ "119-s-3632": {
+  "date": "2026-12-06T12:07:44.722Z",
+  "problems": [
+   "not supported by the bill text: \"The bill establishes a program for the Secretary of the Treasury to allocate credit amounts under both provisions, subject to a total aggregate limit of $500 million and a per-taxpayer limit of $25 million.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to establish two credits: one for the production of renewable chemicals and another for investments in renewable chemical production facilities. The production credit is 15 percent of the sales price of each pound of a renewable chemical, reduced by the percentage of the chemical that is not biobased content. The investment credit is 30 percent of the basis of eligible property used in renewable chemical production facilities placed in service by the taxpayer.",
+   "The bill defines a renewable chemical as a chemical produced from U.S.-sourced renewable biomass, with at least 95 percent biobased content, not used for food, feed, fuel, or pharmaceuticals, and approved for the USDA Certified Biobased Product label. It also establishes a program for the Secretary of the Treasury to allocate credit amounts under both provisions, subject to a total aggregate limit of $500 million and a per-taxpayer limit of $25 million. The Secretary must consider factors such as job creation, energy efficiency, and environmental benefits when allocating credits.",
+   "The bill includes provisions for the coordination of the production and investment credits, a national limitation on credits, and a termination date for both credits five years after enactment. It also requires the Secretary to issue regulations to implement the provisions and mandates public disclosure of credit allocations."
+  ]
+ },
+ "119-s-3616": {
+  "date": "2026-12-06T12:16:54.267Z",
+  "problems": [
+   "not supported by the bill text: \"This change applies to all types of loans covered under the Act.\""
+  ],
+  "summary": [
+   "This bill amends the Federal Credit Union Act to provide the National Credit Union Administration Board with the authority to allow Federal credit unions to offer loans with terms of up to 20 years. This change applies to all types of loans covered under the Act.",
+   "The amendment modifies the existing provision that limits loan terms to 15 years by adding an option for the Board to permit longer terms through regulations. It also removes a specific reference to the principal residence of a credit union member in a related provision."
+  ]
+ },
+ "119-hr-7045": {
+  "date": "2026-12-06T12:17:42.023Z",
+  "problems": [
+   "not supported by the bill text: \"This bill repeals Section 230 of the Communications Act of 1934, which previously provided immunity from liability for certain online platforms for user-generated content. The repeal removes this legal protection, potentially subjecting these platforms to liability for content posted by users.\""
+  ],
+  "summary": [
+   "This bill repeals Section 230 of the Communications Act of 1934, which previously provided immunity from liability for certain online platforms for user-generated content. The repeal removes this legal protection, potentially subjecting these platforms to liability for content posted by users.",
+   "The bill also includes a series of conforming amendments to various statutes, including the Communications Act of 1934, the Trademark Act of 1946, Title 17 and Title 18 of the United States Code, the Controlled Substances Act, the Webb-Kenyon Act, Title 28 of the United States Code, the Daniel Anderl Judicial Security and Privacy Act of 2022, Title 31 of the United States Code, and the National Telecommunications and Information Administration Organization Act. These amendments adjust references to definitions and terms that previously relied on Section 230.",
+   "The amendments take effect on the date of the enactment of this Act, ensuring that the repeal of Section 230 and the related statutory changes are implemented simultaneously."
+  ]
+ },
+ "119-hr-5164": {
+  "date": "2026-12-06T12:19:13.036Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the National Agricultural Research, Extension, and Teaching Policy Act of 1977 to modify the funding levels for aquaculture assistance programs. It adds $15,000,000 for each fiscal year from 2026 through 2030 to the existing funding amounts for these programs.\"",
+   "not supported by the bill text: \"[2] The bill also changes the treatment of indirect costs related to aquaculture assistance. It removes the limitation on indirect costs for awards made under the aquaculture assistance programs, effective from the date of enactment. This change applies to awards under section 1462 but excludes those under section 1473.\""
+  ],
+  "summary": [
+   "This bill amends the National Agricultural Research, Extension, and Teaching Policy Act of 1977 to modify the funding levels for aquaculture assistance programs. It adds $15,000,000 for each fiscal year from 2026 through 2030 to the existing funding amounts for these programs.",
+   "The bill also changes the treatment of indirect costs related to aquaculture assistance. It removes the limitation on indirect costs for awards made under the aquaculture assistance programs, effective from the date of enactment. This change applies to awards under section 1462 but excludes those under section 1473."
+  ]
+ },
+ "119-hr-5004": {
+  "date": "2026-12-06T12:24:34.987Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Consolidated Farm and Rural Development Act to modify the eligibility requirements for direct farm real estate loans. It changes the requirement for eligibility from a minimum of 3 years of experience managing a farm or ranch to a minimum of 1 year of experience, or other acceptable education or experience as determined by the Secretary.\"",
+   "not supported by the bill text: \"[2] The bill also adjusts the reduction of the experience requirement for certain individuals. It changes the reduction of the 1-year requirement to 6 months and updates references to the 1-year requirement throughout the relevant provisions.\""
+  ],
+  "summary": [
+   "This bill amends the Consolidated Farm and Rural Development Act to modify the eligibility requirements for direct farm real estate loans. It changes the requirement for eligibility from a minimum of 3 years of experience managing a farm or ranch to a minimum of 1 year of experience, or other acceptable education or experience as determined by the Secretary.",
+   "The bill also adjusts the reduction of the experience requirement for certain individuals. It changes the reduction of the 1-year requirement to 6 months and updates references to the 1-year requirement throughout the relevant provisions."
+  ]
+ },
+ "119-hr-6252": {
+  "date": "2026-12-06T12:25:58.003Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to coordinate the annual collection, analysis, and reporting of data on food insecurity and hunger.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Agriculture, in coordination with the Director of the Census Bureau, to establish and maintain an interagency food security measurement program. The program is intended to coordinate the annual collection, analysis, and reporting of data on food insecurity and hunger.",
+   "The Current Population Survey conducted by the Bureau of the Census must include a food security supplement with specific questions related to food insecurity and hunger for the years 2026 through 2028 and continuing thereafter with similar questions. The Secretary of Agriculture must include findings from these questions in an annual report, make the report publicly available, and submit it to Congress.",
+   "Funding is appropriated to the Secretary of Agriculture to carry out the program, including providing funds for the Census Bureau to conduct the annual food security supplement."
+  ]
  }
 }
