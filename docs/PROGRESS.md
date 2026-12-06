@@ -78,6 +78,12 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-06 (day, 10:48-15:27 ET; user: "continue running bill summaries until 4pm", then "pause the task for now")
+- Local summaries, paused by the user after 4.65 h: 114 posted (push 3f66e28), 15 held back by the check, 22 needed one
+  rewrite, 60 no text yet. Very slow (~130 s/bill): the congress.gov bill-text API stopped answering (requests time out
+  at 30-40 s; 15 bills skipped after ~4 min of retries each) while the GPU sat idle. Not spot-checked (paused).
+  Possible fix if it continues: fetch the text from GovInfo directly when congress.gov times out.
+
 ### 2026-12-06 (overnight, 00:24-08:58 ET; user: "do bill summaries overnight (until 9am)")
 - Local summaries, 8.55 h window: 1,115 posted (last push ce6de5e), 101 held back by the check (left for Gemini),
   227 needed one rewrite, 63 no text yet. Speed ~25 s/bill overall (first 25 bills 62 s/bill, then faster). The GPU
