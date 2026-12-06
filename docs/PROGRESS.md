@@ -86,8 +86,8 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 - Spot-check of 5 against GovInfo text: hjres-136 (Democracy Day proclamation) OK; hr-6991 (10 % / 15 % duties,
   President may reduce after consulting Ways and Means / Finance) OK; hr-7309 (reentry resource guide grants) OK;
   s-3710 (SOAR Act) OK except it says grants are "extended to 5 years" when they were already 5 years and the bill
-  adds a 5-year renewal; hr-7690 (Upward Bound stipends) WRONG on one figure: says veterans get "not in excess of
-  $300 per month" for FY2027, the bill raises that cap to $900 (and $60->$180, $40->$120, left out).
+  adds a 5-year renewal (fixed by hand); hr-7690 (Upward Bound stipends) OK (the veterans' $300 cap is right; the
+  FY2027 raises $60->$180, $300->$900, $40->$120 were missing and were added by hand).
 - Live flag-4 count after the run: 5,841 (the last 215 arrive with the next GitHub run). Roughly 6,600 bills are left.
 
 ### 2026-12-05 (afternoon, 13:55-16:59 ET; user: "continue with bill summaries until 5pm today")
