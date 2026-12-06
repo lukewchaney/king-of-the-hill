@@ -78,6 +78,18 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-06 (overnight, 00:24-08:58 ET; user: "do bill summaries overnight (until 9am)")
+- Local summaries, 8.55 h window: 1,115 posted (last push ce6de5e), 101 held back by the check (left for Gemini),
+  227 needed one rewrite, 63 no text yet. Speed ~25 s/bill overall (first 25 bills 62 s/bill, then faster). The GPU
+  had only Ollama on it the whole time (99 %, 14.5 GB), so the afternoon slowness was NOT another program: speed
+  follows bill length (long bills 60-80 s, short ones ~20 s; the morning run had a stretch of short bills).
+- Spot-check of 5 against GovInfo text: hjres-136 (Democracy Day proclamation) OK; hr-6991 (10 % / 15 % duties,
+  President may reduce after consulting Ways and Means / Finance) OK; hr-7309 (reentry resource guide grants) OK;
+  s-3710 (SOAR Act) OK except it says grants are "extended to 5 years" when they were already 5 years and the bill
+  adds a 5-year renewal; hr-7690 (Upward Bound stipends) WRONG on one figure: says veterans get "not in excess of
+  $300 per month" for FY2027, the bill raises that cap to $900 (and $60->$180, $40->$120, left out).
+- Live flag-4 count after the run: 5,841 (the last 215 arrive with the next GitHub run). Roughly 6,600 bills are left.
+
 ### 2026-12-05 (afternoon, 13:55-16:59 ET; user: "continue with bill summaries until 5pm today")
 - Local summaries, 3.05 h window: only 182 posted (push b4205bd), 15 held back by the check, 42 needed one rewrite,
   63 no text yet (2 congress.gov HTTP 599 skips). SLOW: ~54 s/bill vs ~8.4 s/bill in the morning run. Nothing else was
