@@ -5282,5 +5282,132 @@
    "This Act establishes the Fort Ontario Holocaust Refugee Shelter National Historical Park within the State of New York as a unit of the National Park System. The park's boundary is defined by a map titled 'Fort Ontario Holocaust Refugee Shelter National Historical Park Proposed Boundary,' and the Secretary of the Interior may not establish the park until sufficient land has been acquired. The Secretary is required to publish notice of the park's establishment in the Federal Register within 30 days of determining that sufficient land has been acquired.",
    "The Act also designates the America's National Churchill Museum in Fulton, Missouri, as a National Historic Landmark. The Secretary of the Interior is required to conduct a special resource study of the Landmark, evaluating its national significance and considering alternatives for its preservation and interpretation. The Secretary must submit a report to the relevant congressional committees within three years of receiving funds for the study. The designation does not affect the administration of the Landmark by the State, City, or College, nor does it prohibit actions by property owners."
   ]
+ },
+ "119-hr-6854": {
+  "date": "2026-12-06T23:25:06.653Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill repeals Section 431 of the same Act, which previously defined terms related to Federal public benefits. It also amends Section 402 to address the limited eligibility of qualified aliens for certain Federal programs. Additionally, it repeals Section 403 of the Act, which previously provided for limited eligibility of qualified aliens.\""
+  ],
+  "summary": [
+   "This bill amends the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to prohibit aliens from receiving any Federal public benefit. It modifies Section 401 to state that aliens are not eligible for any Federal public benefit, regardless of other provisions of law. The bill also removes subsection (b) of Section 401 and adds 'cash assistance' to the list of benefits covered under subsection (c).",
+   "The bill repeals Section 431 of the same Act, which previously defined terms related to Federal public benefits. It also amends Section 402 to address the limited eligibility of qualified aliens for certain Federal programs. Additionally, it repeals Section 403 of the Act, which previously provided for limited eligibility of qualified aliens."
+  ]
+ },
+ "119-hr-6844": {
+  "date": "2026-12-06T23:25:29.477Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These codes are intended to be used for tracking or tracing tobacco products through the distribution system.\""
+  ],
+  "summary": [
+   "This bill amends the Federal Food, Drug, and Cosmetic Act to require the Secretary of Health and Human Services to implement a system of codes on the labels of tobacco products. These codes are intended to be used for tracking or tracing tobacco products through the distribution system.",
+   "Specifically, the bill modifies Section 920(b)(3) of the Act by replacing the language that allows the Secretary to take action with a requirement that the Secretary begin implementing the code system no later than June 1, 2026. The bill does not specify the format, content, or method of implementation of the codes, nor does it address enforcement or compliance mechanisms related to the use of these codes."
+  ]
+ },
+ "119-s-3536": {
+  "date": "2026-12-06T23:41:19.872Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"Manufacturers must define the operational design domain as the conditions under which their systems are designed to function safely and submit these definitions to the Administrator of the National Highway Traffic Safety Administration.\"",
+   "says what the bill does not do: \"The bill does not establish new funding, create new agencies, or impose additional regulatory requirements beyond those described.\""
+  ],
+  "summary": [
+   "This bill amends title 49, United States Code, to establish requirements related to the safety of driving automation systems. It adds a new section to subchapter II of chapter 301, titled 'Safe domains for driving automation systems,' which defines key terms and requires manufacturers to ensure that their systems do not operate outside of their designated operational design domain.",
+   "Manufacturers must define the operational design domain as the conditions under which their systems are designed to function safely and submit these definitions to the Administrator of the National Highway Traffic Safety Administration. These definitions must also be made publicly available on the manufacturer's website. The bill also modifies provisions related to civil penalties and the definition of motor vehicle safety standards to include requirements from the new section.",
+   "The amendments take effect 180 days after the date of enactment. The bill does not establish new funding, create new agencies, or impose additional regulatory requirements beyond those described."
+  ]
+ },
+ "119-hr-6815": {
+  "date": "2026-12-07T00:00:27.888Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The tool is designed to identify census tracts that are disproportionately burdened based on specific categories of factors.\""
+  ],
+  "summary": [
+   "This bill requires the Administrator of the Environmental Protection Agency (EPA) to develop and publish a geospatial mapping tool, known as the 'Environmental Justice Screening Tool,' on a publicly available EPA website within one year of enactment. The tool is designed to identify census tracts that are disproportionately burdened based on specific categories of factors.",
+   "The EPA Administrator must determine thresholds for each category of factors, including environmental, climate change, human health, economic, and social factors, and ensure the tool identifies census tracts that meet those thresholds. The Administrator must also solicit feedback and data from various institutions and government officials regarding the thresholds and categories of factors.",
+   "Within one year of publishing the tool, and annually thereafter, the Administrator must review and update the tool as needed and submit a report to the appropriate congressional committees. Additionally, beginning one year after the tool's publication, each Federal department or agency is required to adopt the tool for identifying disproportionately burdened communities and prioritizing resources accordingly."
+  ]
+ },
+ "119-sres-567": {
+  "date": "2026-12-07T00:08:47.298Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"entities, such as a $140,000,000 fine against X, and its investigation into policies that aim to avoid censorship.\""
+  ],
+  "summary": [
+   "The resolution expresses opposition to any attempt by foreign entities to censor or penalize constitutionally protected speech of United States persons. It emphasizes the importance of free speech as a fundamental right and a hallmark of American exceptionalism, and highlights the threat posed by undue foreign influence to this right.",
+   "The resolution specifically criticizes the European Union's Digital Services Act, noting that it requires large platforms to remove certain speech based on the incorrect assertion that politicians can govern the thoughts and beliefs of others. It also mentions the EU's imposition of fines and penalties on U.S. entities, such as a $140,000,000 fine against X, and its investigation into policies that aim to avoid censorship.",
+   "The resolution disapproves of any foreign attempt to export censorship or limit free speech by U.S. persons, and urges the Trump administration to take swift and firm action against any implementation of disapproved activities. It reaffirms the Senate's commitment to protecting the free speech rights of U.S. persons and the compatibility of U.S. technology companies' commitments with the free speech tradition of the United States."
+  ]
+ },
+ "119-hr-6761": {
+  "date": "2026-12-07T01:05:02.264Z",
+  "problems": [
+   "not supported by the bill text: \"[3] The amendment ensures that the White House is subject to the same historic preservation standards as other federally owned properties under the Act.\""
+  ],
+  "summary": [
+   "This bill amends title 54, United States Code, to apply certain requirements of the National Historic Preservation Act to the White House.",
+   "Specifically, it modifies section 307104 of title 54 by removing the exclusion of the White House or its grounds from the application of these requirements.",
+   "The amendment ensures that the White House is subject to the same historic preservation standards as other federally owned properties under the Act."
+  ]
+ },
+ "119-hr-6742": {
+  "date": "2026-12-07T01:06:52.692Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is part of the Research and Development, Competition, and Innovation Act, and it is intended to support the education and training of students and teachers in quantum mechanics.\""
+  ],
+  "summary": [
+   "This bill reauthorizes the Next Generation Quantum Leaders Pilot Program of the National Science Foundation. The program is part of the Research and Development, Competition, and Innovation Act, and it is intended to support the education and training of students and teachers in quantum mechanics.",
+   "The bill amends the expiration date of the program from 2026 to 2028. This change extends the period during which the program can be implemented and operated by the National Science Foundation."
+  ]
+ },
+ "119-s-3487": {
+  "date": "2026-12-07T01:13:20.719Z",
+  "problems": [
+   "not supported by the bill text: \"The amendment replaces the language that required borrowers to be employed in qualifying public service positions with a provision that allows eligibility based on having previously performed qualifying public service.\""
+  ],
+  "summary": [
+   "This bill amends the Higher Education Act of 1965 to modify the eligibility criteria for the Public Service Loan Forgiveness (PSLF) program. Specifically, it changes the requirement for borrowers to be currently employed in qualifying public service positions.",
+   "The amendment replaces the language that required borrowers to be employed in qualifying public service positions with a provision that allows eligibility based on having previously performed qualifying public service. This change applies to Section 455(m)(1)(B) of the Higher Education Act of 1965."
+  ]
+ },
+ "119-hr-6750": {
+  "date": "2026-12-07T01:20:31.805Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not alter the content of the executive order.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14388, which relates to improving the Nation through better design. The order is given the force and effect of law by this legislation.",
+   "The bill does not alter the content of the executive order. It ensures that the provisions of the order are legally enforceable and subject to the same standards as statutes."
+  ]
+ },
+ "119-hr-6770": {
+  "date": "2026-12-07T01:26:16.802Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The report is to be submitted to Congress and is intended to inform the Secretary of Defense on actions to be taken in cyberspace to counter these threats.\""
+  ],
+  "summary": [
+   "This bill requires the Commander of the United States Cyber Command to submit a report to Congress within six months of enactment. The report must include recommended actions in cyberspace to defend the United States against transnational organized crime networks linked to the Chinese Communist Party that operate digital scams.",
+   "The bill outlines findings by Congress regarding the scale and impact of these scams, including financial losses to American citizens and the involvement of Chinese officials and state-owned enterprises in supporting these networks. It highlights concerns about national security threats, economic security, individual privacy, and regional instability linked to these activities.",
+   "The report is to be submitted to Congress and is intended to inform the Secretary of Defense on actions to be taken in cyberspace to counter these threats. The bill does not specify the content of the report beyond the requirement to recommend actions in cyberspace."
+  ]
+ },
+ "119-hr-6746": {
+  "date": "2026-12-07T01:26:37.150Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not modify any other provisions of section 230 prior to the sunset date.\""
+  ],
+  "summary": [
+   "This bill amends section 230 of the Communications Act of 1934 by adding a sunset provision. The amendment specifies that section 230 shall have no force or effect after December 31, 2026.",
+   "The sunset provision applies to the entire section 230, meaning that its protections and immunities will cease to be in effect after the specified date. The bill does not modify any other provisions of section 230 prior to the sunset date."
+  ]
+ },
+ "119-s-3479": {
+  "date": "2026-12-07T02:01:28.309Z",
+  "problems": [
+   "not supported by the bill text: \"This classification would normally grant CAIR tax-exempt status as a charitable organization.\"",
+   "not supported by the bill text: \"It does not address any other provisions of law or modify the tax treatment of any other organizations.\""
+  ],
+  "summary": [
+   "This bill specifies that the Council on American-Islamic Relations (CAIR) shall not be treated as an organization described in section 501(c)(3) of the Internal Revenue Code of 1986. This classification would normally grant CAIR tax-exempt status as a charitable organization.",
+   "The bill applies to taxable years ending after the date of its enactment. It does not address any other provisions of law or modify the tax treatment of any other organizations."
+  ]
  }
 }
