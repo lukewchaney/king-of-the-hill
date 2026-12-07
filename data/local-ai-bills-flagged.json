@@ -5769,5 +5769,327 @@
    "This bill establishes the Universal Adult Assistance Program, which provides a monthly payment of $250 to qualifying adults aged 19 to 67 who reside in the United States and are either U.S. citizens, nationals, or qualified aliens. The program is administered by the Social Security Administration through the newly created Office of Universal Adult Assistance, which is headed by a Deputy Commissioner appointed by the Commissioner of Social Security.",
    "The bill also creates a new tax on adjusted gross income, imposing a 2.5 percent tax on income exceeding an exemption amount of $60,000 for joint returns and $30,000 for other returns. This tax is subject to annual inflation adjustments and does not allow for offsets by credits, deductions, or other tax benefits. The tax applies to taxable years beginning after December 31, 2025."
   ]
+ },
+ "119-hr-6171": {
+  "date": "2026-12-07T05:08:48.102Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These amendments apply to plan years beginning on or after January 1, 2027, and are intended to align related provisions with the new requirements.\"",
+   "the number \"$4,000\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Patient Protection and Affordable Care Act to establish an annual out-of-pocket limit on cost-sharing for prescription drugs under health plans. Beginning January 1, 2027, the annual cost-sharing for prescription drugs under a health plan may not exceed $2,000 for self-only coverage and $4,000 for other coverage. These limits are adjusted annually based on the premium adjustment percentage determined by the Secretary of Health and Human Services.",
+   "The bill also makes conforming amendments to other sections of the Patient Protection and Affordable Care Act and the Public Health Service Act to ensure consistency with the new prescription drug cost-sharing limits. These amendments apply to plan years beginning on or after January 1, 2027, and are intended to align related provisions with the new requirements."
+  ]
+ },
+ "119-hr-1034": {
+  "date": "2026-12-07T05:10:03.060Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The Program is intended to train DHS employees who are not currently in cybersecurity positions to work in cybersecurity-related matters within the Department.\""
+  ],
+  "summary": [
+   "This bill amends the Homeland Security Act of 2002 to establish a DHS Cybersecurity On-the-Job Training Program within the Department of Homeland Security (DHS). The Program is intended to train DHS employees who are not currently in cybersecurity positions to work in cybersecurity-related matters within the Department. The Program is to be led by the Director of DHS, in consultation with the Under Secretary for Management.",
+   "The Director is required to develop a curriculum for the Program, which may include distance learning, in-classroom instruction, and on-the-job training under the supervision of experienced cybersecurity staff. The Director must also establish criteria for participation, provide cybersecurity training to DHS employees, and may extend training to other federal employees. Annual reports are required to be submitted to the House and Senate Homeland Security Committees detailing participation, job placements, and program metrics.",
+   "The Under Secretary for Management is responsible for submitting annual reports on cybersecurity position vacancies, supporting recruitment efforts, implementing policies to encourage participation, and conducting outreach to employees who complete the Program regarding cybersecurity job opportunities within the Department."
+  ]
+ },
+ "119-s-3200": {
+  "date": "2026-12-07T05:15:49.890Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The review is conducted by the Under Secretary of Commerce for Industry and Security and is intended to assess whether the requested license would result in a single applicant having the sole license for the export, reexport, or in-country transfer of such technology to an end user or for an end use.\""
+  ],
+  "summary": [
+   "This bill amends the Export Control Reform Act of 2018 to require a competitive market review for applications seeking a license to export, reexport, or in-country transfer emerging and foundational technologies. The review is conducted by the Under Secretary of Commerce for Industry and Security and is intended to assess whether the requested license would result in a single applicant having the sole license for the export, reexport, or in-country transfer of such technology to an end user or for an end use.",
+   "The Under Secretary must consult with the Under Secretary of Commerce for International Trade during the review. The bill defines the appropriate congressional committees as the Senate Committee on Banking, Housing, and Urban Affairs and the House Committee on Foreign Affairs. Additionally, after a sole license is issued, the Under Secretary must approve any subsequent applications for the same technology unless doing so creates a unique risk or concern not present at the time of the original license issuance."
+  ]
+ },
+ "119-hr-6148": {
+  "date": "2026-12-07T05:17:19.945Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not alter any other provisions of Public Law 119-21 or introduce new requirements, funding, or prohibitions beyond the repeal of Section 71107.\""
+  ],
+  "summary": [
+   "This bill amends Public Law 119-21 by repealing Section 71107, which had made changes to eligibility redeterminations under the Medicaid program. The repeal restores the provisions of law that were amended by Section 71107 as if that section had never been enacted.",
+   "The bill does not alter any other provisions of Public Law 119-21 or introduce new requirements, funding, or prohibitions beyond the repeal of Section 71107."
+  ]
+ },
+ "119-hr-6136": {
+  "date": "2026-12-07T05:17:32.843Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These changes apply to elections of union officers and are intended to standardize the method of selection for these positions.\""
+  ],
+  "summary": [
+   "This bill amends the Labor-Management Reporting and Disclosure Act of 1959 to require secret ballot elections for certain union officer positions. Specifically, it modifies Section 401 of the Act by removing language that allowed for elections to be conducted by other means, ensuring that secret ballot elections are used for the selection of union officers.",
+   "The bill also removes references to elections being conducted by labor organization officers who have been elected by secret ballot. These changes apply to elections of union officers and are intended to standardize the method of selection for these positions.",
+   "The amendments made by this Act will take effect 18 months after the date of enactment."
+  ]
+ },
+ "119-hr-6102": {
+  "date": "2026-12-07T05:18:30.009Z",
+  "problems": [
+   "says what the bill does not do: \"This change does not alter the substance of the requirements related to proof of citizenship.\""
+  ],
+  "summary": [
+   "This bill amends the National Voter Registration Act of 1993 to allow states to include a requirement on mail voter registration forms that applicants provide proof of U.S. citizenship. The amendment applies to both the general criteria for registration and the specific form requirements.",
+   "The bill also corrects a reference in the Act by replacing 'Federal Election Commission' with 'Election Assistance Commission' in a technical amendment. This change does not alter the substance of the requirements related to proof of citizenship."
+  ]
+ },
+ "119-hr-6080": {
+  "date": "2026-12-07T05:18:48.016Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Solid Waste Disposal Act to require the Administrator of the Environmental Protection Agency (EPA) to determine whether certain wastes from oil, natural gas, and geothermal energy operations meet the criteria for being classified as hazardous waste. This determination must be made within one year of the bill's enactment.\"",
+   "not supported by the bill text: \"[2] If such wastes are identified as hazardous, the Administrator must promulgate regulations under sections 3002, 3003, and 3004 of the Act, with the authority to modify requirements to account for the special characteristics of these wastes, provided that human health and the environment are protected.\"",
+   "not supported by the bill text: \"[3] Additionally, the bill requires the Administrator to revise criteria under sections 4004(a) and 1008(a)(3) of the Act within one year of enactment, to apply to facilities that may receive these wastes if they are not classified as hazardous. These revisions must include groundwater monitoring, facility location criteria, and corrective action and financial assurance requirements.\""
+  ],
+  "summary": [
+   "This bill amends the Solid Waste Disposal Act to require the Administrator of the Environmental Protection Agency (EPA) to determine whether certain wastes from oil, natural gas, and geothermal energy operations meet the criteria for being classified as hazardous waste. This determination must be made within one year of the bill's enactment.",
+   "If such wastes are identified as hazardous, the Administrator must promulgate regulations under sections 3002, 3003, and 3004 of the Act, with the authority to modify requirements to account for the special characteristics of these wastes, provided that human health and the environment are protected.",
+   "Additionally, the bill requires the Administrator to revise criteria under sections 4004(a) and 1008(a)(3) of the Act within one year of enactment, to apply to facilities that may receive these wastes if they are not classified as hazardous. These revisions must include groundwater monitoring, facility location criteria, and corrective action and financial assurance requirements."
+  ]
+ },
+ "119-hr-6091": {
+  "date": "2026-12-07T05:18:59.440Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The amendment allows for a civil action to be brought against a person acting under federal authority when their rights have been violated. The bill does not specify the remedies available or the procedures for filing such actions, but it alters the jurisdictional scope of Section 1983 to include federal actors.\""
+  ],
+  "summary": [
+   "This bill amends Section 1979 of the Revised Statutes, which is codified at 42 U.S.C. 1983, by inserting the phrase 'of the United States or' before 'of any State'. This change modifies the scope of the section to include actions by individuals acting under federal authority.",
+   "The amendment allows for a civil action to be brought against a person acting under federal authority when their rights have been violated. The bill does not specify the remedies available or the procedures for filing such actions, but it alters the jurisdictional scope of Section 1983 to include federal actors."
+  ]
+ },
+ "119-hr-6089": {
+  "date": "2026-12-07T05:19:12.208Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The Center of Excellence is to be operated by an eligible entity, selected through a competitive process, and is intended to advance biopharmaceutical manufacturing science, support good manufacturing practices, and foster collaboration among public, private, and nonprofit institutions.\""
+  ],
+  "summary": [
+   "This bill amends the National Institute of Standards and Technology Act to establish the National Biopharmaceutical Manufacturing Center of Excellence. The Center of Excellence is to be operated by an eligible entity, selected through a competitive process, and is intended to advance biopharmaceutical manufacturing science, support good manufacturing practices, and foster collaboration among public, private, and nonprofit institutions.",
+   "The Center of Excellence is required to focus on developing flexible manufacturing technologies, improving processes and equipment, reducing supply bottlenecks, and advancing workforce training. It must also engage with educational institutions, manufacturers, government agencies, and other relevant entities. The Director of the National Institute of Standards and Technology is authorized to provide funding for facility construction, research, and workforce training programs.",
+   "The bill mandates the submission of annual and final reports to Congress detailing the Center's progress, activities, and findings. It also requires the establishment of intellectual property guidelines for research conducted at the Center. Authorization of appropriations for fiscal year 2026 is set at $120,000,000."
+  ]
+ },
+ "119-s-3188": {
+  "date": "2026-12-07T05:19:26.345Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The Center of Excellence is to be operated by an eligible entity, selected through a competitive process, and is intended to advance biopharmaceutical manufacturing science, support good manufacturing practices, and foster collaboration among public, private, and nonprofit institutions.\""
+  ],
+  "summary": [
+   "This bill amends the National Institute of Standards and Technology Act to establish the National Biopharmaceutical Manufacturing Center of Excellence. The Center of Excellence is to be operated by an eligible entity, selected through a competitive process, and is intended to advance biopharmaceutical manufacturing science, support good manufacturing practices, and foster collaboration among public, private, and nonprofit institutions.",
+   "The Center of Excellence is required to focus on developing flexible manufacturing technologies, improving processes and equipment, reducing supply chain bottlenecks, and advancing workforce training. It must also engage with educational institutions, manufacturers, government agencies, and other relevant entities. The Director of the National Institute of Standards and Technology is authorized to provide funding for facility construction, research, and workforce training programs.",
+   "The bill mandates the submission of annual and final reports to Congress detailing the Center's progress, activities, and findings. It also requires the establishment of intellectual property guidelines for research conducted at the Center. Authorization of appropriations for fiscal year 2026 is set at $120,000,000."
+  ]
+ },
+ "119-s-3193": {
+  "date": "2026-12-07T05:19:56.197Z",
+  "problems": [
+   "says what the bill does not do: \"These amendments do not alter the substance of the provisions but adjust terminology for clarity and accuracy.\""
+  ],
+  "summary": [
+   "This bill amends Section 230 of the Communications Act of 1934 to limit liability protection for certain social media platforms. Specifically, it requires providers of social media platforms to exercise reasonable care in the design, training, testing, deployment, operation, and maintenance of recommendation-based algorithms to prevent bodily injury or death that is reasonably foreseeable and attributable to the algorithm's design or performance.",
+   "The bill creates a private right of action for individuals who suffer bodily injury or death due to a violation of these duties by a social media platform provider. It also prohibits the use of predispute arbitration agreements or joint-action waivers in disputes arising under this provision. Additionally, it defines key terms such as 'recommendation-based algorithm' and 'social media platform,' excluding certain services from the definition based on user numbers, functions, or purposes.",
+   "The bill includes technical and conforming amendments to various statutes, updating references to Section 230 of the Communications Act of 1934 to ensure consistency across the law. These amendments do not alter the substance of the provisions but adjust terminology for clarity and accuracy."
+  ]
+ },
+ "119-s-3187": {
+  "date": "2026-12-07T05:20:55.355Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The amendment allows individuals to bring a civil action against a person acting under Federal authority for the violation of their rights. This change modifies the existing legal framework by extending the applicability of Section 1983 to actions taken by individuals under Federal authority, in addition to those under State authority.\""
+  ],
+  "summary": [
+   "This bill amends Section 1979 of the Revised Statutes, which is codified at 42 U.S.C. 1983, to expand the scope of individuals who may be subject to a civil action for violations of rights. Specifically, it inserts the phrase 'of the United States or' before 'of any State' in the text.",
+   "The amendment allows individuals to bring a civil action against a person acting under Federal authority for the violation of their rights. This change modifies the existing legal framework by extending the applicability of Section 1983 to actions taken by individuals under Federal authority, in addition to those under State authority."
+  ]
+ },
+ "119-hr-6064": {
+  "date": "2026-12-07T05:28:04.243Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to mitigate potential negative impacts from rail activities, including damage from derailments, noise, and vibrations.\""
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of Transportation to establish a grant program to provide funding for the design or construction of barriers near rail lines that are adjacent to residential structures. The program is intended to mitigate potential negative impacts from rail activities, including damage from derailments, noise, and vibrations.",
+   "Eligible recipients for the grants include states, groups of states, public agencies, political subdivisions, rail carriers, and other entities as specified in the bill. Applications for grants must be submitted to the Secretary of Transportation in a form and with information determined appropriate by the Secretary.",
+   "The bill authorizes $100 million per fiscal year for each of fiscal years 2026 through 2030 to carry out the program. The Secretary of Transportation is required to establish the program not later than 180 days after the enactment of the bill."
+  ]
+ },
+ "119-hr-6051": {
+  "date": "2026-12-07T05:28:16.808Z",
+  "problems": [
+   "not supported by the bill text: \"The Secretary of Transportation is required to submit an annual report to Congress on the implementation of the program and any technical assistance provided under it.\""
+  ],
+  "summary": [
+   "This bill establishes a grant program administered by the National Highway Traffic Safety Administration to assist states in developing and implementing systems to collect emergency contact information for inclusion in driver's license and identification records. The program is to be established within 180 days of enactment.",
+   "States receiving assistance under the program must ensure that the provision of emergency contact information is voluntary, include robust data security protections, restrict access to authorized emergency personnel during emergencies, and prohibit the display of such information on physical driver's license or identification cards. The Secretary of Transportation is required to submit an annual report to Congress on the implementation of the program and any technical assistance provided under it.",
+   "The term 'State' includes the 50 states, the District of Columbia, and various U.S. territories and commonwealths."
+  ]
+ },
+ "119-hr-6112": {
+  "date": "2026-12-07T05:29:56.691Z",
+  "problems": [
+   "says what the bill does not do: \"The provision does not apply to specialized MA plans for special needs individuals.\""
+  ],
+  "summary": [
+   "This bill amends title XVIII of the Social Security Act to impose a requirement on Medicare Advantage (MA) plans regarding the average monthly cost to provide coverage. Specifically, if the average monthly payment amount under section 1853 for a plan year exceeds the average monthly cost to provide coverage under original Medicare fee-for-service for the same plan year, the Secretary of Health and Human Services shall not permit any individual to enroll or reenroll in that plan for the following plan year.",
+   "The provision does not apply to specialized MA plans for special needs individuals. The requirement becomes effective for plan years beginning on or after the date that is one year after the enactment of this paragraph."
+  ]
+ },
+ "119-sres-494": {
+  "date": "2026-12-07T05:38:06.516Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This resolution recognizes the 50th anniversary of the wreck of the SS Edmund Fitzgerald, which sank in Lake Superior on November 10, 1975. It acknowledges the 29 lives lost in the disaster and honors the crew and their families.\""
+  ],
+  "summary": [
+   "This resolution recognizes the 50th anniversary of the wreck of the SS Edmund Fitzgerald, which sank in Lake Superior on November 10, 1975. It acknowledges the 29 lives lost in the disaster and honors the crew and their families.",
+   "The resolution expresses support for the families of those who died and commends the efforts of rescue crews, the Coast Guard, and commercial vessels that assisted in the search for survivors. It also recognizes the legacy of the SS Edmund Fitzgerald and the contributions of Gordon Lightfoot and others in the Great Lakes region who help keep the memory of the ship and its crew alive.",
+   "The resolution reaffirms the Senate's commitment to ensuring safe shipping on the Great Lakes and highlights the importance of the region's maritime system to its economy."
+  ]
+ },
+ "119-hr-5998": {
+  "date": "2026-12-07T05:38:19.043Z",
+  "problems": [
+   "not supported by the bill text: \"[2] This designation is made for the purposes of section 1342 of title 31, United States Code, which governs the continuation of certain services during a government shutdown. The bill does not address other functions or responsibilities of the Office of Special Counsel outside of those related to the Hatch Act Unit.\""
+  ],
+  "summary": [
+   "This bill provides for the continued operation of the Hatch Act Unit of the Office of Special Counsel during a lapse in appropriations. Specifically, it designates services performed by officers or employees of the Office of Special Counsel related to the enforcement of sections 7323 and 7324 of title 5, United States Code, as services for emergencies involving the safety of human life or the protection of property.",
+   "This designation is made for the purposes of section 1342 of title 31, United States Code, which governs the continuation of certain services during a government shutdown. The bill does not address other functions or responsibilities of the Office of Special Counsel outside of those related to the Hatch Act Unit."
+  ]
+ },
+ "119-hr-5962": {
+  "date": "2026-12-07T05:41:27.061Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The assistance is intended to support investigations into the abduction of Ukrainian children by Russia, the rehabilitation and reintegration of returned children, and the pursuit of justice and accountability for perpetrators.\""
+  ],
+  "summary": [
+   "This bill authorizes the Department of Justice and the Department of State to provide law enforcement and intelligence technical assistance, training, capacity building, and advisory support to the Government of Ukraine. The assistance is intended to support investigations into the abduction of Ukrainian children by Russia, the rehabilitation and reintegration of returned children, and the pursuit of justice and accountability for perpetrators.",
+   "The bill also authorizes the Secretary of State to provide support for medical and psychological rehabilitation, family reunification, and reintegration services for Ukrainian children who have been abducted or forcibly transferred. It requires the Secretary of State to submit reports to congressional committees on the type and amount of assistance provided, as well as on the alignment of U.S., U.K., and EU sanctions regimes related to those responsible for the abduction of Ukrainian children.",
+   "Additional provisions include the establishment of an Atrocity Crimes Advisory Group for Ukraine and the coordination of efforts between the Department of Justice, the Department of State, and other federal agencies. Reports must be submitted within specified timeframes to various congressional committees."
+  ]
+ },
+ "119-hr-5990": {
+  "date": "2026-12-07T05:42:07.313Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to address repairs and modifications to homes, including accessibility improvements, habitability and safety concerns, and energy and water efficiency.\""
+  ],
+  "summary": [
+   "This bill establishes a pilot program under the Department of Housing and Urban Development (HUD) to provide grants to implementing organizations for administering a whole-home repairs program for eligible homeowners and eligible landlords. The program is intended to address repairs and modifications to homes, including accessibility improvements, habitability and safety concerns, and energy and water efficiency. The Secretary of HUD is required to establish the pilot program within one year of enactment.",
+   "Implementing organizations may use grant funds to provide grants to eligible homeowners and forgivable loans to eligible landlords for whole-home repairs not covered by other federal programs. The grants and loans must comply with federal accessibility and fair housing standards. Eligible landlords must agree to specific terms, including rent caps, lease extensions for tenants, and compliance with housing codes. The pilot program is authorized to receive up to $30,000,000 in funding from HUD’s Office of Lead Hazard Control and Healthy Homes.",
+   "The pilot program will be administered by implementing organizations, which may include local governments, states, or qualified nonprofits. Applications for grants will be evaluated based on geographic diversity, plans for coordination with other federal, state, and local programs, and demonstrated need for affordable housing. The program will terminate on October 1, 2031, and implementing organizations must submit annual reports to HUD detailing program performance, compliance, and efforts to prevent waste, fraud, and abuse."
+  ]
+ },
+ "119-hr-5944": {
+  "date": "2026-12-07T05:44:33.247Z",
+  "problems": [
+   "describes editing steps (punctuation, renumbering) instead of what the change means: \"Additionally, it amends section 1915(l)(1) to include a similar time limitation, inserting \"and before January 1, 2027,\" after \"October 1, 2019.\"\""
+  ],
+  "summary": [
+   "This bill amends title XIX of the Social Security Act to allow Federal financial participation for services furnished to patients in an institution for mental diseases under the Medicaid program. It removes exclusions related to services in such institutions from several provisions of section 1905(a), including paragraphs (1), (4)(A), and (15).",
+   "The bill also deletes paragraph (14) of section 1905(a) and modifies the text following the last numbered paragraph to include a time limitation, specifying that the care or services must be furnished before January 1, 2027. Additionally, it amends section 1915(l)(1) to include a similar time limitation, inserting \"and before January 1, 2027,\" after \"October 1, 2019.\"",
+   "The amendments made by this bill apply to medical assistance furnished on or after January 1, 2027."
+  ]
+ },
+ "119-hr-5976": {
+  "date": "2026-12-07T05:45:14.606Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also changes the title of section 341 of the Act to 'Procedure for passports for U.S. non-citizen nationals' and updates the table of contents accordingly. Additionally, it repeals section 325 of the Act, which previously addressed the acquisition of nationality by persons born in American Samoa.\""
+  ],
+  "summary": [
+   "This bill amends the Immigration and Nationality Act to modify the process for issuing passports to individuals who are nationals but not citizens of the United States. It allows such individuals residing in a State or in a territory subject to sections 301 through 308 of the Act to request a passport that identifies them as both a national and a citizen of the United States.",
+   "The bill also changes the title of section 341 of the Act to 'Procedure for passports for U.S. non-citizen nationals' and updates the table of contents accordingly. Additionally, it repeals section 325 of the Act, which previously addressed the acquisition of nationality by persons born in American Samoa."
+  ]
+ },
+ "119-hr-5933": {
+  "date": "2026-12-07T05:45:41.814Z",
+  "problems": [
+   "the number \"$18,000\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to expand eligibility for Health Savings Accounts (HSAs) to include individuals who have served in the active military, naval, air, or space service and were discharged or released under conditions other than dishonorable, regardless of whether they have a service-connected disability. It also allows HSA funds to be used for cost-sharing or supplementary items not covered by veterans' benefits, without reducing or limiting eligibility for veterans benefits.",
+   "The bill permits distributions from HSAs during periods of qualified caregiving, as defined under the Family and Medical Leave Act of 1993, to be excluded from gross income. It also removes the requirement that individuals have a high-deductible health plan to qualify for an HSA and increases the annual contribution limit for HSAs to $9,000 (or $18,000 for joint returns).",
+   "The Secretary of the Treasury is directed to issue regulations and guidance to implement the amendments, including measures to prevent abuse and ensure proper documentation. Annual reports to Congress are required, detailing HSA contributions and distributions by eligible veterans, types of medical expenses covered, and any issues encountered."
+  ]
+ },
+ "119-hr-5938": {
+  "date": "2026-12-07T05:46:26.308Z",
+  "problems": [
+   "not supported by the bill text: \"[2] Eligible entities may use grant funds for activities such as housing development, infrastructure improvements, and initiatives that increase attainable housing supply, including changes to zoning, parking requirements, and building regulations.\""
+  ],
+  "summary": [
+   "This bill establishes the Innovation Fund, a grant program administered by the Secretary of Housing and Urban Development to support eligible entities that have demonstrated an improvement in local housing supply growth. Eligible entities include metropolitan cities, urban counties, and units of general local government or Indian tribes that meet the Secretary’s criteria for housing supply growth, as determined through a publicly commented methodology.",
+   "Eligible entities may use grant funds for activities such as housing development, infrastructure improvements, and initiatives that increase attainable housing supply, including changes to zoning, parking requirements, and building regulations. The Secretary is required to award at least 25 grants annually, with amounts ranging from $250,000 to $10,000,000, prioritizing entities that demonstrate innovative housing policies and significant improvements in housing supply growth.",
+   "The bill authorizes $200,000,000 annually for fiscal years 2027 through 2031, adjusted for inflation. It also specifies that grants for certain activities will be treated similarly to those under the Community Development Block Grant program. The bill does not authorize the Secretary to mandate or preempt local zoning or land use policies."
+  ]
+ },
+ "119-s-3160": {
+  "date": "2026-12-07T05:47:12.721Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These exercises are intended to assess the economic impacts of Department of Defense decisions during crises and conflict, and to evaluate the economic tools available to the United States Government to augment Department of Defense capabilities in competition, crisis, and conflict.\""
+  ],
+  "summary": [
+   "The bill requires the Secretary of Defense to invite representatives from federal departments and agencies focused on economic issues, as well as private sector representatives, to participate in unclassified Department of Defense tabletop exercises. These exercises are intended to assess the economic impacts of Department of Defense decisions during crises and conflict, and to evaluate the economic tools available to the United States Government to augment Department of Defense capabilities in competition, crisis, and conflict.",
+   "The Secretary of Defense is also required to provide a briefing to the congressional defense committees by December 31, 2025, on current and planned efforts to include representatives from federal economic agencies and the private sector in these tabletop exercises."
+  ]
+ },
+ "119-s-3137": {
+  "date": "2026-12-07T05:50:11.607Z",
+  "problems": [
+   "not supported by the bill text: \"[1] The bill amends the United States Housing Act of 1937 to establish a Low-Income Veteran Rental Assistance Program. This program provides rental assistance to qualified veteran families, defined as veterans or families headed by veterans with income levels that vary annually, starting at 50 percent of the applicable income limitation for extremely low-income families in fiscal year 2026 and increasing to 100 percent of the area median income for continuing eligibility.\""
+  ],
+  "summary": [
+   "The bill amends the United States Housing Act of 1937 to establish a Low-Income Veteran Rental Assistance Program. This program provides rental assistance to qualified veteran families, defined as veterans or families headed by veterans with income levels that vary annually, starting at 50 percent of the applicable income limitation for extremely low-income families in fiscal year 2026 and increasing to 100 percent of the area median income for continuing eligibility.",
+   "The program requires public housing agencies to ensure access to assistance for qualified veteran families and prohibits discrimination against voucher holders based on their veteran status. It also mandates the verification of veteran status through an electronic process and allows for the exclusion of veteran disability benefits from income calculations. The bill authorizes permanent funding for the program, beginning in fiscal year 2026, and permits service fees to public housing agencies to cover administrative costs associated with assisting qualified veteran families."
+  ]
+ },
+ "119-s-3144": {
+  "date": "2026-12-07T05:51:02.656Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not impose numerical limits on the number of veterans who may be eligible for benefits under its provisions.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Homeland Security to establish a veterans visa program that allows eligible veterans who have been removed from the United States to return as lawful permanent residents. It also provides for the adjustment of status for eligible veterans currently in the United States. The program applies to noncitizen veterans who were not removed based on a conviction for a crime of violence or a crime endangering national security with a prison term of at least five years.",
+   "The bill prohibits the removal of noncitizen veterans or service members from the United States unless they have been convicted of a crime of violence. It also allows eligible veterans to apply for naturalization through service in the Armed Forces and ensures they are eligible for military and veterans benefits. The Secretary is required to identify noncitizen service members and veterans at risk of removal and to annotate their immigration records accordingly.",
+   "Regulations implementing the provisions of this bill must be promulgated within 90 days of enactment. The bill does not impose numerical limits on the number of veterans who may be eligible for benefits under its provisions."
+  ]
+ },
+ "119-s-3130": {
+  "date": "2026-12-07T05:53:34.391Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program aims to support eligible entities in developing, implementing, and evaluating approaches and methodologies for prospective randomized control trials focused on neurorehabilitation treatments for chronic mild traumatic brain injury (mTBI) in veterans.\""
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of Veterans Affairs to establish a grant program known as the TBI Innovation Grant Program. The program aims to support eligible entities in developing, implementing, and evaluating approaches and methodologies for prospective randomized control trials focused on neurorehabilitation treatments for chronic mild traumatic brain injury (mTBI) in veterans.",
+   "Eligible entities include nonprofit organizations, academic institutions engaged in TBI research, non-Department of Veterans Affairs health care providers with neurorehabilitative expertise, and other entities determined appropriate by the Secretary. Funds must be used for activities such as designing novel treatments, conducting clinical studies, providing training, and establishing partnerships. The Secretary may not award any eligible entity more than $5,000,000 per fiscal year.",
+   "The Secretary is required to ensure coordination with existing mental health services and to submit annual reports to Congress. The grant program is authorized to be funded with $30,000,000 over fiscal years 2026 through 2028, and the program will terminate three years after enactment."
+  ]
+ },
+ "119-s-3104": {
+  "date": "2026-12-07T06:19:44.325Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These amendments are intended to conform the sentencing guidelines with the updated legal standard for the death penalty, as established by the bill.\""
+  ],
+  "summary": [
+   "This bill amends federal law to make ideologically motivated crimes eligible for the death penalty. Specifically, it adds a new provision to Section 3592(c) of title 18, United States Code, which defines circumstances under which the death penalty may be imposed. The amendment introduces an 'ideological motive' criterion, which includes targeting a victim based on their actual or perceived political or religious beliefs, affiliation, expression, or activity, or acting to promote, retaliate against, influence, protest, or make a public statement concerning any political or religious belief, practice, institution, group, ideology, event, or public figure.",
+   "The bill also requires the United States Sentencing Commission to amend the United States Sentencing Commission Guidelines Manual to align with the new statutory provision. These amendments are intended to conform the sentencing guidelines with the updated legal standard for the death penalty, as established by the bill. The changes apply to federal sentencing procedures and do not address state laws or other legal frameworks outside of the federal code."
+  ]
+ },
+ "119-hr-5913": {
+  "date": "2026-12-07T06:30:55.542Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Revised Statutes of the United States to increase the maximum aggregate amount of investments that national banking associations may make to promote the public welfare from 15 percent to 20 percent of their capital and surplus.\"",
+   "not supported by the bill text: \"[2] It also amends the Federal Reserve Act to increase the maximum aggregate amount of investments that State member banks may make for the same purpose from 15 percent to 20 percent of their capital and surplus.\""
+  ],
+  "summary": [
+   "This bill amends the Revised Statutes of the United States to increase the maximum aggregate amount of investments that national banking associations may make to promote the public welfare from 15 percent to 20 percent of their capital and surplus.",
+   "It also amends the Federal Reserve Act to increase the maximum aggregate amount of investments that State member banks may make for the same purpose from 15 percent to 20 percent of their capital and surplus.",
+   "These amendments apply to both national banking associations and State member banks, and are made through changes to specific statutory provisions related to permissible investments."
+  ]
+ },
+ "119-hr-5916": {
+  "date": "2026-12-07T06:46:39.176Z",
+  "problems": [
+   "not supported by the bill text: \"Additionally, the bill amends the Violence Against Women Act of 1994 to include the new grant program under protections for victims of domestic violence.\""
+  ],
+  "summary": [
+   "This bill amends Title II of the LEGACY Act of 2003 to establish a grant program for owners of intergenerational dwelling units. The program requires the Secretary to provide grants to cover costs related to employing service coordinators, facilitating outreach to intergenerational families, planning and providing services, and retrofitting and maintaining existing spaces within the property for these services.",
+   "Eligible owners must submit applications to the Secretary, who will determine the requirements for such applications. Outreach efforts must be conducted in coordination with local kinship navigator programs or comparable state programs, where possible. The bill authorizes appropriations for the program for fiscal years 2026 through 2030.",
+   "Additionally, the bill amends the Violence Against Women Act of 1994 to include the new grant program under protections for victims of domestic violence. The Secretary of Housing and Urban Development is required to submit a report to Congress within two years of enactment, evaluating the effectiveness of the grant program and making recommendations for legislative improvements."
+  ]
  }
 }
