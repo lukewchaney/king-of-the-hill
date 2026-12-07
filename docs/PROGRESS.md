@@ -78,6 +78,14 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-07 (midday, 11:39-13:40 ET; user: "continue running summaries for the next two hours")
+- Local summaries, 2 h: 747 posted (last push 3b9cece), 57 held back by the check, 150 needed one rewrite, 52 no text
+  yet; ~9 s/bill (a stretch of short bills; GovInfo-first text fetch).
+- Spot-check against GovInfo: hr-4018 (seabed minerals: expedited licences/permits, mapping plan) OK; hr-4942 (quantum
+  readiness reports, initial within 1 year) OK; hr-5092 (repeals Home Rule Act sec. 740, President's emergency
+  control of DC police) OK; s-2676 was correctly held back by the check (stated an intent not in the text).
+- Live flag-4 count after the run: 8,774 (the last 147 arrive with the next GitHub run). Roughly 4,100 bills are left.
+
 ### 2026-12-07 (overnight, 22:27-08:58 ET; user: "continue running bill summaries overnight")
 - 21:25-22:27 first try: 26 posted at ~141 s/bill (congress.gov hung on about every second request, 30 s each even
   with the GovInfo backup). Fix eb27bd2: GovInfo FIRST, congress.gov only when GovInfo has no text, and a quick skip
