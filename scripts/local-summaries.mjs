@@ -91,16 +91,17 @@ async function govinfoText(congress, type, number) {
 /** null = no text published yet; throws when congress.gov is busy (try again later). */
 async function billText(id) {
   const [congress, type, number] = id.split('-');
+  // GovInfo first: congress.gov hung on about every second request for hours (2026-12-06), 30 s each.
+  const g = await govinfoText(congress, type, number).catch(() => null);
+  if (g) return g;
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(`https://api.congress.gov/v3/bill/${congress}/${type}/${number}/text?format=json&api_key=${KEY}`, {
       signal: AbortSignal.timeout(30_000),
     }).catch((e) => ({ ok: false, status: 599, e }));
     if (res.status === 404) return null;
     if (!res.ok) {
-      // congress.gov sometimes stops answering for hours (2026-12-06): take the newest text straight from GovInfo.
-      const g = await govinfoText(congress, type, number).catch(() => null);
-      if (g) return g;
-      if (attempt >= 4) throw new Error(`congress.gov HTTP ${res.status}`);
+      // GovInfo had no text either, so this is most likely a bill with no text yet: don't spend minutes retrying.
+      if (attempt >= 2 || res.status === 599) throw new Error(`congress.gov HTTP ${res.status}`);
       await sleep(attempt * 20_000); // includes the 5,000 requests/hour limit
       continue;
     }
