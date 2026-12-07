@@ -6878,5 +6878,153 @@
    "This bill amends the Diplomatic Security Act to modify the requirements for congressional notifications related to decisions to re-open high risk, high threat diplomatic posts. Specifically, it requires that such notifications include a detailed explanation of the national security value of re-opening the post.",
    "The amendment applies to paragraph (1) of section 105(b) of the Diplomatic Security Act. It does not alter other provisions of the Act or impose additional requirements beyond the inclusion of the explanation regarding national security value."
   ]
+ },
+ "119-hr-5033": {
+  "date": "2026-12-07T18:21:32.553Z",
+  "problems": [
+   "not supported by the bill text: \"This bill amends the United States Housing Act of 1937 to allow the Secretary of Housing and Urban Development to require owners of dwelling units receiving housing assistance to maintain a comfortable and safe temperature level ranging from 71 to 81 degrees Fahrenheit.\""
+  ],
+  "summary": [
+   "This bill amends the United States Housing Act of 1937 to allow the Secretary of Housing and Urban Development to require owners of dwelling units receiving housing assistance to maintain a comfortable and safe temperature level ranging from 71 to 81 degrees Fahrenheit. This applies to public housing and project-based assistance programs.",
+   "The bill also amends the Housing Act of 1959 to allow the Secretary to require owners of supportive housing for the elderly to maintain the same temperature range in each unit. Additionally, it permits the use of Capital Fund or Operating Fund amounts to ensure temperature levels are maintained in public housing units."
+  ]
+ },
+ "119-hr-4980": {
+  "date": "2026-12-07T18:24:02.873Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The system is designed to include multiple components aimed at improving prevention, detection, and response to vector-borne diseases.\""
+  ],
+  "summary": [
+   "This bill establishes a comprehensive national vector-borne disease prevention system under the authority of the Secretary of Health and Human Services. The system is designed to include multiple components aimed at improving prevention, detection, and response to vector-borne diseases.",
+   "The system includes a professional vector identification service, an artificial intelligence-enhanced early warning system, insurance claims surveillance, syndromic surveillance, comprehensive public education, and national strategic alignment. Each component has specific functions, such as providing information on disease vectors, predicting disease activity, monitoring emergency room visits, and delivering targeted prevention messaging.",
+   "The system also includes a national strategic alignment component that supports a target of a 25 percent reduction in Lyme disease by 2035 and enhances military readiness through early detection and ecosystem health."
+  ]
+ },
+ "119-hjres-115": {
+  "date": "2026-12-07T18:24:49.863Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The resolution is enacted pursuant to section 740(b) of the District of Columbia Home Rule Act, which provides the authority to terminate the emergency as determined by the President in the referenced Executive Order.\""
+  ],
+  "summary": [
+   "This joint resolution terminates the emergency declared by the President on August 11, 2025, in the Executive Order titled 'Declaring a crime emergency in the District of Columbia.'",
+   "The resolution is enacted pursuant to section 740(b) of the District of Columbia Home Rule Act, which provides the authority to terminate the emergency as determined by the President in the referenced Executive Order.",
+   "The resolution does not address the conditions under which the emergency was declared, nor does it alter the authority of the President or the Mayor of the District of Columbia under section 740 of the District of Columbia Home Rule Act."
+  ]
+ },
+ "119-hres-650": {
+  "date": "2026-12-07T18:26:14.441Z",
+  "problems": [
+   "not supported by the bill text: \"[1] ...which was ordered by former President Donald J. Trump.\"",
+   "not supported by the bill text: \"[3] ...citing the state's history of voting rights violations and the targeting of districts where people of color elect people of color as consistent with that history.\""
+  ],
+  "summary": [
+   "This resolution condemns the congressional redistricting in Texas, which is described as unconstitutional and racist, and which was ordered by former President Donald J. Trump. It references a communique from the Department of Justice's Civil Rights Division, which expressed concerns about the racial gerrymandering of specific districts and called for their correction by the state of Texas.",
+   "The resolution also notes the Texas Attorney General's response denying that the legislature passed race-based electoral districts and includes testimony from a state senator who stated that districts were drawn in a race-blind manner. It further highlights Texas' history of unconstitutional racial discrimination against people of color, particularly regarding voting rights.",
+   "The resolution concludes by expressing the House of Representatives' unequivocal condemnation of the redistricting in Texas, citing the state's history of voting rights violations and the targeting of districts where people of color elect people of color as consistent with that history."
+  ]
+ },
+ "119-hr-4959": {
+  "date": "2026-12-07T18:27:28.631Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The repeal removes an exception that had previously been in place, which related to protected speech activities. The bill does not replace this provision with any new language or requirements.\""
+  ],
+  "summary": [
+   "This bill amends section 237 of the Immigration and Nationality Act by repealing a specific provision found in section 237(a)(4)(C).",
+   "The repeal removes an exception that had previously been in place, which related to protected speech activities. The bill does not replace this provision with any new language or requirements.",
+   "The change applies to the legal framework governing the removal of noncitizens under the Immigration and Nationality Act, specifically affecting the criteria used for removal based on certain activities."
+  ]
+ },
+ "119-hr-4956": {
+  "date": "2026-12-07T18:28:25.606Z",
+  "problems": [
+   "says what the bill does not do: \"The text of the bill does not alter other provisions related to the Commission of Fine Arts, such as the appointment process for the remaining members or the overall responsibilities of the Commission.\""
+  ],
+  "summary": [
+   "This bill amends title 40, United States Code, to require that a majority of the members of the Commission of Fine Arts be residents of the District of Columbia. The amendment modifies the appointment process by specifying that a majority of the members must be District of Columbia residents before being appointed by the President.",
+   "The change takes effect one year after the enactment of the bill. The text of the bill does not alter other provisions related to the Commission of Fine Arts, such as the appointment process for the remaining members or the overall responsibilities of the Commission."
+  ]
+ },
+ "119-hr-4945": {
+  "date": "2026-12-07T18:28:50.631Z",
+  "problems": [
+   "the number \"2026\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of Education to award competitive grants to eligible entities for the creation of new agricultural education programs in secondary schools. The grants may not exceed five years in duration and are limited to a maximum of $100,000 per eligible entity.",
+   "Eligible entities must submit applications that include details on program coordination, budgeting, and how the grant will benefit students, including special populations. The use of funds is restricted to curriculum development, equipment purchases, and other eligible costs determined by the Secretary.",
+   "Recipients of grants are required to conduct independent evaluations and submit annual reports to the Secretary, including performance data disaggregated by student subgroups and special populations. The bill authorizes $5,000,000 to be appropriated for fiscal years 2026 through 2028."
+  ]
+ },
+ "119-hr-4937": {
+  "date": "2026-12-07T18:29:29.265Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new programs, allocate funds, or impose specific requirements beyond codifying the existing memorandum.\""
+  ],
+  "summary": [
+   "This bill codifies the Presidential Memorandum of January 12, 2017, which relates to promoting diversity and inclusion in national parks, national forests, and other public lands and waters. The memorandum is given the force and effect of law through this legislation.",
+   "The provisions of the memorandum are incorporated into law, ensuring that federal agencies manage public lands and waters in a manner that promotes diversity and inclusion. The bill does not establish new programs, allocate funds, or impose specific requirements beyond codifying the existing memorandum."
+  ]
+ },
+ "119-hr-4938": {
+  "date": "2026-12-07T18:30:41.003Z",
+  "problems": [
+   "says what the bill does not do: \"It does not alter other aspects of the Commissioner's role or responsibilities as outlined in the original statute.\""
+  ],
+  "summary": [
+   "This bill amends the Act of June 13, 1888, entitled 'An act to establish a department of Labor,' by adding a provision related to the removal of the Commissioner of Labor Statistics. Specifically, it requires that the Commissioner may be removed only if there is proof of inefficiency, neglect of duty, or malfeasance in office.",
+   "The amendment modifies the conditions under which the Commissioner can be removed, limiting removal to cases where there is evidence of inefficiency, neglect of duty, or malfeasance in office. It does not alter other aspects of the Commissioner's role or responsibilities as outlined in the original statute."
+  ]
+ },
+ "119-hr-4873": {
+  "date": "2026-12-07T18:32:37.379Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not alter or amend the content of the executive order.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14319, which relates to preventing 'woke AI' in the Federal Government. The order is given the force and effect of law through this legislation.",
+   "The bill does not alter or amend the content of the executive order. It merely provides legal authority for the order to be enforced as if it were a statute."
+  ]
+ },
+ "119-hres-633": {
+  "date": "2026-12-07T18:33:01.860Z",
+  "problems": [
+   "not supported by the bill text: \"It also references his involvement in drafting the Boston Plan in 1787, which proposed the resettlement of African Americans to Africa,\""
+  ],
+  "summary": [
+   "This resolution recognizes Prince Hall for his contributions as a Revolutionary Era activist, Masonic leader, and his lasting impact in the African-American fight for justice. It highlights his role in founding the African Lodge #1, later renamed African Lodge No. 459, after being denied entry to an all-White Masonic lodge in 1775. The resolution acknowledges his leadership as the \"Worshipful Master\" of the lodge and his recognition as the \"Father of Black Freemasonry.\"",
+   "The resolution notes Prince Hall's advocacy for the abolition of slavery, his petition to the Massachusetts government in 1777 to abolish slavery, and his efforts to secure rights for Black individuals, including citizenship, education, and economic advancement. It also references his involvement in drafting the Boston Plan in 1787, which proposed the resettlement of African Americans to Africa, and his petition in 1788 to protect Black sailors from being kidnapped and sold into slavery."
+  ]
+ },
+ "119-sres-368": {
+  "date": "2026-12-07T18:36:38.202Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The resolution designates August 11, 2025, as 'Hip Hop Celebration Day,' August 2025 as 'Hip Hop Recognition Month,' and November 2025 as 'Hip Hop History Month.' These designations are intended to commemorate the continuation of the semicentennial of hip hop and recognize its cultural significance.\""
+  ],
+  "summary": [
+   "The resolution designates August 11, 2025, as 'Hip Hop Celebration Day,' August 2025 as 'Hip Hop Recognition Month,' and November 2025 as 'Hip Hop History Month.' These designations are intended to commemorate the continuation of the semicentennial of hip hop and recognize its cultural significance.",
+   "The resolution acknowledges the origins of hip hop, noting the event on August 11, 1973, at the 'Back To School Jam' in the Bronx, New York, where Clive 'DJ Kool Herc' Campbell introduced his innovative style of disc jockeying. It highlights the evolution of hip hop into a global cultural phenomenon and its influence from various musical genres across the United States.",
+   "The resolution encourages Senators and local governments to commemorate the anniversary of hip hop and support activities that recognize its historic milestone and cultural legacy, including building partnerships with local hip hop entities and other members of the creative arts and music communities."
+  ]
+ },
+ "119-s-2676": {
+  "date": "2026-12-07T18:39:15.822Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The network aims to track and catalog biotechnology capabilities, facilitate researcher access to experimental resources, and promote collaboration on data standards and best practices.\""
+  ],
+  "summary": [
+   "This bill authorizes the Director of the National Science Foundation to establish a cloud laboratory network pilot program. The program requires coordination between cloud laboratories operated by the NSF and other entities, including private industry, government laboratories, and academic institutions. The network aims to track and catalog biotechnology capabilities, facilitate researcher access to experimental resources, and promote collaboration on data standards and best practices.",
+   "The bill establishes a phased implementation plan, including the creation of a cloud laboratory advisory board to guide the program. It authorizes grant awards for the development and operation of cloud laboratories, with specific deadlines for establishment and operational readiness. The program includes provisions for data storage, access, and security, as well as mechanisms for engaging industry and academic institutions.",
+   "The bill requires the Director to submit implementation and progress reports to Congress and outlines a 12-year sunset period for the program. It also includes provisions for ensuring equitable access to cloud laboratory infrastructure and data, as well as considerations for cybersecurity, biosecurity, and research security."
+  ]
+ },
+ "119-s-2653": {
+  "date": "2026-12-07T18:39:40.345Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends title 23, United States Code, to allow the Secretary of Transportation to permit the installation and use of electric vehicle charging stations at rest areas on the Interstate System, provided that such infrastructure is consistent with section 109(s) of title 23.\""
+  ],
+  "summary": [
+   "This bill amends title 23, United States Code, to allow the Secretary of Transportation to permit the installation and use of electric vehicle charging stations at rest areas on the Interstate System, provided that such infrastructure is consistent with section 109(s) of title 23. This provision applies specifically to passenger automobiles as defined in section 32901(a) of title 49.",
+   "The bill also includes a savings clause, which clarifies that no other commercial activities on Interstate System rights-of-way are permitted under this provision except for the charging of electric vehicles. Additional conforming amendments are made to the Congestion Mitigation and Air Quality Improvement Program and Jason's Law to align references with the changes made to electric vehicle charging infrastructure provisions."
+  ]
  }
 }
