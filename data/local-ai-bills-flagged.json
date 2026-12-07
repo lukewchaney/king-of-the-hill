@@ -5409,5 +5409,47 @@
    "This bill specifies that the Council on American-Islamic Relations (CAIR) shall not be treated as an organization described in section 501(c)(3) of the Internal Revenue Code of 1986. This classification would normally grant CAIR tax-exempt status as a charitable organization.",
    "The bill applies to taxable years ending after the date of its enactment. It does not address any other provisions of law or modify the tax treatment of any other organizations."
   ]
+ },
+ "119-hr-6817": {
+  "date": "2026-12-07T03:09:48.819Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program aims to increase access to mental health and substance use services for rural medically underserved populations and individuals in farming, fishing, and forestry occupations.\""
+  ],
+  "summary": [
+   "This bill amends Title III of the Public Health Service Act to establish a grant program for home-based telemental health care services. The program aims to increase access to mental health and substance use services for rural medically underserved populations and individuals in farming, fishing, and forestry occupations.",
+   "Eligible entities, defined as public or nonprofit private telemental health provider networks, may receive grants to deliver home-based telemental health services. Funds may also be used to develop metrics for evaluating service quality and impact, and to support infrastructure such as broadband access and necessary technology for delivering care.",
+   "The Secretary of Health and Human Services is required to submit reports to congressional committees on the impact and quality of care of home-based telemental health services. Up to $10,000,000 per fiscal year from 2025 through 2029 may be allocated for this program."
+  ]
+ },
+ "119-s-3480": {
+  "date": "2026-12-07T03:15:11.109Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not provide alternative mechanisms or requirements for the Medicare program in place of the WISeR model.\""
+  ],
+  "summary": [
+   "This bill prohibits the Secretary of Health and Human Services from implementing the WISeR model under the Medicare program. The WISeR model is described in a notice titled 'Medicare Program; Implementation of Prior Authorization for Select Services for the Wasteful and Inappropriate Services Reduction (WISeR) Model' published in the Federal Register on July 1, 2025.",
+   "The prohibition applies not only to the specific model outlined in the notice but also to any substantially similar model that may be developed in the future. The bill does not provide alternative mechanisms or requirements for the Medicare program in place of the WISeR model."
+  ]
+ },
+ "119-hr-6692": {
+  "date": "2026-12-07T03:17:57.047Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, if there is a lapse in appropriations for any Federal agency or department during a session of Congress due to a failure to enact a regular appropriations bill or continuing resolution, the rate of pay for each Member of Congress during that session would be reduced to one dollar per day.\""
+  ],
+  "summary": [
+   "This bill, known as the \"Failed to Uphold the Budget? Allowance: Reduced Act\" or the \"FUBAR Act,\" establishes a reduction in the pay of Members of Congress under certain conditions. Specifically, if there is a lapse in appropriations for any Federal agency or department during a session of Congress due to a failure to enact a regular appropriations bill or continuing resolution, the rate of pay for each Member of Congress during that session would be reduced to one dollar per day.",
+   "The term \"Member of Congress\" is defined as an individual serving in a position under subparagraphs (A), (B), or (C) of section 601(a) of the Legislative Reorganization Act of 1946. The provisions of this bill apply to days occurring after the date of the next regularly scheduled general election for Federal office held after the enactment of this Act."
+  ]
+ },
+ "119-hr-6699": {
+  "date": "2026-12-07T03:21:28.965Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The grants are intended to help these stations acquire and operate technology and equipment to mitigate such interference.\""
+  ],
+  "summary": [
+   "This bill directs the Federal Communications Commission (FCC) to establish a program to provide grants on a competitive basis to eligible radio stations that experience harmful interference from radio transmissions originating in Cuba. The grants are intended to help these stations acquire and operate technology and equipment to mitigate such interference.",
+   "Eligibility for the grants is limited to licensees of covered radio stations, which are defined as AM or FM radio stations with a small coverage area, not affiliated with any radio network or government entity, and experiencing harmful interference from Cuban transmissions. The FCC will determine the specific terms and conditions for the use of grant funds, ensuring that the technology and equipment acquired do not cause harmful interference to other spectrum users.",
+   "The operation of technology and equipment acquired with grant funds, in accordance with the FCC's specified terms and conditions, will be treated as compliant with the Communications Act of 1934, its regulations, and the station's license."
+  ]
  }
 }
