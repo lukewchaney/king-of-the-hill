@@ -6354,5 +6354,79 @@
    "This bill amends title 49, United States Code, to modify the definition of 'transporting gas' by excluding certain movements of gas within or near a plant. Specifically, it removes the previous exclusion related to gathering gas in rural areas outside designated nonrural areas, and instead introduces new exclusions related to plant operations.",
    "The bill excludes from the definition of 'transporting gas' the movement of gas by the owner or operator of a plant for use as a fuel, a feedstock, or for any other purpose that directly supports plant operations. This exclusion applies to gas moved through in-plant piping systems located entirely on the grounds of the plant, or through transfer piping systems that extend less than 1 mile in length outside the grounds of the plant."
   ]
+ },
+ "119-s-2949": {
+  "date": "2026-12-07T12:07:04.356Z",
+  "problems": [
+   "not supported by the bill text: \"The bill also adjusts the applicable years for the coinsurance requirement, changing the period from through 2026 to through 2025, and sets the coinsurance requirement for 2026 and each subsequent year at 100 percent.\""
+  ],
+  "summary": [
+   "This bill amends title XVIII of the Social Security Act to eliminate the coinsurance requirement for certain colorectal cancer screening tests under the Medicare program.",
+   "It modifies section 1833(dd) of the Social Security Act by removing the requirement that the coinsurance applies before January 1, 2030.",
+   "The bill also adjusts the applicable years for the coinsurance requirement, changing the period from through 2026 to through 2025, and sets the coinsurance requirement for 2026 and each subsequent year at 100 percent."
+  ]
+ },
+ "119-s-2940": {
+  "date": "2026-12-07T12:15:07.689Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Internal Revenue Code of 1986 to modify the definition of employment under the Federal Insurance Contribution Act (FICA) and the Social Security Act. Specifically, it excludes service performed by F-1 visa holders participating in optional practical training (OPT) from being considered employment for the purposes of these acts.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to modify the definition of employment under the Federal Insurance Contribution Act (FICA) and the Social Security Act. Specifically, it excludes service performed by F-1 visa holders participating in optional practical training (OPT) from being considered employment for the purposes of these acts.",
+   "The amendments apply to service performed by aliens present in the United States as nonimmigrants described in section 101(a)(15)(F)(i) of the Immigration and Nationality Act who are participating in OPT. These changes take effect for services performed in calendar months beginning after the date of enactment of this Act."
+  ]
+ },
+ "119-s-2935": {
+  "date": "2026-12-07T12:50:43.727Z",
+  "problems": [
+   "says what the bill does not do: \"The bill also preempts any State or local law, policy, or regulation that conflicts with its provisions and includes a severability clause to ensure that the invalidation of any part of the bill does not affect the rest.\""
+  ],
+  "summary": [
+   "This bill prohibits State and local law enforcement officers from arresting, detaining, or otherwise depriving a foreign national of liberty based solely on a warrant, indictment, summons, or other process issued by the International Criminal Court (ICC). It also prohibits cooperation with or assistance to the ICC in effectuating such actions, as well as the use of State or local funds, facilities, personnel, or equipment for these purposes.",
+   "The bill includes an exception allowing such actions if Congress enacts specific legislation authorizing cooperation with the ICC in a particular case or if the President certifies to Congress that such cooperation is essential to a declared national security interest and issues a specific written authorization. The bill also preempts any State or local law, policy, or regulation that conflicts with its provisions and includes a severability clause to ensure that the invalidation of any part of the bill does not affect the rest."
+  ]
+ },
+ "119-s-2927": {
+  "date": "2026-12-07T12:55:18.461Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These units are intended to support the provision of essential cancer screening services in rural and underserved areas.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to authorize the Secretary of Health and Human Services, through the Administrator of the Health Resources and Services Administration, to award grants, contracts, or cooperative agreements for the establishment of new mobile cancer screening units. These units are intended to support the provision of essential cancer screening services in rural and underserved areas.",
+   "Eligible entities include nonprofit hospitals, Federally-qualified health centers, academic health centers, health systems, and consortia of such entities. Funds may be used for purchasing commercial vehicles, acquiring imaging technology, purchasing digital tools, and covering other essential startup or operational costs. Awards may not exceed $2,000,000 per entity.",
+   "The Secretary is required to prioritize applicants based on potential impact on patient mortality and screening gaps, service to underserved populations, and the ability to provide comprehensive follow-up care within 90 minutes. Recipients must contribute non-Federal matching funds equal to at least one-third of the award amount. The Secretary must submit a report to Congress within four years of enactment, including data on patient screening and program impact."
+  ]
+ },
+ "119-hr-5581": {
+  "date": "2026-12-07T13:15:34.518Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill prohibits State laws from imposing requirements regarding the wearing of uniforms by Federal law enforcement officers. It ensures that such officers are not subject to State regulations on uniform appearance or dress.\""
+  ],
+  "summary": [
+   "This bill prohibits State laws from imposing requirements regarding the wearing of uniforms by Federal law enforcement officers. It ensures that such officers are not subject to State regulations on uniform appearance or dress.",
+   "The term 'Federal law enforcement officer' is defined in accordance with section 115(c) of title 18, United States Code, and includes officers or employees responsible for enforcing immigration laws as defined in the Immigration and Nationality Act.",
+   "Any legal proceeding against a Federal law enforcement officer for violating a State law that conflicts with this provision may not continue after the enactment of this Act."
+  ]
+ },
+ "119-hres-769": {
+  "date": "2026-12-07T13:36:48.971Z",
+  "problems": [
+   "describes the bill's progress in Congress: \"The resolution is introduced in the House of Representatives and is referred to the Committee on Foreign Affairs for further consideration.\"",
+   "says what the bill does not do: \"It does not establish new legal obligations or funding mechanisms, but rather serves as a formal statement of congressional position on the issue.\""
+  ],
+  "summary": [
+   "The resolution affirms the right of the State of Palestine to exist and to become a nation state at a future time. It recognizes the two-state solution as the only path to lasting peace in the region. The resolution also explicitly rejects any calls for the destruction of Palestine.",
+   "The resolution is introduced in the House of Representatives and is referred to the Committee on Foreign Affairs for further consideration. It does not establish new legal obligations or funding mechanisms, but rather serves as a formal statement of congressional position on the issue."
+  ]
+ },
+ "119-hr-5558": {
+  "date": "2026-12-07T13:52:32.005Z",
+  "problems": [
+   "not supported by the bill text: \"The bill does not specify the date of enactment but refers to the date of introduction in the House on September 23, 2025, as a reference point for its effective date.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to increase the exclusion limit for dependent care assistance programs. Specifically, it raises the annual exclusion limit from $7,500 (or $3,750 for married individuals filing separately) to $10,500, with half of that amount applicable to married individuals filing separately.",
+   "The amendments apply to amounts paid or incurred in calendar years beginning after the date of the enactment of this Act. The bill does not specify the date of enactment but refers to the date of introduction in the House on September 23, 2025, as a reference point for its effective date."
+  ]
  }
 }
