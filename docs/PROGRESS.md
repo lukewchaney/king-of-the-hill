@@ -78,10 +78,17 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-06 (evening, 18:12-21:25 ET; user: "until 10pm", then "continue running bill summaries overnight")
+- Local summaries: 96 posted (push 8809614), 12 held back, 30 needed one rewrite, 63 no text yet; ~99 s/bill because
+  congress.gov timed out again (12+ bills skipped after ~4 min each). Stopped early to add a fix and restart overnight.
+- FIX scripts/local-summaries.mjs: when congress.gov does not answer, the bill text now comes from GovInfo's link
+  service (https://www.govinfo.gov/link/bills/119/<type>/<num>?link-type=html -> newest text; version + date read
+  from the text header). Tested on hr-6728, s-3480, hr-7690, hres-954, hr-1.
+
 ### 2026-12-06 (day, 10:48-15:27 ET; user: "continue running bill summaries until 4pm", then "pause the task for now")
 - Local summaries, paused by the user after 4.65 h: 114 posted (push 3f66e28), 15 held back by the check, 22 needed one
   rewrite, 60 no text yet. Very slow (~130 s/bill): the congress.gov bill-text API stopped answering (requests time out
-  at 30-40 s; 15 bills skipped after ~4 min of retries each) while the GPU sat idle. Not spot-checked (paused).
+  at 30-40 s; 15 bills skipped after ~4 min of retries each) while the GPU sat idle. Spot-checked later (hr-6773, hr-6830, hr-6897, s-3531): all accurate vs GovInfo.
   Possible fix if it continues: fetch the text from GovInfo directly when congress.gov times out.
 
 ### 2026-12-06 (overnight, 00:24-08:58 ET; user: "do bill summaries overnight (until 9am)")

@@ -72,6 +72,22 @@ const decode = (s) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+/** Backup source: GovInfo's link service redirects to the newest published text. null = not found there. */
+async function govinfoText(congress, type, number) {
+  const res = await fetch(`https://www.govinfo.gov/link/bills/${congress}/${type}/${number}?link-type=html`, {
+    headers: UA, signal: AbortSignal.timeout(60_000),
+  });
+  if (!res.ok) return null;
+  const full = decode(await res.text());
+  if (full.length <= 200) return null;
+  const version = (full.match(/\[[^\]]*? ((?:Introduced|Reported|Engrossed|Enrolled|Received|Referred|Placed|Public Print|Agreed)[^\]]*?) \([A-Z]+\)\]/) ?? [])[1] ?? '';
+  const d = full.slice(0, 1500).match(new RegExp(`(${MONTHS.join('|')}) (\\d{1,2}), (\\d{4})`));
+  const date = d ? `${d[3]}-${String(MONTHS.indexOf(d[1]) + 1).padStart(2, '0')}-${d[2].padStart(2, '0')}` : '';
+  return { text: full.slice(0, MAX_CHARS), cut: full.length > MAX_CHARS, version, date };
+}
+
 /** null = no text published yet; throws when congress.gov is busy (try again later). */
 async function billText(id) {
   const [congress, type, number] = id.split('-');
@@ -81,6 +97,9 @@ async function billText(id) {
     }).catch((e) => ({ ok: false, status: 599, e }));
     if (res.status === 404) return null;
     if (!res.ok) {
+      // congress.gov sometimes stops answering for hours (2026-12-06): take the newest text straight from GovInfo.
+      const g = await govinfoText(congress, type, number).catch(() => null);
+      if (g) return g;
       if (attempt >= 4) throw new Error(`congress.gov HTTP ${res.status}`);
       await sleep(attempt * 20_000); // includes the 5,000 requests/hour limit
       continue;
