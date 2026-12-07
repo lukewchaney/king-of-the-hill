@@ -6428,5 +6428,180 @@
    "This bill amends the Internal Revenue Code of 1986 to increase the exclusion limit for dependent care assistance programs. Specifically, it raises the annual exclusion limit from $7,500 (or $3,750 for married individuals filing separately) to $10,500, with half of that amount applicable to married individuals filing separately.",
    "The amendments apply to amounts paid or incurred in calendar years beginning after the date of the enactment of this Act. The bill does not specify the date of enactment but refers to the date of introduction in the House on September 23, 2025, as a reference point for its effective date."
   ]
+ },
+ "119-s-2974": {
+  "date": "2026-12-07T17:02:59.943Z",
+  "problems": [
+   "not supported by the bill text: \"The bill requires the Secretary of the Treasury to confirm the validity of temporary work authorizations in coordination with the Secretary of Homeland Security for individuals claiming tax credits.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to require individuals claiming the child tax credit, earned income credit, savers credit, and related benefits to have a valid social security number. It also introduces a temporary work-authorized social security number for individuals with temporary work authorization issued by the Department of Homeland Security. This number is valid only for the employment and period specified by the Department of Homeland Security.",
+   "The bill requires the Secretary of the Treasury to confirm the validity of temporary work authorizations in coordination with the Secretary of Homeland Security for individuals claiming tax credits. It also establishes penalties for claiming tax credits based on expired or invalid temporary work authorizations, with penalties equal to the greater of the amount of the credit claimed or $5,000. These provisions apply to taxable years beginning after December 31, 2026.",
+   "The bill modifies requirements for including social security numbers on tax returns for various credits and benefits, and it updates penalty provisions to include violations related to the savers credit and matching contributions under section 6433. It also adjusts references to social security numbers in procedures related to math errors in tax credits."
+  ]
+ },
+ "119-hr-5529": {
+  "date": "2026-12-07T17:07:33.487Z",
+  "problems": [
+   "says what the bill does not do: \"The changes do not affect other eligibility criteria for the low income housing tax credit or qualified residential rental project bonds, but they directly alter the method used to calculate income for these purposes when considering veteran disability compensation or pension payments.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to modify how veteran disability compensation or pension payments are treated for purposes of the low income housing tax credit and qualified residential rental project bonds. Specifically, it adds a provision to section 142(d)(2)(B) of the Code that instructs income determinations for these programs to disregard payments of disability compensation or pension made under chapter 11 or 15 of title 38, United States Code.",
+   "The amendments apply to income determinations made after the enactment of this Act. The changes do not affect other eligibility criteria for the low income housing tax credit or qualified residential rental project bonds, but they directly alter the method used to calculate income for these purposes when considering veteran disability compensation or pension payments."
+  ]
+ },
+ "119-hr-5466": {
+  "date": "2026-12-07T17:11:04.560Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The Institute is intended to conduct artificial intelligence research focused on challenges or foundational science relevant to national security and defense.\""
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of Defense to establish at least one National Security and Defense Artificial Intelligence Institute at an eligible host institution, which is defined as a senior military college. The Institute is intended to conduct artificial intelligence research focused on challenges or foundational science relevant to national security and defense.",
+   "The Secretary of Defense may provide financial assistance to eligible host institutions or consortia to establish and support the Institute. Funds may be used for activities such as managing data sets, developing testbeds, conducting research, providing computing resources, and supporting workforce development in artificial intelligence-related disciplines.",
+   "Financial assistance is authorized for a five-year period and may be renewed for an additional five-year period. Applications for financial assistance must be submitted to the Secretary of Defense and will be evaluated through a competitive, merit-based review process. Assistance may not be awarded to entities outside the United States."
+  ]
+ },
+ "119-hr-5487": {
+  "date": "2026-12-07T17:11:53.233Z",
+  "problems": [
+   "not supported by the bill text: \"The bill does not specify any exceptions or definitions for the terms 'public utility holding company' or 'foreign corporation.'\""
+  ],
+  "summary": [
+   "This bill amends the 42 U.S. Code Chapter 149 Subchapter XII Part D by adding a new section, SEC. 16464, which prohibits foreign corporations or foreign governments from being public utility holding companies.",
+   "The prohibition on foreign ownership becomes effective 180 days after the effective date of this Act. The bill does not specify any exceptions or definitions for the terms 'public utility holding company' or 'foreign corporation.'"
+  ]
+ },
+ "119-s-2909": {
+  "date": "2026-12-07T17:13:20.194Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This system is intended to facilitate the renewal of licenses for eligible employees in farm-related service industries, provided all other terms and conditions of the program are met.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Transportation to revise certain regulations related to restricted commercial driver's licenses (CDLs) for the farm-related service industry. Specifically, it mandates that within one year of enactment, the Secretary revise section 383.3(f)(3)(ii) of title 49, Code of Federal Regulations, to allow each State to establish an online registration and renewal system for seasonal restricted CDLs. This system is intended to facilitate the renewal of licenses for eligible employees in farm-related service industries, provided all other terms and conditions of the program are met.",
+   "Additionally, the bill requires the Secretary to revise section 383.3(f) of title 49, Code of Federal Regulations, within one year of enactment, to clarify that implements of husbandry are not considered commercial motor vehicles and are not subject to the calculation of gross combination weight rating or gross combination weight. This applies to any vehicle or equipment specifically designed or adapted for agricultural operations or services."
+  ]
+ },
+ "119-hr-5461": {
+  "date": "2026-12-07T17:17:51.651Z",
+  "problems": [
+   "says what the bill does not do: \"The amendment does not alter any other provisions of the Public Health Service Act related to the Special Diabetes Programs for Type I diabetes.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to extend funding for the Special Diabetes Programs for Type I diabetes. Specifically, it adds a new subparagraph (H) to section 330B(b)(2) of the Act, providing $160,000,000 for each fiscal year from 2026 through 2030.",
+   "The funds made available under this provision are to remain available until expended. The amendment does not alter any other provisions of the Public Health Service Act related to the Special Diabetes Programs for Type I diabetes."
+  ]
+ },
+ "119-hr-5472": {
+  "date": "2026-12-07T17:19:54.114Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Internal Revenue Code of 1986 to restore and expand the expensing of qualified environmental remediation expenditures. It modifies the termination date of the expensing provision, extending its applicability to expenditures incurred after December 31, 2029.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to restore and expand the expensing of qualified environmental remediation expenditures. It modifies the termination date of the expensing provision, extending its applicability to expenditures incurred after December 31, 2029.",
+   "The bill expands the scope of eligible expenses by including reasonable expenditures for the assessment, investigation, and monitoring of a qualified contaminated site. It also provides a special rule for depreciable property related to brownfield sites, excluding such sites from the definition of a qualified contaminated site for this purpose.",
+   "Additionally, the bill amends the definition of hazardous substances to include any substance that is a pollutant or contaminant as defined in the Comprehensive Environmental Response, Compensation, and Liability Act of 1980."
+  ]
+ },
+ "119-s-2892": {
+  "date": "2026-12-07T17:21:30.822Z",
+  "problems": [
+   "the number \"2030,\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of Education to make grants to support early college high schools and dual or concurrent enrollment programs. The grants are intended to help eligible entities, which include institutions of higher education in partnership with local educational agencies, establish or improve such programs. The bill also authorizes grants to States to support similar initiatives, with specific requirements for the use of funds, matching contributions, and program implementation.",
+   "Eligible entities and States receiving grants must use the funds for activities such as curriculum development, professional development, student outreach, and data collection. The bill requires annual reporting on program progress, including student outcomes and demographic data. It also mandates a national evaluation of the grants and provides for technical assistance to grantees. Funds are authorized at $250 million annually for fiscal years 2026 through 2030, with specific reservations for grants to eligible entities, States, and national activities."
+  ]
+ },
+ "119-hr-5488": {
+  "date": "2026-12-07T17:21:47.432Z",
+  "problems": [
+   "says what the bill does not do: \"The amendment does not alter existing provisions in subparagraphs (F) and (G) of section 330C(c)(2), but it adds the new funding authorization for fiscal years 2026 through 2030.\""
+  ],
+  "summary": [
+   "This bill amends title III of the Public Health Service Act to extend funding for the Special Diabetes Program for Indians. Specifically, it modifies section 330C(c)(2) of the Act by adding a new subparagraph (H) that authorizes $160,000,000 for each fiscal year from 2026 through 2030. The funds are to remain available until expended.",
+   "The amendment does not alter existing provisions in subparagraphs (F) and (G) of section 330C(c)(2), but it adds the new funding authorization for fiscal years 2026 through 2030. The text does not specify how the funds will be allocated or used beyond the authorization of the amount."
+  ]
+ },
+ "119-hr-5477": {
+  "date": "2026-12-07T17:22:27.032Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also amends section 2412 of title 28, United States Code, to require the award of costs and fees in civil cases, replacing the previous language that allowed such awards with language that mandates them. These changes apply to cases where the court finds that the position of the United States was vexatious, frivolous, or in bad faith in the civil context.\""
+  ],
+  "summary": [
+   "This bill amends the Departments of Commerce, Justice, and State, the Judiciary, and Related Agencies Appropriations Act, 1998, to require courts to award attorneys fees and other litigation expenses to a prevailing party, other than the United States, in criminal cases that proceed to trial and result in a verdict that is not a conviction. The amendment changes the applicable fiscal year from 1998 to 2026 and updates references to the enactment of the Litigation Reimbursement Act.",
+   "The bill also amends section 2412 of title 28, United States Code, to require the award of costs and fees in civil cases, replacing the previous language that allowed such awards with language that mandates them. These changes apply to cases where the court finds that the position of the United States was vexatious, frivolous, or in bad faith in the civil context."
+  ]
+ },
+ "119-s-2815": {
+  "date": "2026-12-07T17:33:21.247Z",
+  "problems": [
+   "not supported by the bill text: \"These acts had previously modified sentencing and parole procedures in the District of Columbia, but the bill removes those modifications.\""
+  ],
+  "summary": [
+   "This bill repeals the District of Columbia Incarceration Reduction Amendment Act and the Second Look Amendment Act. These acts had previously modified sentencing and parole procedures in the District of Columbia, but the bill removes those modifications.",
+   "The bill amends Section 3c of the Act entitled 'An Act to establish a Board of Indeterminate Sentence and Parole for the District of Columbia and to determine its functions, and for other purposes,' approved July 15, 1932, to replace its original text with a provision that authorizes the Office of Victim Services and Justice Grants to issue annual grants to organizations that provide services to survivors of violent crimes. These grants may not exceed $200,000 per grant per year and may be used for advocacy, mental health, and employment services."
+  ]
+ },
+ "119-s-2825": {
+  "date": "2026-12-07T17:34:02.474Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The grants are intended to support activities that expand access to care, address health inequities, and improve chronic disease outcomes.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to authorize the Secretary of Health and Human Services to award grants to eligible faith- or community-based organizations. The grants are intended to support activities that expand access to care, address health inequities, and improve chronic disease outcomes.",
+   "Eligible entities must be faith- or community-based organizations located in medically underserved communities or designated health professional shortage areas, and must have demonstrated experience in addressing chronic health disparities. Priority is given to entities that operated health workforce or care access programs during a public health emergency.",
+   "The bill authorizes appropriations of $50 million for fiscal year 2026, increasing annually through 2030 to $70 million. No more than 5 percent of these funds may be used for administrative costs."
+  ]
+ },
+ "119-hr-5391": {
+  "date": "2026-12-07T17:34:09.184Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These funds are intended to support the program's operations as defined by the Omnibus Crime Control and Safe Streets Act of 1968.\""
+  ],
+  "summary": [
+   "This bill amends the Patrick Leahy Bulletproof Vest Partnership Grant Program by increasing the Federal share of funding provided under the program from 50 percent to 60 percent for eligible law enforcement agencies.",
+   "The bill also establishes an authorization of appropriations for $60,000,000 for each fiscal year from 2026 through 2030 to carry out the program. These funds are intended to support the program's operations as defined by the Omnibus Crime Control and Safe Streets Act of 1968."
+  ]
+ },
+ "119-hr-5417": {
+  "date": "2026-12-07T17:34:58.950Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These grants are intended to support activities that expand access to care, address health inequities, and support chronic disease management.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to establish a grant program administered by the Secretary of Health and Human Services. The program authorizes the award of grants to eligible faith- or community-based organizations located in medically underserved communities or designated health professional shortage areas. These grants are intended to support activities that expand access to care, address health inequities, and support chronic disease management.",
+   "Eligible entities must demonstrate an ability to address chronic health disparities in communities disproportionately affected by such disparities. Priority is given to entities that operated health workforce or health care access programs during a public health emergency. The grants may be used to support community health navigators, health workers, peer support specialists, and other health care professionals who work with faith- or community-based organizations.",
+   "The bill authorizes appropriations of $50 million for fiscal year 2026, increasing annually to $70 million for fiscal year 2029. No more than 5 percent of the funds may be used for administrative costs related to the program."
+  ]
+ },
+ "119-hr-5389": {
+  "date": "2026-12-07T17:36:16.922Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new requirements, authorize funding, or specify any additional actions beyond codifying the executive order.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14347, which relates to restoring the United States Department of War. The order is given the force and effect of law through this legislation.",
+   "The bill does not establish new requirements, authorize funding, or specify any additional actions beyond codifying the executive order. It applies to the restoration of the Department of War as outlined in the executive order."
+  ]
+ },
+ "119-hr-5404": {
+  "date": "2026-12-07T17:36:38.579Z",
+  "problems": [
+   "not supported by the bill text: \"The commission is created under the authority of the President and is established by the executive branch.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14212, which establishes the President's Make America Healthy Again Commission. The commission is created under the authority of the President and is established by the executive branch.",
+   "The bill provides that Executive Order 14212 shall have the force and effect of law. It does not specify the composition, functions, or authority of the commission beyond what is outlined in the executive order."
+  ]
+ },
+ "119-s-2797": {
+  "date": "2026-12-07T17:37:18.967Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is designed to finance development expenditures, which are defined as capital investments that benefit a farming or ranching business for more than one year, including expenditures for initial assets, intangible infrastructure, soil fertility, equipment, branding, bookkeeping systems, and other business management practices.\""
+  ],
+  "summary": [
+   "This bill amends the Consolidated Farm and Rural Development Act to establish a pilot program for development loans and loan guarantees targeted at qualified beginning farmers and ranchers. The program is designed to finance development expenditures, which are defined as capital investments that benefit a farming or ranching business for more than one year, including expenditures for initial assets, intangible infrastructure, soil fertility, equipment, branding, bookkeeping systems, and other business management practices.",
+   "The Secretary of Agriculture is required to establish the pilot program within two years of enactment. Development loans under the program must have a repayment term of between three and ten years, may not exceed $100,000, and must have an interest rate between zero and three percent. The program also requires the Secretary to provide comprehensive training and support to borrowers on farm and ranch management issues. Additionally, the Secretary must evaluate the pilot program on an ongoing basis and submit biennial reports to the relevant congressional committees."
+  ]
  }
 }
