@@ -78,6 +78,18 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-07 (overnight, 22:27-08:58 ET; user: "continue running bill summaries overnight")
+- 21:25-22:27 first try: 26 posted at ~141 s/bill (congress.gov hung on about every second request, 30 s each even
+  with the GovInfo backup). Fix eb27bd2: GovInfo FIRST, congress.gov only when GovInfo has no text, and a quick skip
+  (no 4-minute retries) when both fail.
+- Main run 10.5 h: 1,303 posted (last push c164c4d), 92 held back by the check, 262 needed one rewrite, 52 no text
+  yet; ~26.5 s/bill.
+- Spot-check of 5 against GovInfo: hr-5556 (ticket agents refund within 7 days of getting the airline's funds) OK;
+  hres-943 (rule for H.J.Res. 117, July 30 2025 emergency) OK; hr-6406 (childcare grants, $10M) OK; s-3275 (humanoid
+  robots, SecDef waiver) OK; hr-6010 one wrong sentence ("maximum percentage from 400% to 600%") fixed by hand: premium
+  shares 0 to 8.5 percent, credit available up to 600 percent of the poverty line.
+- Live flag-4 count after the run: 7,185 (the last 103 arrive with the next GitHub run). Roughly 4,950 bills are left.
+
 ### 2026-12-06 (evening, 18:12-21:25 ET; user: "until 10pm", then "continue running bill summaries overnight")
 - Local summaries: 96 posted (push 8809614), 12 held back, 30 needed one rewrite, 63 no text yet; ~99 s/bill because
   congress.gov timed out again (12+ bills skipped after ~4 min each). Stopped early to add a fix and restart overnight.
