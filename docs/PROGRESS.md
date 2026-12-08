@@ -78,6 +78,14 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-08 (overnight, 00:54-08:49 ET; user: "continue to run bill summaries with the remaining time. Run this until 9am")
+- Local summaries, 7.9 h (GPU shared with another render job until ~06:15): 2,013 posted (last push f6b8838),
+  192 held back by the check, 423 needed one rewrite, 43 no text yet; ~18 s/bill.
+- Spot-check of 5: hr-3177 (FEMA: Stafford Act sec. 406/428 project work by state-licensed professionals) OK; s-1621
+  (HUD mission / fair housing) OK; s-1619 (OMB disaster-assistance reporting subpage on the FFATA site) OK; s-1629
+  (Medicare site-neutral payment, sec. 1834) OK; hr-3219 (adaptive sports: drops the 1-year-after-separation limit) OK.
+- Live flag-4 count after the run: 9,220 (the last pushes arrive with the next GitHub runs). Roughly 2,100 bills are left.
+
 ### 2026-12-07 (midday, 11:39-13:40 ET; user: "continue running summaries for the next two hours")
 - Local summaries, 2 h: 747 posted (last push 3b9cece), 57 held back by the check, 150 needed one rewrite, 52 no text
   yet; ~9 s/bill (a stretch of short bills; GovInfo-first text fetch).
