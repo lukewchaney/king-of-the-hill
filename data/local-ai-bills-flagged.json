@@ -7333,5 +7333,303 @@
    "The bill amends the Consumer Financial Protection Act of 2010 to establish a whistleblower incentive and protection program for the Bureau of Consumer Financial Protection. This program allows the Bureau to pay awards to whistleblowers who provide original information that leads to successful enforcement actions resulting in monetary sanctions exceeding $1,000,000. Awards may range from 10 percent to 30 percent of the civil money penalties collected in such actions, with a minimum award of $50,000 if less than $1,000,000 is collected.",
    "The bill also outlines criteria for determining award amounts, conditions under which awards may be denied, and provisions for whistleblower representation and confidentiality. It requires the Bureau to report annually to Congress on its whistleblower award program and grants the Bureau authority to issue rules and regulations to implement the program. Additionally, the bill increases the funding cap for the Bureau to 12 percent of the total amount collected from civil money penalties."
   ]
+ },
+ "119-hr-4751": {
+  "date": "2026-12-08T07:38:06.817Z",
+  "problems": [
+   "not supported by the bill text: \"The program, which provides funding for the enforcement of safety standards for public swimming pools and spas, is extended to apply for each of fiscal years 2025 through 2027.\"",
+   "not supported by the bill text: \"This program, which supports initiatives to educate the public about pool and spa safety, is extended to apply for each of fiscal years 2025 through 2027.\""
+  ],
+  "summary": [
+   "This bill amends the Virginia Graeme Baker Pool and Spa Safety Act to reauthorize the Swimming Pool Safety Grant Program. The program, which provides funding for the enforcement of safety standards for public swimming pools and spas, is extended to apply for each of fiscal years 2025 through 2027.",
+   "The bill also reauthorizes the Education and Awareness Program under the same Act. This program, which supports initiatives to educate the public about pool and spa safety, is extended to apply for each of fiscal years 2025 through 2027."
+  ]
+ },
+ "119-hr-4717": {
+  "date": "2026-12-08T07:41:33.090Z",
+  "problems": [
+   "the number \"2026\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to establish a first-time homebuyer refundable tax credit. The credit is equal to 10 percent of the purchase price of a principal residence, with a maximum limit of $15,000 for most taxpayers, and $7,500 for married individuals filing separately. The credit is subject to phaseouts based on the taxpayer's income relative to the area median income and the purchase price relative to the area median purchase price.",
+   "The credit is available only to individuals who meet the definition of a first-time homebuyer, which includes not having owned a residence in the three years prior to the purchase and not having claimed the credit before. The credit is also subject to recapture if the taxpayer disposes of the residence before the end of the four-year recapture period, with the recapture amount based on the number of remaining years in the period and the gain from the sale. Exceptions to recapture apply in cases of death, involuntary conversion, transfers between spouses, and certain military or employment-related dispositions.",
+   "The bill also allows taxpayers to elect to transfer the credit to the mortgage lender, subject to certain conditions, and provides for the treatment of payments made by lenders in connection with such elections. The credit applies to residences purchased after the enactment of the bill, and the dollar limits are subject to inflation adjustments beginning in 2026."
+  ]
+ },
+ "119-hr-4698": {
+  "date": "2026-12-08T07:43:11.393Z",
+  "problems": [
+   "not supported by the bill text: \"The amendment takes effect 90 days after the date of enactment of the bill. It specifically targets research involving dogs and cats and does not address other animal species.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to prohibit the Director of the National Institutes of Health (NIH) from conducting or funding research that causes significant pain or distress to a dog or cat. The prohibition applies to any study that includes an assignment of pain category D or E, as defined by the Pain and Distress Categories of the Department of Agriculture or successor categories under the Animal Welfare Act.",
+   "The amendment takes effect 90 days after the date of enactment of the bill. It specifically targets research involving dogs and cats and does not address other animal species. The bill adds a new section to Subpart 6 of part C of title IV of the Public Health Service Act, which outlines the prohibition and its scope."
+  ]
+ },
+ "119-hr-4702": {
+  "date": "2026-12-08T07:43:39.082Z",
+  "problems": [
+   "not supported by the bill text: \"The report must be submitted not later than November 30 of each year, beginning with the first full year after the enactment of the bill.\""
+  ],
+  "summary": [
+   "This bill amends the Federal Fire Prevention and Control Act of 1974 to require the Administrator of the National Fire Academy to submit an annual report to Congress regarding courses and programs offered by the Academy. The report must be submitted not later than November 30 of each year, beginning with the first full year after the enactment of the bill.",
+   "The report must include specific information, such as the total number of fire departments with personnel who attended Academy courses, disaggregated by fire department and state; the total number of fire department personnel who attended courses, disaggregated by career or volunteer status; the total number of courses and programs offered and cancelled; and the total amount of funds awarded under certain subsections, disaggregated by State and local fire service training programs and students attending Academy courses."
+  ]
+ },
+ "119-hr-4627": {
+  "date": "2026-12-08T07:48:47.219Z",
+  "problems": [
+   "describes editing steps (punctuation, renumbering) instead of what the change means: \"The bill also modifies paragraph (2) by adjusting the punctuation in subparagraphs (D) and (E).\""
+  ],
+  "summary": [
+   "This bill amends the Foreign Assistance Act of 1961 to modify the treatment activities related to assistance for combating HIV/AIDS. It revises Section 104A(d) to include assistance for providing HIV pre-exposure prophylaxis (PrEP) medications as part of the activities covered under the Act.",
+   "The bill also modifies paragraph (2) by adjusting the punctuation in subparagraphs (D) and (E). Additionally, it revises paragraph (3)(A) to include at-risk populations as designated by the World Health Organization based on scientific analysis, and it clarifies that efforts to reduce the risk of HIV/AIDS infection are considered core life-saving humanitarian assistance."
+  ]
+ },
+ "119-sconres-19": {
+  "date": "2026-12-08T07:50:57.787Z",
+  "problems": [
+   "says what the bill does not do: \"It does not impose new requirements or funding obligations but emphasizes the importance of ensuring equal access to services provided by the Federal Government.\""
+  ],
+  "summary": [
+   "This concurrent resolution recognizes the need to improve physical access to federally funded facilities for all people in the United States, particularly people with disabilities. It acknowledges the importance of the First Amendment and the Bill of Rights in ensuring equal access to public amenities and emphasizes the right of all individuals to peaceably assemble, regardless of physical ability.",
+   "The resolution references the Americans with Disabilities Act of 1990 and the Architectural Barriers Act of 1968, reaffirming support for these laws and encouraging full compliance with them. It also notes the adoption of accessibility guidelines by the United States Access Board and the Department of Transportation in 2023 and 2024, respectively, which apply to pedestrian facilities in the public right-of-way and transit stops.",
+   "The resolution pledges to make universal and inclusive design a guiding principle for all infrastructure bills and projects. It does not impose new requirements or funding obligations but emphasizes the importance of ensuring equal access to services provided by the Federal Government."
+  ]
+ },
+ "119-hr-4732": {
+  "date": "2026-12-08T07:51:24.146Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The bill applies to individuals who have not attained 18 years of age and is intended to modify the legal definition to encompass these specific forms of trafficking.\""
+  ],
+  "summary": [
+   "This bill amends the definition of 'severe forms of trafficking in persons' under the Trafficking Victims Protection Act of 2000 to include the recruitment, harboring, transportation, transfer, or receipt of orphaned, abandoned, or minors living in public or private residential facilities. This includes institutions, children's homes, orphanages, boarding schools, or group homes.",
+   "The amendment adds a new subparagraph to paragraph (11) of section 103 of the Trafficking Victims Protection Act of 2000, specifying that such actions must be carried out by means of fraud, coercion, force, or abuse of a position of vulnerability, for the purpose of exploitation and profit, forced labor, involuntary servitude, peonage, debt bondage, slavery, child labor, or sex trafficking.",
+   "The bill applies to individuals who have not attained 18 years of age and is intended to modify the legal definition to encompass these specific forms of trafficking."
+  ]
+ },
+ "119-hr-4728": {
+  "date": "2026-12-08T07:52:24.390Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill does not specify the content of the policies themselves, but it makes clear that the provisions of the executive order are legally enforceable. It applies to all federal agencies and entities subject to the executive order.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14280, which relates to reinstating commonsense school discipline policies, into law. The codification ensures that the policies outlined in the executive order have the force and effect of law.",
+   "The bill does not specify the content of the policies themselves, but it makes clear that the provisions of the executive order are legally enforceable. It applies to all federal agencies and entities subject to the executive order."
+  ]
+ },
+ "119-hr-4629": {
+  "date": "2026-12-08T07:53:50.621Z",
+  "problems": [
+   "not supported by the bill text: \"[2] By codifying the executive order, the bill gives it the force and effect of law. This means that the provisions of the order are now enforceable under federal law, ensuring consistency and legal standing.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14260, which was published in the Federal Register as 90 Fed. Reg. 15513. The order relates to protecting American energy from State overreach.",
+   "By codifying the executive order, the bill gives it the force and effect of law. This means that the provisions of the order are now enforceable under federal law, ensuring consistency and legal standing."
+  ]
+ },
+ "119-hr-4693": {
+  "date": "2026-12-08T07:54:45.609Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not alter the tax treatment of direct compensation or eligibility for federal financial assistance, but it ensures that these aspects remain unaffected by the changes to employment status and collective bargaining rights for college athletes.\""
+  ],
+  "summary": [
+   "This bill amends the National Labor Relations Act to extend collective bargaining rights to college athletes. It defines college athletes who receive direct compensation, such as grant-in-aid, as employees of institutions of higher education if their compensation requires participation in intercollegiate sports. The bill also adds definitions for terms such as 'grant-in-aid,' 'institution of higher education,' and 'intercollegiate athletic conference.'",
+   "The bill allows the formation of multiemployer bargaining units for college athletes within intercollegiate athletic conferences, provided that employee representatives consent. It requires the National Labor Relations Board to exercise jurisdiction over institutions of higher education and college athlete employees in matters related to collective bargaining. Additionally, the bill prohibits agreements or legal settlements that waive or permit noncompliance with its provisions.",
+   "The bill does not alter the tax treatment of direct compensation or eligibility for federal financial assistance, but it ensures that these aspects remain unaffected by the changes to employment status and collective bargaining rights for college athletes."
+  ]
+ },
+ "119-hr-4743": {
+  "date": "2026-12-08T08:01:25.922Z",
+  "problems": [
+   "not supported by the bill text: \"The repealed section imposed numerical limitations on the employment of foreign nationals by institutions of higher education in certain positions.\"",
+   "not supported by the bill text: \"By repealing this provision, the bill removes these numerical restrictions, allowing institutions of higher education greater flexibility in hiring foreign employees for specified roles.\""
+  ],
+  "summary": [
+   "This bill repeals section 14(g)(5)(A) of the Immigration and Nationality Act. The repealed section imposed numerical limitations on the employment of foreign nationals by institutions of higher education in certain positions.",
+   "By repealing this provision, the bill removes these numerical restrictions, allowing institutions of higher education greater flexibility in hiring foreign employees for specified roles."
+  ]
+ },
+ "119-hr-4639": {
+  "date": "2026-12-08T08:06:57.911Z",
+  "problems": [
+   "not supported by the bill text: \"[1] ... subject to a dollar limitation based on the existing rules for the child tax credit and an income-based reduction.\"",
+   "not supported by the bill text: \"[2] ... partially refundable up to $5,000, with adjustments for inflation. The credit cannot be claimed for expenses reimbursed by federal, state, or local programs or covered by insurance.\"",
+   "not supported by the bill text: \"[3] ... and certain fertility preservation procedures conducted before medical treatments that may cause infertility. The bill also establishes rules for carrying forward unused credits and defines eligible individuals as those diagnosed with infertility or undergoing fertility preservation procedures as specified.\""
+  ],
+  "summary": [
+   "The bill amends the Internal Revenue Code to establish a tax credit for qualified infertility treatment expenses. Eligible individuals may claim a credit equal to 50 percent of such expenses, subject to a dollar limitation based on the existing rules for the child tax credit and an income-based reduction.",
+   "The credit is limited to the excess of the applicable dollar amount over the aggregate amount of credits claimed in prior years. Additionally, the credit is partially refundable up to $5,000, with adjustments for inflation. The credit cannot be claimed for expenses reimbursed by federal, state, or local programs or covered by insurance.",
+   "Qualified infertility treatment expenses include those incurred for the treatment of infertility, as diagnosed by a licensed physician, and certain fertility preservation procedures conducted before medical treatments that may cause infertility. The bill also establishes rules for carrying forward unused credits and defines eligible individuals as those diagnosed with infertility or undergoing fertility preservation procedures as specified."
+  ]
+ },
+ "119-s-2405": {
+  "date": "2026-12-08T08:12:49.597Z",
+  "problems": [
+   "not supported by the bill text: \"The bill requires the Secretary of the Treasury to submit a certification to Congress not earlier than 60 days and not later than 46 days before the end of a debt ceiling suspension.\""
+  ],
+  "summary": [
+   "The Debt Ceiling Reform Act modifies the process for suspending the debt ceiling under U.S. law. It requires the Secretary of the Treasury to submit a certification to Congress not earlier than 60 days and not later than 46 days before the end of a debt ceiling suspension, specifying the end date of the suspension, which may be extended for up to two years from the otherwise applicable end date.",
+   "The bill establishes a specific format for a joint resolution introduced in response to the certification, including requirements for its title, content, and the period during which it must be introduced. It also outlines expedited procedures for consideration of the joint resolution in both the House of Representatives and the Senate, including time limits for reporting, debate, and voting.",
+   "The bill includes provisions for the treatment of joint resolutions introduced in either chamber, coordination between the House and Senate, and rules for handling a presidential veto. It also amends the table of sections in title 31, United States Code, and adds a requirement for additional information on debt to be included in annual reports."
+  ]
+ },
+ "119-sjres-64": {
+  "date": "2026-12-08T08:19:15.179Z",
+  "problems": [
+   "says what the bill does not do: \"It does not provide any additional provisions or requirements beyond this disapproval.\""
+  ],
+  "summary": [
+   "This joint resolution expresses the disapproval of a rule submitted by the Environmental Protection Agency relating to 'Air Plan Approval; West Virginia; Regional Haze State Implementation Plan for the Second Implementation Period.'",
+   "The resolution specifies that the rule, which was published in the Federal Register on July 7, 2025, shall have no force or effect. It does not provide any additional provisions or requirements beyond this disapproval."
+  ]
+ },
+ "119-hr-4293": {
+  "date": "2026-12-08T08:21:58.319Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Sikes Act by modifying the definition of eligible activities for cooperative and interagency agreements related to land management off of military installations.\"",
+   "not supported by the bill text: \"[3] This change expands the scope of activities that may be considered when entering into such agreements, potentially allowing for broader coordination between federal agencies and military entities in managing lands adjacent to or near installations.\""
+  ],
+  "summary": [
+   "This bill amends the Sikes Act by modifying the definition of eligible activities for cooperative and interagency agreements related to land management off of military installations.",
+   "Specifically, it adds the phrase 'or the operations of the military installation or State-owned National Guard installation' after 'current or anticipated military activities' in section 103A(a)(2) of the Sikes Act.",
+   "This change expands the scope of activities that may be considered when entering into such agreements, potentially allowing for broader coordination between federal agencies and military entities in managing lands adjacent to or near installations."
+  ]
+ },
+ "119-hr-4595": {
+  "date": "2026-12-08T08:23:36.894Z",
+  "problems": [
+   "not supported by the bill text: \"[3] The bill amends federal law to permit the mailing of cannabis under the Small and Homestead Independent Producers Act of 2025 and defines key terms such as 'cannabis,' 'small cultivator,' 'small manufacturer,' and various cultivation methods. It also preempts state laws that restrict the interstate or intrastate shipment of cannabis or cannabis products to individuals in states where such possession is lawful, except for laws that prohibit cannabis for all individuals.\""
+  ],
+  "summary": [
+   "This bill authorizes small cultivators of cannabis and small manufacturers of cannabis products to ship cannabis and cannabis products using the United States Postal Service or any private or commercial interstate carrier, provided that such activities are lawful under the laws of the state where the cultivator or manufacturer is located and the state where the recipient is located.",
+   "The bill requires the Postal Service and private or commercial carriers to verify the age of individuals receiving cannabis or cannabis products, ensuring that delivery is only made to individuals who have attained the age of 21, using a reliable online age verification service or by examining a valid, non-expired government-issued identification.",
+   "The bill amends federal law to permit the mailing of cannabis under the Small and Homestead Independent Producers Act of 2025 and defines key terms such as 'cannabis,' 'small cultivator,' 'small manufacturer,' and various cultivation methods. It also preempts state laws that restrict the interstate or intrastate shipment of cannabis or cannabis products to individuals in states where such possession is lawful, except for laws that prohibit cannabis for all individuals."
+  ]
+ },
+ "119-hr-4600": {
+  "date": "2026-12-08T08:25:27.977Z",
+  "problems": [
+   "not supported by the bill text: \"[2] Under section 223(h) of the Communications Act, the maximum prison term for a first offense is increased from 2 years to 5 years, and for a second or subsequent offense, it is increased from 3 years to 10 years. Additionally, the bill increases the maximum prison term for individuals who intentionally disclose nonconsensual intimate visual depictions under a different provision of the law to 3 years for the first offense and to 5 years for subsequent offenses.\""
+  ],
+  "summary": [
+   "This bill amends the Communications Act of 1934 to increase the penalties for the intentional disclosure of nonconsensual intimate visual depictions. Specifically, it modifies the maximum prison terms associated with such offenses.",
+   "Under section 223(h) of the Communications Act, the maximum prison term for a first offense is increased from 2 years to 5 years, and for a second or subsequent offense, it is increased from 3 years to 10 years. Additionally, the bill increases the maximum prison term for individuals who intentionally disclose nonconsensual intimate visual depictions under a different provision of the law to 3 years for the first offense and to 5 years for subsequent offenses."
+  ]
+ },
+ "119-hr-4609": {
+  "date": "2026-12-08T08:25:50.271Z",
+  "problems": [
+   "not supported by the bill text: \"[3] The extension applies to all provisions of the Defense Production Act of 1950 and does not alter any other terms or conditions of the Act.\""
+  ],
+  "summary": [
+   "This bill amends the Defense Production Act of 1950 to extend the authority to carry out its provisions beyond the current expiration date.",
+   "Specifically, it modifies Section 717(a) of the Act by changing the expiration date from September 30, 2025, to September 30, 2031.",
+   "The extension applies to all provisions of the Defense Production Act of 1950 and does not alter any other terms or conditions of the Act."
+  ]
+ },
+ "119-hr-4596": {
+  "date": "2026-12-08T08:27:45.304Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Immigration and Nationality Act to modify the criteria for individuals who may be admitted to the United States without being subject to immigration laws.\""
+  ],
+  "summary": [
+   "This bill amends the Immigration and Nationality Act to modify the criteria for individuals who may be admitted to the United States without being subject to immigration laws. Specifically, it changes the definition of eligible individuals to include members or eligible members of a federally recognized Indian Tribe in the United States, as well as individuals with Indian status in Canada under the Indian Act or members of self-governing First Nations in Canada.",
+   "The bill also establishes that a person admitted to the United States under these provisions shall have the status of a person lawfully admitted for permanent residence. This change replaces the previous requirement of having at least 50 percent American Indian blood quantum with the new eligibility criteria based on tribal or First Nation membership and status."
+  ]
+ },
+ "119-s-2380": {
+  "date": "2026-12-08T08:29:13.361Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This bill, known as the Quad Economic Security Act, directs the Secretary of State, in consultation with the Secretary of Commerce, to seek to establish an Economic Security Working Group within the Quad, a partnership among the United States, Japan, Australia, and India.\"",
+   "states an intent the bill text doesn't state: \"The Working Group is intended to coordinate efforts to secure critical supply chains, safeguard critical infrastructure, counter economic coercion, and address crises disrupting supply chains.\""
+  ],
+  "summary": [
+   "This bill, known as the Quad Economic Security Act, directs the Secretary of State, in consultation with the Secretary of Commerce, to seek to establish an Economic Security Working Group within the Quad, a partnership among the United States, Japan, Australia, and India.",
+   "The Working Group is intended to coordinate efforts to secure critical supply chains, safeguard critical infrastructure, counter economic coercion, and address crises disrupting supply chains. The Secretary is required to submit reports to the appropriate congressional committees identifying critical supply chains and regional partners in the Indo-Pacific region.",
+   "The Secretary of State and the Secretary of Commerce must jointly submit annual reports to the appropriate congressional committees on efforts to establish the Working Group. No additional funds are authorized to carry out this Act; it is to be implemented using existing appropriations."
+  ]
+ },
+ "119-hr-4578": {
+  "date": "2026-12-08T08:29:34.576Z",
+  "problems": [
+   "describes editing steps (punctuation, renumbering) instead of what the change means: \"The amendment modifies section 15733(3) of title 40 by inserting 'Ontario,' after 'Oneida,' thereby expanding the geographic area under the Commission's jurisdiction.\""
+  ],
+  "summary": [
+   "This bill amends title 40, United States Code, to include Ontario County in the region covered by the Northern Border Regional Commission.",
+   "The amendment modifies section 15733(3) of title 40 by inserting 'Ontario,' after 'Oneida,' thereby expanding the geographic area under the Commission's jurisdiction."
+  ]
+ },
+ "119-hr-4520": {
+  "date": "2026-12-08T08:50:57.285Z",
+  "problems": [
+   "not supported by the bill text: \"The extension allows the SBA to continue its efforts to assist small business concerns in applying to the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) programs.\""
+  ],
+  "summary": [
+   "This bill amends the Small Business Act to extend the Fast Track Program under the Small Business Administration (SBA) through September 30, 2030. The extension allows the SBA to continue its efforts to assist small business concerns in applying to the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) programs.",
+   "The bill also requires the SBA to provide assistance to small business concerns in applying to the SBIR and STTR programs, with a specific focus on increasing participation from states that historically have received a low level of SBIR or STTR awards. Additionally, it mandates enhanced outreach efforts to increase participation from individuals conducting research at minority institutions and Hispanic-serving institutions in both SBIR and STTR programs."
+  ]
+ },
+ "119-hr-4534": {
+  "date": "2026-12-08T08:54:25.216Z",
+  "problems": [
+   "not supported by the bill text: \"The order relates to expanding educational freedom and opportunity for families, though the specific provisions of the order are not detailed in the text of the bill.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14191 as law, giving it the force and effect of statute. The order relates to expanding educational freedom and opportunity for families, though the specific provisions of the order are not detailed in the text of the bill.",
+   "The bill includes a rule of construction that clarifies nothing in the Act alters the determination of whether a private, religious, or parochial elementary or secondary school is receiving Federal financial assistance or whether such a school is considered a state actor for purposes of title IX of the Education Amendments of 1972 or the Fourteenth Amendment."
+  ]
+ },
+ "119-hr-4524": {
+  "date": "2026-12-08T08:56:52.555Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill establishes an Agency Equity Advisory Team, which is to be led by a Performance Improvement Officer and include at least 10 members representing various agency functions.\""
+  ],
+  "summary": [
+   "This bill amends titles 5, 31, and 44 of the United States Code to require federal agencies to include goals in their strategic, performance, and priority plans that relate to improving the equitable provision of services to underserved communities and individuals. At least one goal, or 20 percent of the total number of goals, whichever is greater, must address equity in service provision. These plans must also involve input from nongovernmental organizations, academic and research partners, State and local governments, and community and advocacy groups.",
+   "The bill establishes an Agency Equity Advisory Team, which is to be led by a Performance Improvement Officer and include at least 10 members representing various agency functions. It also creates an Equity Subcommittee within the Performance Improvement Council to assist the Office of Management and Budget in developing guidance on equitable service provision, facilitate information sharing across agencies, and coordinate with the Equitable Data Working Group of the Chief Data Officer Council. Additionally, the bill amends provisions related to the Chief Data Officer Council to ensure that data collection and use are equitable and that the Council prioritizes equity in its functions."
+  ]
+ },
+ "119-hr-4481": {
+  "date": "2026-12-08T09:01:46.929Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The amendment removes the phrase 'sales made under' and related text, replacing it with the word 'sales.' This change is intended to clarify and simplify the legal basis for the use of the SDAF in facilitating defense sales to foreign partners.\""
+  ],
+  "summary": [
+   "This bill amends the Arms Export Control Act to modify the authorities related to the Special Defense Acquisition Fund (SDAF). Specifically, it changes the language in Section 51(b)(1) of the Act to streamline the process for using the SDAF in the context of defense sales.",
+   "The amendment removes the phrase 'sales made under' and related text, replacing it with the word 'sales.' This change is intended to clarify and simplify the legal basis for the use of the SDAF in facilitating defense sales to foreign partners."
+  ]
+ },
+ "119-hr-4533": {
+  "date": "2026-12-08T09:01:53.877Z",
+  "problems": [
+   "not supported by the bill text: \"The order requires federal agencies to review the names of federal properties and ensure they honor American greatness, as defined by the order.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14172, titled 'Restoring Names That Honor American Greatness,' into law. The order requires federal agencies to review the names of federal properties and ensure they honor American greatness, as defined by the order.",
+   "The provisions of the executive order are given the force and effect of law by this Act. The bill does not specify additional requirements, applicability, or enforcement mechanisms beyond those outlined in the executive order itself."
+  ]
+ },
+ "119-hr-4456": {
+  "date": "2026-12-08T09:12:45.939Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill prohibits the use of Federal funds provided to U.S. Immigration and Customs Enforcement (ICE) for certain civil immigration enforcement activities involving United States citizens. Specifically, it restricts the use of such funds to detain a citizen of the United States or to transport a citizen outside the United States.\""
+  ],
+  "summary": [
+   "This bill prohibits the use of Federal funds provided to U.S. Immigration and Customs Enforcement (ICE) for certain civil immigration enforcement activities involving United States citizens. Specifically, it restricts the use of such funds to detain a citizen of the United States or to transport a citizen outside the United States.",
+   "The restriction applies to any civil immigration enforcement activities conducted under the immigration laws, as defined in section 101 of the Immigration and Nationality Act. The prohibition is absolute and does not depend on other provisions of law.",
+   "The bill is cited as the 'Stop ICE from Kidnapping U.S. Citizens Act' and is directed at limiting the scope of ICE's operations in relation to U.S. citizens, focusing solely on the use of Federal funds for detention or transportation purposes."
+  ]
+ },
+ "119-hr-4444": {
+  "date": "2026-12-08T09:16:28.059Z",
+  "problems": [
+   "says what the bill does not do: \"It does not alter other requirements for discharge under bankruptcy proceedings, such as means testing, disclosure requirements, and exemption limitations.\""
+  ],
+  "summary": [
+   "This bill amends the Bankruptcy Code by changing the standard for discharging student loan debt from \"undue hardship\" to \"hardship.\" The amendment is made to Section 523(a)(8) of title 11, United States Code.",
+   "The amendment applies to all bankruptcy cases, whether they are commenced before, on, or after the date of the enactment of this Act. It does not alter other requirements for discharge under bankruptcy proceedings, such as means testing, disclosure requirements, and exemption limitations.",
+   "The bill does not address or change the criteria for determining \"hardship\" or provide specific definitions for it, leaving that determination to bankruptcy courts."
+  ]
  }
 }
