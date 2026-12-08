@@ -8875,5 +8875,175 @@
    "The bill establishes separate application of contribution and benefit limits for ESOPs compared to other defined contribution plans of the same employer. It also excludes forfeitures allocated to ESOP accounts from being counted as annual additions for purposes of section 415 of the Internal Revenue Code.",
    "These amendments apply to plan years beginning after the date of enactment of this Act and are intended to allow ESOP participants to fully benefit from their ESOP balances while also making contributions to other defined contribution plans without being limited by the same annual caps."
   ]
+ },
+ "119-s-1719": {
+  "date": "2026-12-08T13:24:58.683Z",
+  "problems": [
+   "the number \"$300\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to treat direct primary care service arrangements as medical care for tax purposes. It specifies that only eligible fee amounts, defined as fixed periodic fees not exceeding $150 per month (or $300 for arrangements covering multiple individuals), are considered for this treatment.",
+   "The bill also modifies provisions related to health savings accounts, ensuring that direct primary care service arrangements are not classified as health plans or insurance, thereby allowing contributions to health savings accounts to remain deductible. Additionally, it requires the reporting of direct primary care service arrangement fees on W-2 forms when provided in connection with employment.",
+   "The amendments apply to months beginning after December 31, 2025, and are indexed for inflation starting in taxable years beginning after 2026."
+  ]
+ },
+ "119-hr-3321": {
+  "date": "2026-12-08T13:25:53.720Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends title XIX of the Social Security Act to phase out the enhanced Federal medical assistance percentage (FMAP) for medical assistance provided to low-income adults under Medicaid. The enhanced FMAP, which provides a higher federal match rate for certain states, will be gradually reduced over time, beginning in 2027 and continuing through 2034, with the full phase-out completed by 2035.\""
+  ],
+  "summary": [
+   "This bill amends title XIX of the Social Security Act to phase out the enhanced Federal medical assistance percentage (FMAP) for medical assistance provided to low-income adults under Medicaid. The enhanced FMAP, which provides a higher federal match rate for certain states, will be gradually reduced over time, beginning in 2027 and continuing through 2034, with the full phase-out completed by 2035.",
+   "The bill introduces a mechanism to determine the reduction in the enhanced FMAP based on the difference between 90 percent and the state's FMAP for fiscal year 2026, divided by 8. It also allows expansion states to continue receiving the enhanced FMAP for newly eligible individuals with income not exceeding 100 percent of the federal poverty line, while non-expansion states may choose to provide medical assistance for certain low-income adults and apply the standard FMAP."
+  ]
+ },
+ "119-s-1693": {
+  "date": "2026-12-08T13:26:41.772Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also modifies the coverage level and premium subsidy under the Supplemental Coverage Option. It changes the coverage level from 14 to 10 and increases the maximum coverage level from 86 to 90. Additionally, it raises the premium subsidy from 65 to 80 percent.\""
+  ],
+  "summary": [
+   "The bill amends the Federal Crop Insurance Act to provide premium support for certain farm-based revenue protection or yield protection plans of insurance. Specifically, it requires the Corporation to pay a portion of the premium for these plans when elected based on enterprise units or whole farm units. The applicable factor for coverage levels described in paragraph (2)(F) is 77 percent, and for those described in paragraph (2)(G), it is 68 percent.",
+   "The bill also modifies the coverage level and premium subsidy under the Supplemental Coverage Option. It changes the coverage level from 14 to 10 and increases the maximum coverage level from 86 to 90. Additionally, it raises the premium subsidy from 65 to 80 percent.",
+   "The bill further requires the Corporation to conduct a study on the feasibility of modifying the Supplemental Coverage Option to provide coverage for counties larger than 1,400 square miles at levels smaller than county-wide and greater than individual coverage. The Corporation must submit a report on the study results and any recommendations to the relevant congressional committees within one year of enactment."
+  ]
+ },
+ "119-hr-3283": {
+  "date": "2026-12-08T13:32:00.497Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also changes the coverage level and premium subsidy under the Supplemental Coverage Option. It reduces the coverage level from 14 percent to 10 percent and increases the premium subsidy from 65 percent to 80 percent.\""
+  ],
+  "summary": [
+   "The bill amends the Federal Crop Insurance Act to modify premium support for certain crop insurance plans. Specifically, it requires the Corporation to pay a portion of the premium for individual farm-based revenue protection or yield protection plans when elected based on enterprise units or whole farm units. The applicable factor for coverage levels under subparagraph (F) is 77 percent, and for coverage levels under subparagraph (G), it is 68 percent.",
+   "The bill also changes the coverage level and premium subsidy under the Supplemental Coverage Option. It reduces the coverage level from 14 percent to 10 percent and increases the premium subsidy from 65 percent to 80 percent.",
+   "Additionally, the bill mandates the Corporation to conduct a study on the feasibility of modifying the Supplemental Coverage Option to provide coverage for counties larger than 1,400 square miles at levels smaller than county-wide and greater than individual coverage. The Corporation must submit a report on the study results and any recommendations to the relevant congressional committees within one year of enactment."
+  ]
+ },
+ "119-s-1650": {
+  "date": "2026-12-08T13:34:06.800Z",
+  "problems": [
+   "says what the bill does not do: \"The bill also includes a rule of construction clarifying that the amendments do not affect the Secretary of Veterans Affairs' authority regarding incentive pay and expedited hiring under section 706 of title 38, or other similar provisions of law.\""
+  ],
+  "summary": [
+   "This bill amends title 38, United States Code, to modify the authorities related to collective bargaining for employees of the Veterans Health Administration. It removes provisions that previously restricted collective bargaining rights under section 7422 of title 38.",
+   "The bill also includes a rule of construction clarifying that the amendments do not affect the Secretary of Veterans Affairs' authority regarding incentive pay and expedited hiring under section 706 of title 38, or other similar provisions of law."
+  ]
+ },
+ "119-hr-3243": {
+  "date": "2026-12-08T13:34:24.436Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"It does not address non-commercial forms of conversion therapy or practices that do not seek to change sexual orientation or gender identity.\""
+  ],
+  "summary": [
+   "This Act prohibits the practice of conversion therapy when provided for monetary compensation. It defines conversion therapy as any practice or treatment aimed at changing an individual's sexual orientation or gender identity, including efforts to alter behaviors, gender expressions, or sexual attractions. The Act excludes practices that provide support during a gender transition or offer acceptance and understanding to individuals.",
+   "The Act makes it unlawful to provide conversion therapy, to advertise such therapy with claims of effectiveness or safety, or to assist in its provision for compensation. Enforcement is handled by the Federal Trade Commission, the Attorney General, and state attorneys general, who may bring civil actions to obtain appropriate relief. The Federal Trade Commission is authorized to promulgate regulations to implement the Act.",
+   "The Act includes a severability clause, ensuring that if any provision is found unconstitutional, the remaining provisions will remain in effect. It does not address non-commercial forms of conversion therapy or practices that do not seek to change sexual orientation or gender identity."
+  ]
+ },
+ "119-s-1660": {
+  "date": "2026-12-08T13:36:24.656Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill enhances phase flexibility by allowing more Federal agencies to participate in Phase III awards and sets limits on the total value of awards provided under these programs.\""
+  ],
+  "summary": [
+   "This bill amends the Small Business Act to improve commercialization activities in the SBIR and STTR programs. It modifies peer review processes to include an assessment of the likelihood of commercialization and requires at least one reviewer with commercialization expertise for both SBIR and STTR programs.",
+   "The bill enhances phase flexibility by allowing more Federal agencies to participate in Phase III awards and sets limits on the total value of awards provided under these programs. It also requires Federal agencies participating in SBIR or STTR programs to designate a Technology Commercialization Official to support commercialization efforts and coordinate with other agencies.",
+   "The bill improves technical and business assistance by authorizing recipients of SBIR or STTR awards to select assistance services and increases the amount of funding available for such assistance. It also mandates a commercialization impact assessment report and provides for patent assistance through a prioritized patent examination program for SBIR and STTR recipients."
+  ]
+ },
+ "119-s-1649": {
+  "date": "2026-12-08T13:37:03.707Z",
+  "problems": [
+   "not supported by the bill text: \"A specified marketplace sale is defined as a sale where a marketplace provider hosts or facilitates product listings and collects and transmits payments to the seller, the article is transported to the United States from outside the country in connection with the sale, and the manufacturer is not the marketplace provider.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to treat certain marketplace providers as importers for purposes of the excise tax on sporting goods. Specifically, it adds a new subsection to section 4162 of the Code, which applies to specified marketplace sales of taxable sporting good articles. Under this provision, the marketplace provider is treated as the importer and seller of the article for excise tax purposes.",
+   "A specified marketplace sale is defined as a sale where a marketplace provider hosts or facilitates product listings and collects and transmits payments to the seller, the article is transported to the United States from outside the country in connection with the sale, and the manufacturer is not the marketplace provider. The term 'marketplace provider' refers to any person in the business of hosting product listings and collecting and transmitting payments. Related persons are treated as a single entity for the purposes of applying these provisions.",
+   "The bill also provides that the amendment applies to sales during calendar quarters beginning after 60 days following the enactment of the Act. It includes an exception if the excise tax would otherwise be imposed on a person other than the purchaser. The Secretary of the Treasury is directed to issue regulations or guidance to carry out the purposes of the amendment."
+  ]
+ },
+ "119-hr-3242": {
+  "date": "2026-12-08T13:39:18.945Z",
+  "problems": [
+   "not supported by the bill text: \"The bill also increases the minimum prison term for aliens who are previously removed from the United States and are later convicted of a crime. The minimum prison term is increased from 2 years to 10 years for those who are removed after a conviction for any crime, and from 10 years to 15 years for those removed after a conviction for a felony or a crime punishable by more than one year of imprisonment.\""
+  ],
+  "summary": [
+   "This bill amends the Immigration and Nationality Act to increase criminal penalties for aliens who are unlawfully present in the United States and are convicted of crimes. Specifically, it increases the minimum prison term for aliens who improperly enter the United States and are later convicted of any crime punishable by more than one year of imprisonment to not less than 5 years.",
+   "The bill also increases the minimum prison term for aliens who are previously removed from the United States and are later convicted of a crime. The minimum prison term is increased from 2 years to 10 years for those who are removed after a conviction for any crime, and from 10 years to 15 years for those removed after a conviction for a felony or a crime punishable by more than one year of imprisonment. Additionally, the bill expands the category of crimes that trigger the higher penalty to include any crime defined as a felony by the relevant jurisdiction of conviction."
+  ]
+ },
+ "119-hr-3256": {
+  "date": "2026-12-08T13:40:25.479Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new authorities, impose obligations, or allocate funds.\""
+  ],
+  "summary": [
+   "This bill designates the Runway 5L/23R at Marine Corps Air Station, Cherry Point, North Carolina, as the \"Lieutenant General Carey Runway.\" The designation applies to all official references to the runway in laws, regulations, maps, documents, records, and other papers of the United States.",
+   "The bill does not establish new authorities, impose obligations, or allocate funds. It solely provides for the renaming of the specified runway and ensures that all subsequent references to the runway reflect the new name."
+  ]
+ },
+ "119-s-1615": {
+  "date": "2026-12-08T13:42:02.872Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to provide competitive grants and technical assistance to eligible entities for habitat restoration projects that benefit shorebirds, waterfowl, and other wetlands-dependent birds in the Oregon and Washington Coastal Zone and the Columbia River Basin.\""
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of the Interior to establish a voluntary grant and technical assistance pilot program known as the Pacific Northwest Migratory Bird Conservation pilot program. The program is intended to provide competitive grants and technical assistance to eligible entities for habitat restoration projects that benefit shorebirds, waterfowl, and other wetlands-dependent birds in the Oregon and Washington Coastal Zone and the Columbia River Basin.",
+   "Eligible entities include Federal and State agencies, Tribal governments, nonprofit organizations, conservation districts, private landowners, and others determined appropriate by the Secretary. Funds may be used for water infrastructure and management projects, as well as projects that manage or enhance vegetative habitat. Grants may be awarded to projects that include long-term operation and maintenance plans, performance monitoring, and a non-Federal share of not less than 25 percent.",
+   "Funds may be used for planning, permitting, installing, or replacing habitat restoration projects, but not for regular operation and maintenance. The Secretary must establish criteria for the program in consultation with relevant entities. The bill also requires the Secretary to submit reports to Congress on the implementation of the program, including descriptions of funded projects. Authorization of appropriations is provided at $10,000,000 per fiscal year for fiscal years 2026 through 2030."
+  ]
+ },
+ "119-hr-3210": {
+  "date": "2026-12-08T13:43:12.126Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These programs are intended to provide education and resources focused on AI basics, applications, ethical considerations, and societal impacts.\""
+  ],
+  "summary": [
+   "This bill authorizes the National Science Foundation (NSF) to make awards to eligible entities, including nonprofit organizations and educational institutions, to develop, implement, and evaluate artificial intelligence (AI) literacy programs at the local level. These programs are intended to provide education and resources focused on AI basics, applications, ethical considerations, and societal impacts.",
+   "The bill requires recipients of NSF awards to submit annual reports detailing the AI literacy programs funded, the demographics of participants, and the impact of the programs on participants' understanding of AI. It also mandates that federal agencies, including the Department of Labor, the Department of Commerce, the Small Business Administration, and the Department of Education, submit reports to Congress on how they can advance AI literacy through their respective programs and identify existing awards that could be modified to include AI literacy as an eligible use of funds.",
+   "The bill defines key terms, including artificial intelligence, AI literacy, and ethical AI, to ensure clarity in the implementation of AI literacy initiatives across federal programs."
+  ]
+ },
+ "119-hr-3208": {
+  "date": "2026-12-08T13:44:40.547Z",
+  "problems": [
+   "says what the bill does not do: \"A rule of construction is included to clarify that the provisions of the bill do not apply to Taiwan.\""
+  ],
+  "summary": [
+   "This bill amends provisions in the Foreign Relations Authorization Act, Fiscal Years 1990 and 1991, to modify the criteria for limiting funds to the United Nations and other organizations. Specifically, it changes the language to prohibit providing funds to any organization that grants the Palestine Liberation Organization (PLO) any status, rights, or privileges beyond observer status.",
+   "It also amends the Foreign Relations Authorization Act, Fiscal Years 1994 and 1995, to replace references to 'full membership' with 'any status, rights, or privileges beyond observer status' in provisions that limit contributions to the United Nations and affiliated organizations. This amendment applies to any entity that provides the PLO with such status, rights, or privileges.",
+   "A rule of construction is included to clarify that the provisions of the bill do not apply to Taiwan."
+  ]
+ },
+ "119-s-1627": {
+  "date": "2026-12-08T13:45:42.373Z",
+  "problems": [
+   "not supported by the bill text: \"The bill also modifies provisions related to the Inspector General's authorities, specifying that the Inspector General of these entities will have the same responsibilities as those outlined in chapter 4 of title 5, including with respect to the Bureau of Consumer Financial Protection and Federal Reserve Banks. Additionally, it incorporates provisions from section 412(a) of title 5, applicable to the Inspector General and the Chairman of the Board of Governors of the Federal Reserve System, in a manner similar to how they apply to the Inspector General of the Department of the Treasury and the Secretary of the Treasury.\""
+  ],
+  "summary": [
+   "This bill amends title 5 of the United States Code to require the President to appoint and the Senate to confirm the Inspector General of the Board of Governors of the Federal Reserve System and the Bureau of Consumer Financial Protection.",
+   "The bill also modifies provisions related to the Inspector General's authorities, specifying that the Inspector General of these entities will have the same responsibilities as those outlined in chapter 4 of title 5, including with respect to the Bureau of Consumer Financial Protection and Federal Reserve Banks. Additionally, it incorporates provisions from section 412(a) of title 5, applicable to the Inspector General and the Chairman of the Board of Governors of the Federal Reserve System, in a manner similar to how they apply to the Inspector General of the Department of the Treasury and the Secretary of the Treasury."
+  ]
+ },
+ "119-hr-3221": {
+  "date": "2026-12-08T13:45:49.774Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new visa categories or alter the definitions of E1 and E2 status, but rather modifies the list of eligible foreign states based on reciprocal treatment between the United States and Iceland.\""
+  ],
+  "summary": [
+   "This bill amends the Immigration and Nationality Act to include Iceland in the list of foreign states whose nationals are eligible for admission into the United States as E1 and E2 nonimmigrants. The inclusion is conditional on the Government of Iceland providing similar nonimmigrant status to nationals of the United States.",
+   "The provisions apply to clauses (i) and (ii) of section 101(a)(15)(E) of the Immigration and Nationality Act, which govern the eligibility criteria for E1 and E2 nonimmigrant visas. The bill does not establish new visa categories or alter the definitions of E1 and E2 status, but rather modifies the list of eligible foreign states based on reciprocal treatment between the United States and Iceland."
+  ]
+ },
+ "119-s-1603": {
+  "date": "2026-12-08T13:46:00.927Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This clarification is intended to affect how these entities are treated under the tax-exempt controlled entity rules.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to clarify the tax-exempt controlled entity rules as they apply to certain stock of government-sponsored enterprises. Specifically, it modifies Section 168(h)(6)(F)(iii)(I) by adding a new sentence that clarifies the definition of a 'tax-exempt entity' in the context of the Federal Home Loan Mortgage Corporation and the Federal National Mortgage Association.",
+   "Under the amendment, the term 'tax-exempt entity' does not include the United States or any agency or instrumentality of the United States when applying the preceding sentence. This clarification is intended to affect how these entities are treated under the tax-exempt controlled entity rules.",
+   "The amendment applies to taxable years ending after July 30, 2008."
+  ]
  }
 }
