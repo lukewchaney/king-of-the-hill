@@ -7881,5 +7881,309 @@
    "The pilot program requires eligible child care providers to ensure that they do not reduce child care slots for nonmilitary families or construct new facilities. The Secretary of Defense must develop a centralized administrative system to manage the program and provide regular briefings and reports to Congress on its implementation and progress. The program is set to commence no later than January 1, 2026, and terminate on December 31, 2030, with the possibility of extension through 2032 if approved by Congress.",
    "The bill also requires the Secretary of Defense to submit a report to Congress on the unmet need for child care in areas with significant populations of members of the Armed Forces, including assessments of child care availability and efforts to recruit and retain child care providers. The report must include data on military families and collaborate with nongovernmental organizations to map child care gaps."
   ]
+ },
+ "119-hjres-102": {
+  "date": "2026-12-08T10:56:29.787Z",
+  "problems": [
+   "not supported by the bill text: \"The amendment also establishes twelve Electors at-large for President and Vice-President, who would be appointed by Congress and cast their votes for the candidates receiving the most votes in the national popular vote.\""
+  ],
+  "summary": [
+   "This bill proposes a constitutional amendment to increase the representation of the Senate by adding twelve Senators at-large, who would be elected by a national popular vote. These Senators would serve six-year terms, have the same age and citizenship requirements as current Senators, and be divided equally among the three classes of Senate seats, with one-third elected every two years.",
+   "The amendment also establishes twelve Electors at-large for President and Vice-President, who would be appointed by Congress and cast their votes for the candidates receiving the most votes in the national popular vote. These Electors would meet in the District of Columbia and be included in the total number of Electors for the purposes of the Twelfth Amendment. The amendment requires Congress to enforce its provisions through legislation."
+  ]
+ },
+ "119-sres-304": {
+  "date": "2026-12-08T10:56:47.690Z",
+  "problems": [
+   "the number \"1950,\" is not in the bill text"
+  ],
+  "summary": [
+   "This resolution commemorates the 75th anniversary of the outbreak of the Korean War, which began on June 25, 1950, when North Korean forces invaded the Republic of Korea. It honors the service, sacrifice, and bravery of U.S. and allied military personnel who fought during the conflict, as well as the resilience of the Republic of Korea and its people during the war.",
+   "The resolution recognizes the Republic of Korea as a vital ally and a key contributor to regional stability and democratic values in the Indo-Pacific region. It reaffirms the United States' commitment to maintaining a strong and prepared military force capable of deterring aggression and protecting national security interests. The resolution also urges continued investment in military training, equipment, and support to ensure readiness across all domains.",
+   "Finally, the resolution calls upon the people of the United States to remember the Korean War not as the 'Forgotten War,' but as the 'Noble War,' emphasizing its role in preserving freedom and exemplifying the courage and sacrifice of U.S. service members."
+  ]
+ },
+ "119-s-2168": {
+  "date": "2026-12-08T10:58:21.263Z",
+  "problems": [
+   "not supported by the bill text: \"[1] These duties apply in addition to any other applicable duties, including antidumping and countervailing duties.\"",
+   "not supported by the bill text: \"[1] finally reaching 50% plus a $100 per unit fee after four years.\"",
+   "not supported by the bill text: \"[2] Exemptions apply to certain aircraft authorized by the Federal Aviation Administration and not manufactured by covered foreign entities.\"",
+   "not supported by the bill text: \"[3] It also provides grants to U.S. manufacturers of unmanned aircraft components for workforce development and to increase domestic manufacturing capacity.\""
+  ],
+  "summary": [
+   "This bill amends the Harmonized Tariff Schedule of the United States to increase the rate of duty on unmanned aircraft and parts for such aircraft imported from the People's Republic of China. The duty increases are applied in stages, starting at 30% for the first year after enactment, increasing to 35%, 40%, and 45% in subsequent years, and finally reaching 50% plus a $100 per unit fee after four years. These duties apply in addition to any other applicable duties, including antidumping and countervailing duties.",
+   "The bill also establishes strengthened rules of origin for unmanned aircraft and parts, requiring documentation to confirm that certain components are not manufactured in China and that the products themselves are not entirely manufactured in China or a foreign adversary country. Exemptions apply to certain aircraft authorized by the Federal Aviation Administration and not manufactured by covered foreign entities. These rules apply to unmanned aircraft starting in 2028 and to parts in 2031.",
+   "Additionally, the bill creates a trust fund to support the purchase or lease of secure unmanned aircraft systems by first responders, farmers, ranchers, and critical infrastructure providers. It also provides grants to U.S. manufacturers of unmanned aircraft components for workforce development and to increase domestic manufacturing capacity. The trust fund is funded by duties collected on imports from China and is available for use in the fiscal year of receipt and the following fiscal year."
+  ]
+ },
+ "119-hr-4148": {
+  "date": "2026-12-08T10:58:35.962Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not alter or amend any other provisions of law, nor does it establish new requirements or obligations.\""
+  ],
+  "summary": [
+   "This bill provides that the final rule submitted by the Department of Labor relating to 'Updating the Davis-Bacon and Related Acts Regulation' (88 Fed. Reg. 57526 (August 23, 2023)) shall have no force or effect.",
+   "The bill does not alter or amend any other provisions of law, nor does it establish new requirements or obligations. It specifically targets the referenced rule and nullifies its application."
+  ]
+ },
+ "119-hr-3538": {
+  "date": "2026-12-08T11:01:44.539Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The Network is designed to assist federal wildlife law enforcement agencies with the placement and care of confiscated animals, including those that are CITES species or threatened or endangered species.\""
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of the Interior to establish a Wildlife Confiscations Network, a voluntary, cooperative program in partnership with a professional accrediting zoological association. The Network is designed to assist federal wildlife law enforcement agencies with the placement and care of confiscated animals, including those that are CITES species or threatened or endangered species.",
+   "The Network will establish a coordinated response protocol for the care of confiscated animals, maintain a database of qualified animal care facilities, and serve as the single point of contact for federal agencies. Qualified facilities include zoological and aquarium facilities, wildlife sanctuaries, rescue and rehabilitation organizations, and universities, provided they meet criteria set by a committee established under the Network.",
+   "Authorization of appropriations is provided for $5,000,000 per fiscal year from 2026 through 2030 to carry out the provisions of the bill."
+  ]
+ },
+ "119-hr-4112": {
+  "date": "2026-12-08T11:10:27.547Z",
+  "problems": [
+   "describes editing steps (punctuation, renumbering) instead of what the change means: \"The bill also reorganizes certain sections of chapter 8 of title 5, United States Code, by removing and redesignating subsections.\""
+  ],
+  "summary": [
+   "This bill amends the Congressional Review Act by modifying the procedures related to the disapproval of agency rules. It changes the definition of a 'joint resolution' used in the disapproval process to specify that such a resolution must be introduced after the relevant report is received by Congress and must contain specific language disapproving a rule submitted by an agency.",
+   "The bill also reorganizes certain sections of chapter 8 of title 5, United States Code, by removing and redesignating subsections. These changes adjust the structure of the law but do not alter the substantive requirements for the disapproval process."
+  ]
+ },
+ "119-hr-4095": {
+  "date": "2026-12-08T11:12:43.498Z",
+  "problems": [
+   "not supported by the bill text: \"It modifies section 21103 to include yardmaster employees in the scope of duty hour restrictions, ensuring they are subject to the same rules as train employees regarding maximum hours of service and rest periods.\""
+  ],
+  "summary": [
+   "This bill amends title 49, United States Code, to extend duty hour limitations to yardmaster employees, in addition to train employees. It modifies section 21103 to include yardmaster employees in the scope of duty hour restrictions, ensuring they are subject to the same rules as train employees regarding maximum hours of service and rest periods.",
+   "The bill also amends section 21101 to define a 'yardmaster employee' as an individual responsible for supervising and coordinating the control of trains and engines operating within a rail yard. Additionally, it updates the table of sections for chapter 211 of title 49 to reflect the expanded scope of section 21103."
+  ]
+ },
+ "119-hr-3752": {
+  "date": "2026-12-08T11:19:01.330Z",
+  "problems": [
+   "not supported by the bill text: \"The bill does not specify the exact locations or time periods for which the presumption applies, but it is tied to the Vietnam era. It does not address other diseases, exposure to herbicides beyond the scope of the amendment, or other provisions of title 38.\""
+  ],
+  "summary": [
+   "This bill amends title 38, United States Code, to establish a presumption of service connection for glioblastoma multiforme for veterans who served in certain locations during the Vietnam era. The amendment adds 'glioblastoma multiforme' to the list of diseases for which a presumption of service connection applies under section 1116(a)(2) of title 38.",
+   "The bill does not specify the exact locations or time periods for which the presumption applies, but it is tied to the Vietnam era. It does not address other diseases, exposure to herbicides beyond the scope of the amendment, or other provisions of title 38."
+  ]
+ },
+ "119-hr-4088": {
+  "date": "2026-12-08T11:20:37.050Z",
+  "problems": [
+   "not supported by the bill text: \"[3] In addition, the bill makes a conforming amendment to Section 206(i) of the State Department Basic Authorities Act of 1956. This amendment modifies the role of the Zoning Commission's representative on the Board of Zoning Adjustment when dealing with applications from foreign missions. It replaces the Zoning Commission's representative with an official designated by the President.\""
+  ],
+  "summary": [
+   "This bill revises the composition of the Zoning Commission for the District of Columbia by changing the way its members are appointed. Currently, the Commission includes members appointed by the Mayor and other officials. Under this bill, the Commission will consist solely of members appointed by the Government of the District of Columbia.",
+   "The bill amends the first section of the Act of March 1, 1920, by removing references to the Architect of the Capitol, the Director of the National Park Service, and other officials who previously had a role in appointing members of the Commission. It also removes references to the Mayor appointing members of the Commission in several sections of the law.",
+   "In addition, the bill makes a conforming amendment to Section 206(i) of the State Department Basic Authorities Act of 1956. This amendment modifies the role of the Zoning Commission's representative on the Board of Zoning Adjustment when dealing with applications from foreign missions. It replaces the Zoning Commission's representative with an official designated by the President."
+  ]
+ },
+ "119-hr-4060": {
+  "date": "2026-12-08T11:22:14.497Z",
+  "problems": [
+   "not supported by the bill text: \"The bill also removes the provision that limits the duration of such temporary adjustments, thereby making the authority to make these adjustments permanent.\""
+  ],
+  "summary": [
+   "This bill amends title 37, United States Code, to modify the threshold for the Secretary of Defense to make temporary adjustments to the basic allowance for housing for members of the uniformed services. Specifically, it lowers the threshold from 20 percent to 15 percent.",
+   "The bill also removes the provision that limits the duration of such temporary adjustments, thereby making the authority to make these adjustments permanent."
+  ]
+ },
+ "119-s-2133": {
+  "date": "2026-12-08T11:24:13.089Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The repeal removes the legal requirements and authorities established by the Caesar Syria Civilian Protection Act of 2019 from the United States Code.\""
+  ],
+  "summary": [
+   "This bill repeals the Caesar Syria Civilian Protection Act of 2019, which was previously enacted as title LXXIV of division F of Public Law 116-92.",
+   "The repeal removes the legal requirements and authorities established by the Caesar Syria Civilian Protection Act of 2019 from the United States Code."
+  ]
+ },
+ "119-sres-287": {
+  "date": "2026-12-08T11:26:21.328Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The resolution calls for the restoration of the United States Refugee Admissions Program, which was suspended by Executive Order 14163, and criticizes policies that have limited refugee admissions and affected resettlement.\""
+  ],
+  "summary": [
+   "This resolution reaffirms the United States' commitment to promoting the safety, health, and well-being of refugees and displaced persons both domestically and globally. It highlights the significance of World Refugee Day and the 74th anniversary of the Convention relating to the Status of Refugees, emphasizing the ongoing global refugee crisis and the challenges faced by displaced populations, including those from Syria, Ukraine, Afghanistan, Sudan, Venezuela, Haiti, Gaza, the Democratic Republic of the Congo, and the Sahel region.",
+   "The resolution calls for the restoration of the United States Refugee Admissions Program, which was suspended by Executive Order 14163, and criticizes policies that have limited refugee admissions and affected resettlement. It emphasizes the importance of asylum protections, the principle of non-refoulement, and the need to uphold the Refugee Act of 1980. The resolution also urges the administration to work with international partners to address the root causes of displacement, support host countries, and ensure the inclusion of refugees in policy solutions affecting them."
+  ]
+ },
+ "119-s-2116": {
+  "date": "2026-12-08T11:30:29.424Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This list is intended to be used in the review of real estate transactions under section 721 of the Act.\""
+  ],
+  "summary": [
+   "This bill amends the Defense Production Act of 1950 to require the Committee on Foreign Investment in the United States (CFIUS) to establish a list of facilities and property of the U.S. Government that are sensitive for national security reasons. This list is intended to be used in the review of real estate transactions under section 721 of the Act.",
+   "The bill also mandates that CFIUS annually review and update this list, with each member of the Committee required to review the facilities and property of the agency they represent and submit a report to the chairperson, including any recommended updates or revisions. Additionally, CFIUS must include a list of all notices, declarations, and reviews related to national security sensitive sites in its annual reports and provide a certification that the list reflects recommended updates."
+  ]
+ },
+ "119-s-2089": {
+  "date": "2026-12-08T11:35:10.726Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These requirements are intended to be consistent with other rules and regulations under the Act and should not unnecessarily duplicate existing requirements.\""
+  ],
+  "summary": [
+   "This bill amends the Endangered Species Act of 1973 to provide exceptions for certain activities involving sturgeon that are held in captivity or in a controlled environment. Specifically, it modifies section 9(b) to exclude sturgeon farmed and legally held in captivity or in a controlled environment, as well as their progeny, from the application of subsection (a)(1) and section 7(a)(2) of the Act, until such time as the sturgeon or progeny is intentionally returned to a wild state.",
+   "The bill requires individuals holding such sturgeon or progeny to demonstrate that the sturgeon or progeny qualifies under the exception and to maintain and submit to the Secretary of the Interior, upon request, inventories, documentation, and records as may be required by regulation. These requirements are intended to be consistent with other rules and regulations under the Act and should not unnecessarily duplicate existing requirements."
+  ]
+ },
+ "119-s-2099": {
+  "date": "2026-12-08T11:35:54.517Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The repeal applies to the entire text of the Robinson-Patman Act, including all provisions and amendments that were previously in place. This action removes the legal framework established by the Act, which governed certain aspects of price discrimination in interstate commerce.\""
+  ],
+  "summary": [
+   "This bill repeals the Robinson-Patman Act of 1936, which is also referred to as the Act of June 19, 1936. The Act, along with any amendments made to it, is no longer in effect under this legislation.",
+   "The repeal applies to the entire text of the Robinson-Patman Act, including all provisions and amendments that were previously in place. This action removes the legal framework established by the Act, which governed certain aspects of price discrimination in interstate commerce."
+  ]
+ },
+ "119-hr-4031": {
+  "date": "2026-12-08T11:38:52.758Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The initiative aims to promote citizen safety, counter transnational criminal organizations, build law enforcement and justice sector capacity, prevent crime, enhance natural disaster resilience, combat corruption, promote the rule of law, and support public diplomacy efforts in the region.\""
+  ],
+  "summary": [
+   "This bill authorizes the Caribbean Basin Security Initiative, which is to be carried out by the Secretary of State and the Administrator of the United States Agency for International Development in designated beneficiary countries. The initiative aims to promote citizen safety, counter transnational criminal organizations, build law enforcement and justice sector capacity, prevent crime, enhance natural disaster resilience, combat corruption, promote the rule of law, and support public diplomacy efforts in the region.",
+   "The bill requires the submission of an implementation plan within 180 days of enactment, outlining a multi-year strategy, roles of federal agencies, coordination mechanisms, and benchmarks for measuring progress. It also authorizes $88 million per year for fiscal years 2025 through 2029 for the initiative. Additionally, the bill mandates the development of a strategy to enhance natural disaster response and resilience, including the submission of a strategy and annual progress reports to Congress."
+  ]
+ },
+ "119-s-2093": {
+  "date": "2026-12-08T11:39:59.869Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to support country-driven projects that enhance rural communities' access to critical services and opportunities.\""
+  ],
+  "summary": [
+   "This bill establishes a rural mobility program within the United States Agency for International Development (USAID) to promote access to affordable, fit-for-purpose bicycles in sub-Saharan Africa. The program is intended to support country-driven projects that enhance rural communities' access to critical services and opportunities.",
+   "The program authorizes appropriations of $3,000,000 for fiscal years 2026 and 2027, and $6,000,000 for each fiscal year from 2028 through 2030 and thereafter. USAID is required to partner with existing entities overseas that have successful models for providing access to affordable bicycles. The Administrator of USAID must submit reports to specified congressional committees regarding prior and current projects related to rural bicycle mobility.",
+   "The reports must include information on countries where USAID embedded rural bicycle mobility into its strategies, the number of bicycles distributed, and assessments of project outcomes and lessons learned. These reports are to be submitted within 30 days of enactment and annually thereafter, beginning December 30, 2026."
+  ]
+ },
+ "119-hr-4043": {
+  "date": "2026-12-08T11:40:10.835Z",
+  "problems": [
+   "says what the bill does not do: \"It does not alter the agreement itself or create new obligations under it.\""
+  ],
+  "summary": [
+   "This bill prohibits the President or any designee from violating any provision of The Agreement between the Government of the United States of America and the Government of Canada Concerning Transit Pipelines, signed on January 28, 1977 (TIAS 8720).",
+   "The bill applies to the executive branch and reinforces compliance with the existing terms of the agreement by preventing actions that would contravene its provisions. It does not alter the agreement itself or create new obligations under it."
+  ]
+ },
+ "119-hr-4021": {
+  "date": "2026-12-08T11:40:44.021Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This bill prohibits the use of federal funds by any agency to develop, organize, administer, engage in, promote, or endorse activities that aim to promote or recognize Lesbian, Gay, Bisexual, Transgender, Queer, and Intersex Pride Month or any event with a similar theme.\""
+  ],
+  "summary": [
+   "This bill prohibits the use of federal funds by any agency to develop, organize, administer, engage in, promote, or endorse activities that aim to promote or recognize Lesbian, Gay, Bisexual, Transgender, Queer, and Intersex Pride Month or any event with a similar theme. Such activities include events, initiatives, official communications, social media posts, educational programs, or public campaigns.",
+   "The bill also prohibits the display of any flag that represents sexual orientation or gender identity on federal property or grounds by any agency. The term 'agency' is defined in accordance with section 551(1) of title 5, United States Code."
+  ]
+ },
+ "119-sres-282": {
+  "date": "2026-12-08T11:41:22.518Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The resolution honors the memory of the victims, including Reverend Clementa Pinckney, Reverend Sharonda Coleman-Singleton, Cynthia Hurd, Susie Jackson, Ethel Lance, Reverend DePayne Middleton-Doctor, Tywanza Sanders, Reverend Daniel Simmons, Sr., and Myra Thompson, among others. It references the conviction and sentencing of the perpetrator, Dylann Roof, who was sentenced to life in prison without the possibility of parole in state court and is currently on death row for federal convictions.\""
+  ],
+  "summary": [
+   "This resolution commemorates June 17, 2025, as the tenth anniversary of the Mother Emanuel AME Church shooting that occurred on June 17, 2015. It acknowledges the tragic event in which a gunman killed nine African-American parishioners during a prayer meeting at the church in Charleston, South Carolina.",
+   "The resolution honors the memory of the victims, including Reverend Clementa Pinckney, Reverend Sharonda Coleman-Singleton, Cynthia Hurd, Susie Jackson, Ethel Lance, Reverend DePayne Middleton-Doctor, Tywanza Sanders, Reverend Daniel Simmons, Sr., and Myra Thompson, among others. It references the conviction and sentencing of the perpetrator, Dylann Roof, who was sentenced to life in prison without the possibility of parole in state court and is currently on death row for federal convictions.",
+   "The resolution also recognizes the resilience of the church community and reflects on the enduring hope that evil does not have the final word, citing biblical references to faith and forgiveness."
+  ]
+ },
+ "119-hr-3949": {
+  "date": "2026-12-08T11:42:05.937Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new regulations or impose additional requirements beyond the exemption from CFATS.\""
+  ],
+  "summary": [
+   "This bill directs the Secretary of Homeland Security to exempt certain propane tanks from the Chemical Facility Anti-Terrorism Standards (CFATS) regulations. Specifically, propane tanks with a capacity of up to 126,000 pounds of propane are to be exempted from these regulations.",
+   "The exemption applies to any propane tank meeting the specified capacity threshold. The bill does not establish new regulations or impose additional requirements beyond the exemption from CFATS."
+  ]
+ },
+ "119-hr-4010": {
+  "date": "2026-12-08T11:43:09.788Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new funding, create new agencies, or impose additional requirements beyond the prohibition on Department of Defense contracts with foreign-owned online tutoring services from countries of concern.\""
+  ],
+  "summary": [
+   "This bill amends Section 854 of the Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025 to prohibit the Department of Defense from entering into contracts with certain foreign-owned online tutoring services.",
+   "The amendment replaces the specific reference to the People's Republic of China with a broader term, 'country of concern,' and defines this term to include China, Russia, Iran, and North Korea. The prohibition applies to online tutoring services owned by entities located in any of these countries.",
+   "The bill does not establish new funding, create new agencies, or impose additional requirements beyond the prohibition on Department of Defense contracts with foreign-owned online tutoring services from countries of concern."
+  ]
+ },
+ "119-hr-3909": {
+  "date": "2026-12-08T11:43:56.234Z",
+  "problems": [
+   "not supported by the bill text: \"The bill also adjusts the capacity thresholds for facilities with aggregate aboveground storage capacity greater than 10,000 gallons but less than 42,000 gallons, and modifies the threshold for facilities with less than or equal to 10,000 gallons. Additionally, it removes a provision that previously applied the SPCC rule to farms with an aggregate aboveground storage capacity of less than or equal to 10,000 gallons.\""
+  ],
+  "summary": [
+   "This bill amends the Water Resources Reform and Development Act of 2014 to modify the application of the Spill Prevention, Control, and Countermeasure (SPCC) rule to certain farms. It increases the aggregate aboveground storage capacity threshold for farms subject to the SPCC rule from 20,000 gallons to 42,000 gallons.",
+   "The bill also adjusts the capacity thresholds for facilities with aggregate aboveground storage capacity greater than 10,000 gallons but less than 42,000 gallons, and modifies the threshold for facilities with less than or equal to 10,000 gallons. Additionally, it removes a provision that previously applied the SPCC rule to farms with an aggregate aboveground storage capacity of less than or equal to 10,000 gallons."
+  ]
+ },
+ "119-hr-3931": {
+  "date": "2026-12-08T11:46:10.241Z",
+  "problems": [
+   "says what the bill does not do: \"The amendment does not alter the requirement that each State shall perform the duties described in the section, but it introduces a new provision that affects the Federal share based on the employment of a safe routes to school coordinator.\""
+  ],
+  "summary": [
+   "This bill amends title 23, United States Code, to modify the Federal share for certain projects or activities under section 208(g)(3). Specifically, it changes the language to include a new provision regarding the Federal share.",
+   "If a State employs a safe routes to school coordinator, the Federal share for a project or activity eligible under this section shall be 95 percent. This applies regardless of any other provision in the title.",
+   "The amendment does not alter the requirement that each State shall perform the duties described in the section, but it introduces a new provision that affects the Federal share based on the employment of a safe routes to school coordinator."
+  ]
+ },
+ "119-sjres-58": {
+  "date": "2026-12-08T11:47:26.834Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The amendment would grant Congress the power to enact laws that prevent the physical desecration of the U.S. flag, but it does not specify the exact form of such desecration or the penalties for violating these laws.\""
+  ],
+  "summary": [
+   "This joint resolution proposes a constitutional amendment that would authorize Congress to prohibit the physical desecration of the flag of the United States.",
+   "The amendment would grant Congress the power to enact laws that prevent the physical desecration of the U.S. flag, but it does not specify the exact form of such desecration or the penalties for violating these laws.",
+   "The proposed amendment requires ratification by the legislatures of three-fourths of the states within seven years after its submission by Congress to become part of the Constitution."
+  ]
+ },
+ "119-hr-3941": {
+  "date": "2026-12-08T11:47:46.328Z",
+  "problems": [
+   "not supported by the bill text: \"The repeal removes the provisions of that section from the United States Code, effectively eliminating the legal requirements and restrictions established by the Act.\""
+  ],
+  "summary": [
+   "This bill repeals Section 5123 of Public Law 118-159, which is known as the Caesar Syria Civilian Protection Act of 2019. The repeal removes the provisions of that section from the United States Code, effectively eliminating the legal requirements and restrictions established by the Act.",
+   "The bill does not add new provisions or impose new requirements. It solely removes the specified section of Public Law 118-159, thereby altering the legal framework related to the Caesar Syria Civilian Protection Act of 2019."
+  ]
+ },
+ "119-s-2075": {
+  "date": "2026-12-08T11:54:09.311Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The MEDEVAC variant is intended to enhance patient care and survivability, while the special operations variant is tailored for the United States Special Operations Command, incorporating advanced sensors, weapons systems, and mission modules.\""
+  ],
+  "summary": [
+   "This bill authorizes the Secretary of the Army to accelerate the research, development, test, evaluation, and initial procurement of two variant configurations of the Future Long Range Assault Aircraft (FLRAA): a medical evacuation (MEDEVAC) configuration and a special operations configuration.",
+   "The MEDEVAC variant is intended to enhance patient care and survivability, while the special operations variant is tailored for the United States Special Operations Command, incorporating advanced sensors, weapons systems, and mission modules. The Secretary must coordinate with relevant stakeholders, including the Army Medical Department and USSOCOM, and ensure commonality in components across configurations to reduce costs.",
+   "The bill does not authorize new appropriations but requires the Secretary to report to Congress within 180 days of enactment on the status of development, testing, and estimated timelines and funding needs for the variants."
+  ]
+ },
+ "119-hr-2234": {
+  "date": "2026-12-08T11:58:04.918Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill also establishes certification requirements for anesthesia professionals, including physician anesthesiologists and CRNAs, and requires these professionals to complete a minimum of 25 hours of direct patient anesthesia care annually. Failure to comply with these requirements may result in suspension from employment within the Department of Veterans Affairs.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Veterans Affairs to update standards for anesthesia and pain management services within the Veterans Health Administration. Specifically, it mandates alignment of VHA standards for certified registered nurse anesthetists (CRNAs) with those of the Defense Health Agency, ensuring CRNAs are recognized as licensed independent practitioners in accordance with specified practice standards.",
+   "The bill also establishes certification requirements for anesthesia professionals, including physician anesthesiologists and CRNAs, and requires these professionals to complete a minimum of 25 hours of direct patient anesthesia care annually. Failure to comply with these requirements may result in suspension from employment within the Department of Veterans Affairs.",
+   "Additionally, the bill directs the Comptroller General of the United States to submit an annual report to the Committees on Veterans' Affairs in both the House of Representatives and the Senate. The report must include data on outcomes and cost effectiveness of different anesthesia delivery models used in the Veterans Health Administration."
+  ]
+ },
+ "119-s-2020": {
+  "date": "2026-12-08T11:58:51.325Z",
+  "problems": [
+   "says what the bill does not do: \"The bill also includes severability and rules of construction provisions to ensure that the invalidity of any part of the bill does not affect the rest of the legislation.\""
+  ],
+  "summary": [
+   "This bill amends the Communications Act of 1934 to prohibit the Corporation for Public Broadcasting from providing federal funds, directly or indirectly, to the National Public Radio (NPR), Public Broadcasting Service (PBS), or their successors or licensees. The Corporation must cancel existing funding and revise grant eligibility criteria to ensure compliance with this prohibition.",
+   "Federal agencies are required to terminate any direct or indirect funding to NPR and PBS, and to review existing grants, contracts, or funding instruments with these organizations to ensure compliance with their terms. The bill also includes severability and rules of construction provisions to ensure that the invalidity of any part of the bill does not affect the rest of the legislation."
+  ]
  }
 }
