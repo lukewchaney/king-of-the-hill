@@ -9988,5 +9988,303 @@
    "The credit is subject to a taxpayer-specific limitation and an aggregate national limitation, which increases over time, starting at $1 billion for 2026 and reaching $2 billion annually for 2027 through 2030. The Secretary of the Treasury is responsible for allocating the credit among eligible applicants, with regulations to be developed in consultation with relevant federal agencies.",
    "The bill also modifies existing provisions to prevent double benefit from the credit, ensuring that expenses used for this credit are not also used for another research credit. The credit is available through 2035 and applies to both for-profit and tax-exempt entities, with specific rules for transferring the credit to eligible project partners."
   ]
+ },
+ "119-hr-2067": {
+  "date": "2026-12-10T05:52:33.058Z",
+  "problems": [
+   "not supported by the bill text: \"The bill requires retirement plans to disclose existing investments in covered entities, including the aggregate value of such investments, the identities of the entities involved, and the lists on which they are placed. It also mandates disclosure of any ongoing agreements related to such investments, including the terms and expiration dates of those agreements.\"",
+   "not supported by the bill text: \"The bill defines key terms such as 'covered entity,' 'foreign adversary entity,' and 'sanctioned entity,' and requires the Secretary of Labor to issue implementing regulations within 180 days of enactment, with the regulations taking effect one year after enactment.\""
+  ],
+  "summary": [
+   "The bill amends the Employee Retirement Income Security Act of 1974 to prohibit plan fiduciaries from engaging in transactions that result in retirement plans acquiring interests, lending money, or transferring assets or data to covered entities, which include foreign adversary entities and sanctioned entities. This prohibition applies to all such transactions unless specific exceptions apply.",
+   "The bill requires retirement plans to disclose existing investments in covered entities, including the aggregate value of such investments, the identities of the entities involved, and the lists on which they are placed. It also mandates disclosure of any ongoing agreements related to such investments, including the terms and expiration dates of those agreements.",
+   "The bill defines key terms such as 'covered entity,' 'foreign adversary entity,' and 'sanctioned entity,' and requires the Secretary of Labor to issue implementing regulations within 180 days of enactment, with the regulations taking effect one year after enactment."
+  ]
+ },
+ "119-sres-123": {
+  "date": "2026-12-10T05:56:23.632Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These programs are designed to support the recruitment, hiring, and retention of a diverse and qualified workforce for the Department of State and the United States Agency for International Development (USAID).\""
+  ],
+  "summary": [
+   "This resolution recognizes the contributions of four graduate fellowship programs: the Charles B. Rangel Graduate Fellowship Program, the Thomas R. Pickering Foreign Affairs Graduate Fellowship Program, the William D. Clarke, Sr. Diplomatic Security Fellowship, and the Donald M. Payne International Development Graduate Fellowship Program. These programs are designed to support the recruitment, hiring, and retention of a diverse and qualified workforce for the Department of State and the United States Agency for International Development (USAID).",
+   "The resolution emphasizes that these fellowships help increase the inclusion of Pell-eligible and first-generation college graduates in the Foreign Service and promote the employment of candidates from historically excluded groups. It also notes that these programs are statutorily mandated and were enacted on a bipartisan basis to address long-standing issues of exclusion in the Department of State and USAID.",
+   "The resolution reaffirms the importance of these fellowships to United States national security and foreign policy and highlights the investment by U.S. taxpayers in ensuring that the Department of State and USAID can recruit top talent from across the country and strengthen the development and diplomatic capabilities of the United States."
+  ]
+ },
+ "119-hres-219": {
+  "date": "2026-12-10T05:56:36.980Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These programs are designed to support the recruitment, hiring, and retention of a diverse and qualified workforce for the Department of State and USAID by providing opportunities for students from historically excluded groups and those with financial need.\""
+  ],
+  "summary": [
+   "This resolution recognizes the contributions of four graduate fellowship programs: the Charles B. Rangel Graduate Fellowship Program, the Thomas R. Pickering Foreign Affairs Graduate Fellowship Program, the William D. Clarke, Sr. Diplomatic Security Fellowship, and the Donald M. Payne International Development Graduate Fellowship Program. These programs are designed to support the recruitment, hiring, and retention of a diverse and qualified workforce for the Department of State and USAID by providing opportunities for students from historically excluded groups and those with financial need.",
+   "The resolution emphasizes that these fellowships are statutorily mandated and have been enacted by Congress on a bipartisan basis. It highlights that the programs have been instrumental in increasing the inclusion of Pell-eligible and first-generation college graduates in the Foreign Service and that fellows undergo the same rigorous selection and security clearance processes as other Foreign Service members. The resolution also notes that these programs are essential for building a strong, merit-based, and diverse national security workforce.",
+   "The resolution reaffirms the importance of these fellowships to U.S. national security, foreign policy, and development efforts. It underscores the role of Historically Black Colleges and Universities, Hispanic-serving institutions, and other minority-serving institutions in preparing the next generation of international affairs professionals. It also states that the Secretary of State and Administrator of USAID are required by law to consult with Congress before making any modifications to these programs."
+  ]
+ },
+ "119-hr-2090": {
+  "date": "2026-12-10T05:56:49.358Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends section 236A of the Immigration and Nationality Act to modify the conditions under which an alien may be released from custody. Specifically, it adds a new requirement that an alien must be on the terrorist screening database as a condition for release.\""
+  ],
+  "summary": [
+   "This bill amends section 236A of the Immigration and Nationality Act to modify the conditions under which an alien may be released from custody. Specifically, it adds a new requirement that an alien must be on the terrorist screening database as a condition for release.",
+   "The bill also adds a new subsection to section 236A, which mandates that the Commissioner of U.S. Customs and Border Protection must cross reference the name of an alien with the terrorist screening database before releasing the alien. This cross reference must be completed and a result received by the Commissioner prior to release.",
+   "The term 'terrorist screening database' is defined in the bill as it is defined in section 2101 of the Homeland Security Act of 2002."
+  ]
+ },
+ "119-hr-1984": {
+  "date": "2026-12-10T05:59:58.635Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends title 23, United States Code, to limit certain Federal funding to States or political subdivisions that do not have a process to notify the Secretary of Homeland Security of the release from custody or detainment of certain aliens. Specifically, the Secretary of Transportation may not obligate or award funds for infrastructure projects to any political subdivision of a State that does not have in effect a statute, ordinance, policy, or practice requiring notification to the Secretary of Homeland Security not later than 48 hours before the release of an alien.\""
+  ],
+  "summary": [
+   "This bill amends title 23, United States Code, to limit certain Federal funding to States or political subdivisions that do not have a process to notify the Secretary of Homeland Security of the release from custody or detainment of certain aliens. Specifically, the Secretary of Transportation may not obligate or award funds for infrastructure projects to any political subdivision of a State that does not have in effect a statute, ordinance, policy, or practice requiring notification to the Secretary of Homeland Security not later than 48 hours before the release of an alien.",
+   "The notification requirement applies if the Secretary of Homeland Security has determined that the alien is not lawfully present in the United States, the Secretary has notified the sheriff or detaining entity of the alien's legal status not later than 48 hours before the release, and the alien has been in custody or detainment for not less than 48 hours before the release. The bill also defines the term 'infrastructure project' in accordance with the Code of Federal Regulations."
+  ]
+ },
+ "119-hr-2000": {
+  "date": "2026-12-10T06:00:20.672Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"It also aims to strengthen U.S.\""
+  ],
+  "summary": [
+   "This bill establishes the Arctic Watcher Program within the Department of State, to be carried out in coordination with the Department of Defense. The program requires monitoring the Arctic region across various sectors, including security, military, economic, natural resources, cyber, scientific, and political, and to combat malign influence from the People's Republic of China, the Russian Federation, and other foreign entities in the region. It also aims to strengthen U.S. engagement with foreign countries and regional mechanisms, and to enhance U.S. energy security, cybersecurity, and economic interests in the Arctic region.",
+   "The Secretary of State is required to assign individuals, known as Arctic Watchers, to posts in European and North American countries with significant Arctic interests, and other posts as deemed necessary. The Secretary must notify the relevant congressional committees upon assigning Arctic Watchers. The Office of the Ambassador-at-Large for Arctic Affairs is tasked with providing policy guidance to Arctic Watchers and ensuring the program's objectives are met.",
+   "Each post assigned an Arctic Watcher must submit an annual report to the relevant congressional committees, outlining steps taken to advance the program and identifying future goals. The Secretary of State must also submit a report to the committees within 180 days of enactment and annually thereafter, detailing the posts where Arctic Watchers are assigned, their responsibilities, and the strategies developed by the chief of mission. The bill authorizes $10,000,000 for fiscal year 2025 and each subsequent fiscal year to carry out the program."
+  ]
+ },
+ "119-hr-2006": {
+  "date": "2026-12-10T06:00:31.836Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new programs, impose new requirements, or allocate funds.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14210, which relates to implementing the President's Department of Government Efficiency workforce optimization initiative. The codification ensures that the provisions of the executive order have the force and effect of law.",
+   "The bill does not establish new programs, impose new requirements, or allocate funds. It focuses solely on converting an existing executive order into statutory law, thereby providing legal authority for the initiatives outlined in the order."
+  ]
+ },
+ "119-hres-200": {
+  "date": "2026-12-10T06:03:56.596Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The resolution also seeks to ban Members of Congress from holding and trading individual stocks during their tenure, requiring them, as well as their spouses or dependent children, to place specified investments into a qualified blind trust until 180 days after the end of their tenure.\""
+  ],
+  "summary": [
+   "The resolution expresses support for a comprehensive political reform plan that includes several key provisions. It calls for prohibiting Members of Congress and candidates for House or Senate seats from accepting contributions from political action committees and lobbyists, and imposing a lifetime lobbying ban on Members of Congress.",
+   "The resolution also seeks to ban Members of Congress from holding and trading individual stocks during their tenure, requiring them, as well as their spouses or dependent children, to place specified investments into a qualified blind trust until 180 days after the end of their tenure. Additionally, it supports establishing 12-year term limits for Members of Congress.",
+   "The resolution further advocates for implementing a binding code of ethics for Supreme Court Justices and instituting 18-year term limits with regular appointments for Supreme Court Justices."
+  ]
+ },
+ "119-hr-1887": {
+  "date": "2026-12-10T06:10:01.605Z",
+  "problems": [
+   "describes editing steps (punctuation, renumbering) instead of what the change means: \"The changes involve reordering and adjusting punctuation in the existing paragraphs to accommodate the new provision.\""
+  ],
+  "summary": [
+   "This bill amends the Lobbying Disclosure Act of 1995 to require registrants to disclose whether they are exempt under section 3(h) of the Foreign Agents Registration Act of 1938, as amended. This disclosure is added as a new requirement under section 4(b)(8) of the Lobbying Disclosure Act.",
+   "The amendment modifies the existing disclosure requirements in section 4(b) of the Lobbying Disclosure Act to include the new statement regarding exemption status under the Foreign Agents Registration Act. The changes involve reordering and adjusting punctuation in the existing paragraphs to accommodate the new provision."
+  ]
+ },
+ "119-hr-1847": {
+  "date": "2026-12-10T06:12:09.241Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill codifies Executive Order 14158, which establishes the President's Department of Government Efficiency. The Department is created to implement policies aimed at improving the efficiency and effectiveness of federal government operations.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14158, which establishes the President's Department of Government Efficiency. The Department is created to implement policies aimed at improving the efficiency and effectiveness of federal government operations.",
+   "The bill provides that Executive Order 14158 shall have the force and effect of law. It does not specify additional requirements, authorities, or responsibilities beyond those outlined in the Executive Order itself."
+  ]
+ },
+ "119-hr-1841": {
+  "date": "2026-12-10T06:14:12.486Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"Additionally, the bill expresses the sense of Congress that the United States should seek to establish liaison offices with North Korea in accordance with the Singapore agreement of 2018.\"",
+   "says what the bill does not do: \"The bill does not affect the status of U.S.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of State to review current restrictions on U.S. nationals traveling to North Korea, including the criteria for travel deemed to be in the national interest or based on compelling humanitarian considerations. The review must consider whether travel for family and religious purposes, such as attending funerals or commemorations, should qualify for special travel permissions.",
+   "The bill also requires the Secretary of State to submit a report outlining a clear roadmap for achieving a permanent peace agreement on the Korean Peninsula, including steps necessary to negotiate a binding peace agreement with North Korea and South Korea, key stakeholders involved, and challenges to such an agreement.",
+   "Additionally, the bill expresses the sense of Congress that the United States should seek to establish liaison offices with North Korea in accordance with the Singapore agreement of 2018. The bill does not affect the status of U.S. Armed Forces stationed in South Korea or other foreign countries."
+  ]
+ },
+ "119-s-371": {
+  "date": "2026-12-10T06:14:39.116Z",
+  "problems": [
+   "not supported by the bill text: \"Specifically, the bill modifies subsections (a), (b), and (c) of Section 12091 by adding language that mandates the publication of reports on the SBA website. It also amends subsection (e) to require that a report be published on the SBA website in addition to being submitted to Congress.\""
+  ],
+  "summary": [
+   "This bill amends Section 12091 of the Small Business Disaster Response and Loan Improvements Act of 2008 to require that certain reports on small business disaster assistance be published on the website of the Small Business Administration (SBA).",
+   "Specifically, the bill modifies subsections (a), (b), and (c) of Section 12091 by adding language that mandates the publication of reports on the SBA website. It also amends subsection (e) to require that a report be published on the SBA website in addition to being submitted to Congress."
+  ]
+ },
+ "119-hr-1794": {
+  "date": "2026-12-10T06:16:53.752Z",
+  "problems": [
+   "not supported by the bill text: \"The Secretary of Health and Human Services is required to establish the office within two years of the enactment of this bill and to assign necessary FDA personnel to it.\""
+  ],
+  "summary": [
+   "This bill amends the Federal Food, Drug, and Cosmetic Act to establish an Abraham Accords Office within the Food and Drug Administration (FDA). The office is to be headed by a director and is to be located in an Abraham Accords country, selected in consultation with the governments of those countries and appropriate U.S. Government personnel. The Secretary of Health and Human Services is required to establish the office within two years of the enactment of this bill and to assign necessary FDA personnel to it.",
+   "The Secretary, through the Director of the Abraham Accords Office, is required to provide technical assistance to regulatory partners in Abraham Accords countries on strengthening regulatory oversight and converging regulatory requirements for the oversight of regulated products. The office is also to facilitate interactions between the FDA and interested parties in Abraham Accords countries, including by sharing information on U.S. regulatory pathways and facilitating feedback on product research, development, and manufacturing. The Secretary may carry out other functions as deemed necessary.",
+   "The Secretary of Health and Human Services must submit a report to Congress within three years of the enactment of this bill, detailing the office's activities, including an evaluation of progress toward conformance with FDA regulatory requirements, a count of parties facilitated by the office, a summary of technical assistance provided, and recommendations for improving coordination between the FDA and entities in Abraham Accords countries."
+  ]
+ },
+ "119-s-818": {
+  "date": "2026-12-10T06:18:54.774Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to address issues related to the identification, plugging, remediation, reclamation, and repurposing of abandoned wells, as well as the environmental impacts they may cause.\""
+  ],
+  "summary": [
+   "This bill amends the Infrastructure Investment and Jobs Act by adding a new section that requires the Secretary of Energy to establish a research, development, and demonstration program focused on abandoned wells. The program is intended to address issues related to the identification, plugging, remediation, reclamation, and repurposing of abandoned wells, as well as the environmental impacts they may cause.",
+   "The program requires the Secretary of Energy to coordinate with federal, state, and other relevant agencies and entities. It mandates activities to improve technologies for identifying abandoned wells, understand factors affecting methane emissions from such wells, and enhance the efficiency and cost-effectiveness of plugging and repurposing processes. The bill also authorizes appropriations for fiscal years 2026 through 2030, with amounts increasing annually from $30,000,000 to $35,000,000.",
+   "The Secretary is required to ensure coordination with institutions of higher education, National Laboratories, and the private sector in carrying out the program. The bill also includes a clerical amendment to the table of contents of the Infrastructure Investment and Jobs Act to reflect the addition of the new section."
+  ]
+ },
+ "119-hr-1791": {
+  "date": "2026-12-10T06:19:59.704Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"This change is intended to provide greater loan flexibility to credit unions, allowing them to offer larger loans to eligible small businesses.\""
+  ],
+  "summary": [
+   "This bill amends the Federal Credit Union Act to increase the maximum loan amount that credit unions may provide to small businesses from $50,000 to $100,000. This change is intended to provide greater loan flexibility to credit unions, allowing them to offer larger loans to eligible small businesses.",
+   "The bill also amends the Federal Home Loan Bank Act to expand homeownership access, though the specific provisions of this amendment are not detailed in the text provided. Additional provisions of the bill are not included in the text excerpted here."
+  ]
+ },
+ "119-hr-1795": {
+  "date": "2026-12-10T06:21:09.012Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill defines a foreign person as one that produces fifth or future generation telecommunications technology and conducts business in a manner contrary to U.S. national security interests.\""
+  ],
+  "summary": [
+   "This bill authorizes the President to impose sanctions on foreign telecommunications companies that engage in economic or industrial espionage against U.S. persons. These sanctions may include blocking and prohibiting significant transactions involving the property and interests in property of such foreign persons if they are located in the United States, enter the United States, or are controlled by U.S. persons.",
+   "The bill defines a foreign person as one that produces fifth or future generation telecommunications technology and conducts business in a manner contrary to U.S. national security interests. It includes exceptions for intelligence activities and humanitarian assistance. The President may waive sanctions for up to 90 days if determined to be vital to U.S. national security interests.",
+   "The President may use authorities under the International Emergency Economic Powers Act to implement these sanctions, and violations may result in penalties under that Act. Definitions are provided for key terms, including 'fifth or future generation telecommunications technology' and 'foreign person.' The bill also specifies that existing third or fourth generation telecommunications networks are not subject to the sanctions."
+  ]
+ },
+ "119-s-767": {
+  "date": "2026-12-10T06:24:34.280Z",
+  "problems": [
+   "not supported by the bill text: \"[3] Additionally, the bill requires the Attorney General to make available sufficient investigative and prosecutorial resources to prioritize cases involving fentanyl trafficking, including the temporary reassignment of assistant United States attorneys for fiscal years 2024 through 2030. The Attorney General must establish a process for such temporary reassignments within 180 days of the enactment of this provision.\""
+  ],
+  "summary": [
+   "The bill amends the Office of National Drug Control Policy Reauthorization Act of 1998 to require the Office of National Drug Control Policy to include in its annual reports a description of how HIDTA funds are used to investigate and prosecute individuals and organizations trafficking in fentanyl or fentanyl-related substances. This includes details on the amounts of fentanyl seized and law enforcement data on trafficking patterns and trends.",
+   "The bill also modifies section 707 of the Act to add requirements for reporting on limitations faced by high intensity drug trafficking areas and recommendations to address those limitations. It increases the annual funding for the Office of National Drug Control Policy to $333,000,000 for fiscal years 2025 through 2030 and expands the use of funds to include assistance for law enforcement in fentanyl interdiction and other purposes determined appropriate by the Director.",
+   "Additionally, the bill requires the Attorney General to make available sufficient investigative and prosecutorial resources to prioritize cases involving fentanyl trafficking, including the temporary reassignment of assistant United States attorneys for fiscal years 2024 through 2030. The Attorney General must establish a process for such temporary reassignments within 180 days of the enactment of this provision."
+  ]
+ },
+ "119-s-772": {
+  "date": "2026-12-10T06:24:47.711Z",
+  "problems": [
+   "says what the bill does not do: \"It does not alter the eligibility criteria or conditions for employers providing such payments, but ensures that these payments continue to be excluded from the employee's taxable income indefinitely.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to make permanent the exclusion from taxable income for certain employer payments of student loans under educational assistance programs. Specifically, it removes the expiration date for this exclusion, which had been set for payments made before January 1, 2026.",
+   "The amendment applies to payments made after the date of enactment of the bill. It does not alter the eligibility criteria or conditions for employers providing such payments, but ensures that these payments continue to be excluded from the employee's taxable income indefinitely."
+  ]
+ },
+ "119-hres-176": {
+  "date": "2026-12-10T06:26:15.211Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The resolution also encourages the Trump administration to prioritize the designation of the IRGC as a terrorist organization in diplomatic engagements with the European Union.\""
+  ],
+  "summary": [
+   "This resolution urges the European Union to designate the Islamic Revolutionary Guard Corps (IRGC) as a terrorist organization under Common Position 931, which outlines measures to combat terrorism. It highlights the IRGC's involvement in numerous acts of violence, human rights abuses, and support for other terrorist groups, as well as its role in conflicts in Syria and Ukraine.",
+   "The resolution also encourages the Trump administration to prioritize the designation of the IRGC as a terrorist organization in diplomatic engagements with the European Union. It welcomes international efforts to designate the IRGC as a terrorist entity and notes the European Parliament's previous support for such a designation."
+  ]
+ },
+ "119-hr-1735": {
+  "date": "2026-12-10T06:26:28.383Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These strategies are intended to address mental illness and behavioral problems among children and adolescents, regardless of whether they have a serious mental illness or serious emotional disturbance.\""
+  ],
+  "summary": [
+   "This bill amends title XIX of the Public Health Service Act to allow states participating in the Block Grants for Community Mental Health Services program to include a description of evidence-based prevention and early intervention strategies and programs in their state plans. These strategies are intended to address mental illness and behavioral problems among children and adolescents, regardless of whether they have a serious mental illness or serious emotional disturbance.",
+   "The bill also allows states that include such strategies in their state plans to use up to 5 percent of their annual allotment under the Block Grants program to support these prevention and early intervention activities. Additionally, the Secretary of Health and Human Services is required to submit a report to Congress within one year of the bill's enactment and every two years thereafter, detailing the prevention and early intervention strategies used by states, the populations served, and the outcomes of these activities."
+  ]
+ },
+ "119-s-779": {
+  "date": "2026-12-10T06:31:30.954Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These strategies are intended to address mental illness and behavioral problems among children and adolescents, regardless of whether they have serious mental illness or serious emotional disturbance.\""
+  ],
+  "summary": [
+   "This bill amends title XIX of the Public Health Service Act to allow states participating in the Block Grants for Community Mental Health Services program to include a description of evidence-based prevention and early intervention strategies and programs in their state plans. These strategies are intended to address mental illness and behavioral problems among children and adolescents, regardless of whether they have serious mental illness or serious emotional disturbance.",
+   "The bill also allows states with such state plans to use up to 5 percent of their annual allotment under the Block Grants program to support these prevention and early intervention strategies and programs. Additionally, it requires the Secretary of Health and Human Services to submit a report to Congress within one year of enactment and every two years thereafter, detailing the prevention and early intervention activities undertaken by states, including the populations served and the outcomes of these activities."
+  ]
+ },
+ "119-s-786": {
+  "date": "2026-12-10T06:31:39.561Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new programs or alter the structure of the Prevention and Public Health Fund.\""
+  ],
+  "summary": [
+   "This bill amends the Patient Protection and Affordable Care Act to fully fund the Prevention and Public Health Fund at $2,000,000,000 annually, beginning in fiscal year 2026 and each fiscal year thereafter. The amendment replaces existing funding provisions for the Fund.",
+   "The bill does not establish new programs or alter the structure of the Prevention and Public Health Fund. It specifies the annual funding level for the Fund without addressing how the funds are to be allocated or used."
+  ]
+ },
+ "119-s-735": {
+  "date": "2026-12-10T06:33:43.190Z",
+  "problems": [
+   "not supported by the bill text: \"Additionally, it allows the Secretary of Health and Human Services to make grants or enter into contracts or cooperative agreements to carry out the program's activities.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to reauthorize and modify the sickle cell disease prevention and treatment demonstration program. It expands the program's focus from solely the prevention and treatment of sickle cell disease to also include the prevention and treatment of complications associated with the disease.",
+   "The bill also increases the annual funding authorization for the program from $4,455,000 to $8,205,000 for each of fiscal years 2025 through 2029. Additionally, it allows the Secretary of Health and Human Services to make grants or enter into contracts or cooperative agreements to carry out the program's activities.",
+   "The bill includes a statement of congressional sense that further research should be undertaken to expand the understanding of, and to find cures for, heritable blood disorders, including sickle cell disease."
+  ]
+ },
+ "119-hres-157": {
+  "date": "2026-12-10T06:39:27.574Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The resolution specifically cites an instance in which Judge Bates ordered the CDC, HHS, and FDA to restore content on government webpages related to gender affirming care. It claims that Judge Bates did not consider the nature of the content in his ruling and failed to address the alleged implications of the content being described as involving the intentional surgical or chemical castration of children.\""
+  ],
+  "summary": [
+   "This resolution impeaches John Deacon Bates, a judge of the United States District Court for the District of Columbia, for high crimes and misdemeanors. It alleges that Judge Bates engaged in conduct incompatible with the trust and confidence placed in him as a Federal judge.",
+   "The resolution specifically cites an instance in which Judge Bates ordered the CDC, HHS, and FDA to restore content on government webpages related to gender affirming care. It claims that Judge Bates did not consider the nature of the content in his ruling and failed to address the alleged implications of the content being described as involving the intentional surgical or chemical castration of children.",
+   "The resolution asserts that Judge Bates' conduct lacks intellectual honesty and basic integrity, and concludes that he is guilty of high crimes and misdemeanors, unfit to hold the office of Federal judge, and should be removed from office."
+  ]
+ },
+ "119-s-692": {
+  "date": "2026-12-10T06:40:45.129Z",
+  "problems": [
+   "not supported by the bill text: \"The bill also amends section 45Z(d)(5) to include sustainable vessel fuel as transportation fuel, provided it meets specific criteria such as not being derived from palm fatty acid distillates or petroleum, having an emissions rate of zero, and meeting standards established by the Secretary of Energy.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to modify the clean fuel production credit by providing a special rate for sustainable vessel fuel. It updates the heading and text of section 45Z(a)(3) to include sustainable vessel fuel alongside sustainable aviation fuel.",
+   "The bill also amends section 45Z(d)(5) to include sustainable vessel fuel as transportation fuel, provided it meets specific criteria such as not being derived from palm fatty acid distillates or petroleum, having an emissions rate of zero, and meeting standards established by the Secretary of Energy. Additionally, it extends the termination date of the credit for sustainable vessel fuel to December 31, 2035.",
+   "The amendments apply to fuel produced after December 31, 2025, and define sustainable vessel fuel as liquid fuel suitable for use in commercial vessels or ferries, sold for such use, and meeting the specified requirements."
+  ]
+ },
+ "119-hr-1547": {
+  "date": "2026-12-10T06:41:01.756Z",
+  "problems": [
+   "not supported by the bill text: \"Additionally, the bill limits eligibility for benefits under the Social Security Act to individuals who are citizens or nationals of the United States. This applies to a range of benefits including Social Security retirement, Medicare, Medicaid, and Supplemental Security Income.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Homeland Security to notify the Commissioner of Social Security within 180 days of any change in an individual's citizenship status, immigration status, or work authorization status, if the individual has been issued a Social Security account number.",
+   "The bill also mandates that the Secretary of Homeland Security and the Commissioner of Social Security jointly submit an annual report to Congress beginning one year after enactment. The report must include details on the number of notifications, the time taken to notify, challenges in the notification process, and the effectiveness of notifications in preventing fraud.",
+   "Additionally, the bill limits eligibility for benefits under the Social Security Act to individuals who are citizens or nationals of the United States. This applies to a range of benefits including Social Security retirement, Medicare, Medicaid, and Supplemental Security Income."
+  ]
+ },
+ "119-hr-1494": {
+  "date": "2026-12-10T06:41:27.960Z",
+  "problems": [
+   "not supported by the bill text: \"[2] Under the new provision, a marketplace provider involved in a specified marketplace sale is treated as the importer and seller of the article. A specified marketplace sale is defined as a sale where a marketplace provider hosts or facilitates product listings or advertisements, collects gross receipts from the purchaser, and transmits a portion of those receipts to the seller. The article must be transported to the United States from outside the United States, and the manufacturer of the article must not be the marketplace provider.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to treat certain marketplace providers as importers for purposes of the excise tax on sporting goods. Specifically, it adds a new subsection to section 4162 of the Code, which applies to specified marketplace sales of taxable sporting good articles.",
+   "Under the new provision, a marketplace provider involved in a specified marketplace sale is treated as the importer and seller of the article. A specified marketplace sale is defined as a sale where a marketplace provider hosts or facilitates product listings or advertisements, collects gross receipts from the purchaser, and transmits a portion of those receipts to the seller. The article must be transported to the United States from outside the United States, and the manufacturer of the article must not be the marketplace provider.",
+   "The bill also includes provisions for the treatment of related persons, exceptions if the excise tax would otherwise be imposed on a person other than the purchaser, and authorizes the Secretary of the Treasury to issue regulations to carry out the purposes of the new subsection. The amendment applies to sales during calendar quarters beginning after 60 days following the enactment of the Act."
+  ]
+ },
+ "119-hres-145": {
+  "date": "2026-12-10T06:42:27.098Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The resolution specifically charges Judge Engelmayer with abuse of power, citing actions that allegedly restrained President Trump and Secretary Bessent from accessing Department of the Treasury records, payment systems, and data systems containing personally identifiable information or confidential financial information. These actions are alleged to have prioritized personal and political affiliations over judicial impartiality, thereby interfering with the will of the people and overstepping judicial authority.\""
+  ],
+  "summary": [
+   "This resolution impeaches Paul Adam Engelmayer, United States District Court Judge for the Southern District of New York, for high crimes and misdemeanors. It alleges that Judge Engelmayer violated his oath of office by using his judicial position to advance personal interests and political gain.",
+   "The resolution specifically charges Judge Engelmayer with abuse of power, citing actions that allegedly restrained President Trump and Secretary Bessent from accessing Department of the Treasury records, payment systems, and data systems containing personally identifiable information or confidential financial information. These actions are alleged to have prioritized personal and political affiliations over judicial impartiality, thereby interfering with the will of the people and overstepping judicial authority."
+  ]
  }
 }
