@@ -10546,5 +10546,47 @@
    "The task force is required to meet quarterly to assess progress, discuss challenges, and develop policies and practices to improve access to vital documents such as social security cards and birth certificates. It must also submit an initial report to Congress one year after its establishment and a final report three years after its establishment, detailing its findings, recommendations, and the effectiveness of implemented changes.",
    "The task force will terminate three years after its establishment. Its members must have lived experience with youth homelessness and be under the age of 30, with vacancies filled within 30 days. The task force is not funded through existing federal agencies, but its operations are supported by the participating agencies."
   ]
+ },
+ "119-s-173": {
+  "date": "2026-12-10T07:33:01.080Z",
+  "problems": [
+   "the number \"2027\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to increase excise taxes on fuel used by private jets. It raises the retail excise tax on such fuel to 35.9 cents per gallon plus $1.641 per gallon, and the manufacturers excise tax to the same rate. These rates are subject to an annual inflation adjustment beginning in 2027. The bill also provides for refunds or credits in cases of reasonable cause, such as use in scientific research, disaster evacuations, or medical emergencies, and eliminates an exemption for certain agricultural aviation activities.",
+   "The bill establishes a new trust fund, the Funding to Support Clean Communities Trust Fund, which is funded by the increased excise taxes on private jet fuel. The trust fund is used to support air quality monitoring, public transit infrastructure, and improvements in public transportation, particularly in disadvantaged communities. At least 50 percent of the funds must be allocated to disadvantaged communities, with priority given to those disproportionately impacted by air pollution. The bill also makes conforming amendments to other sections of the Internal Revenue Code and takes effect on January 1, 2026."
+  ]
+ },
+ "119-hr-560": {
+  "date": "2026-12-10T07:33:16.058Z",
+  "problems": [
+   "not supported by the bill text: \"The exclusion applies to compensation received from an employer other than the taxpayer's primary employer, which is defined as an employer that compensated the taxpayer for at least 2080 hours of work on an hourly basis during the taxable year.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code to exclude compensation from secondary employment from both income tax and payroll taxes for qualifying taxpayers. The exclusion applies to compensation received from an employer other than the taxpayer's primary employer, which is defined as an employer that compensated the taxpayer for at least 2080 hours of work on an hourly basis during the taxable year.",
+   "The exclusion is subject to a phase-out based on the taxpayer's modified adjusted gross income. For single taxpayers, the phase-out begins when income exceeds $100,000, and for married couples filing jointly, it begins at $150,000. The exclusion is reduced by a ratio of the excess income over these thresholds to $50,000, but cannot be reduced below zero.",
+   "The provisions of the bill apply to compensation received after the enactment of the bill and sunset five years after enactment. The bill also modifies provisions related to social security, unemployment, and wage withholding taxes to exclude the secondary employment compensation from these taxes as well."
+  ]
+ },
+ "119-hr-510": {
+  "date": "2026-12-10T07:34:33.861Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends title 5, United States Code, to delay the effective date of final rules issued by federal agencies. It requires that a final rule may not take effect until at least 60 days after it is published in the Federal Register, and that the effective date of a rule cannot be earlier than 6 months after the rule is finalized.\""
+  ],
+  "summary": [
+   "This bill amends title 5, United States Code, to delay the effective date of final rules issued by federal agencies. It requires that a final rule may not take effect until at least 60 days after it is published in the Federal Register, and that the effective date of a rule cannot be earlier than 6 months after the rule is finalized.",
+   "The bill also requires agencies to submit finalized rules to Congress for referral to each committee of jurisdiction in each House of Congress not later than 6 months prior to the effective date of the rule. Additionally, agencies must publish notice in the Federal Register on the date a finalized rule takes effect and post the rule on the agency's website not less than 24 hours before it is published in the Federal Register.",
+   "The bill further amends section 702 of title 5 to allow actions under this section to be brought before the district court where the plaintiff resides or before any court for a district where the agency has an office. It also modifies the requirements for submitting rules to Congress, specifying that such submissions must occur not later than 6 months prior to the effective date of the rule."
+  ]
+ },
+ "119-hr-366": {
+  "date": "2026-12-10T07:38:24.065Z",
+  "problems": [
+   "says what the bill does not do: \"It does not alter the tax itself, but changes the allocation of the revenue generated from the tax, ensuring that it is directed to the Virgin Islands' treasury rather than the federal government.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to modify the destination of revenue collected from a tax on fuel produced in the Virgin Islands and entered into the United States. Specifically, it adds a new subsection to section 7652 of the Code, which directs that all taxes collected under section 4081(a) on such fuel be covered into the treasury of the Virgin Islands.",
+   "The amendment applies to fuel entered into the United States after December 31, 2024. It does not alter the tax itself, but changes the allocation of the revenue generated from the tax, ensuring that it is directed to the Virgin Islands' treasury rather than the federal government."
+  ]
  }
 }
