@@ -9374,5 +9374,302 @@
    "This bill amends the Internal Revenue Code of 1986 to increase the earned income tax credit (EITC) by adjusting the earned income amounts and phaseout amounts for eligible individuals. Specifically, it raises the earned income thresholds for single filers, married filers filing separately, and heads of household, as well as the phaseout thresholds for these groups.",
    "The bill also increases the phaseout amount for married individuals filing jointly. Additionally, it modifies the inflation adjustment provisions for the EITC by updating the reference years for these adjustments, aligning them with the base year of 2025 and applying the changes to taxable years beginning after December 31, 2025."
   ]
+ },
+ "119-s-5864": {
+  "date": "2026-12-10T04:12:57.110Z",
+  "problems": [
+   "the number \"24\" is not in the bill text"
+  ],
+  "summary": [
+   "This bill establishes an independent, nonpartisan Commission on Natural Disaster Risk Management and Insurance. The Commission is composed of 24 members appointed by various congressional leaders and committee chairs, as well as two state insurance commissioners. Members serve without pay and are prohibited from being federal or state government employees, except for the state insurance commissioners, who must not be from the same political party.",
+   "The Commission is tasked with examining risks posed by natural disasters to the United States and assessing ways to mitigate those risks and associated financial costs. It must evaluate current exposure to natural disasters, demographic trends, insurance availability and affordability, the role of government in risk mitigation, and the financial condition of state residual markets and disaster funds. The Commission is also required to consult with federal agencies, state insurance commissioners, and public stakeholders in its assessments.",
+   "Within two years of enactment, the Commission must submit a report to specified congressional committees containing its findings and recommendations for legislative, regulatory, or administrative actions. The Commission will terminate 90 days after submitting the report, and all data and information collected will be destroyed or returned to the respective owners."
+  ]
+ },
+ "119-s-5844": {
+  "date": "2026-12-10T04:16:27.644Z",
+  "problems": [
+   "not supported by the bill text: \"No other provisions of the bill are described in the text provided.\""
+  ],
+  "summary": [
+   "This bill amends the Omnibus Crime Control and Safe Streets Act of 1968 to reauthorize the Justice and Mental Health Collaboration Program. The reauthorization extends the program's funding period from fiscal years 2023 through 2027 to fiscal years 2028 through 2033.",
+   "The amendment modifies section 2991(o)(1) of title I of the Act by changing the applicable fiscal years for the program. No other provisions of the bill are described in the text provided."
+  ]
+ },
+ "119-s-1355": {
+  "date": "2026-12-10T04:17:25.668Z",
+  "problems": [
+   "says what the bill does not do: \"The bill amends the National Environmental Policy Act to clarify that it does not provide a judicial right of action for projects that use applicable environmental reviews.\""
+  ],
+  "summary": [
+   "This bill establishes judicial review requirements for certain projects authorized under specific federal laws. It sets a 120-day statute of limitations for filing claims related to initial authorizations, with additional actions required to be filed within 120 days of the initial claim. It limits judicial remedies to remanding authorizations unless there is an imminent and substantial danger to human health or the environment.",
+   "The bill provides for a mediation process overseen by the Federal Permitting Improvement Steering Council if an authorization is enjoined, remanded, or vacated. This process includes submitting remediation proposals, holding meetings, and developing a final remediation plan to reauthorize the project. It also specifies venue requirements, random assignment of cases to avoid bias, and the publication of judicial review timelines in a public database.",
+   "The bill amends the National Environmental Policy Act to clarify that it does not provide a judicial right of action for projects that use applicable environmental reviews. It also applies the new judicial review requirements to existing authorization requests and judicial reviews that were pending as of the bill's enactment."
+  ]
+ },
+ "119-s-1336": {
+  "date": "2026-12-10T04:20:49.382Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The program is intended to be administered by eligible entities, including nonprofit organizations, states, Indian tribes, local governments, and institutions of higher education.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Agriculture to establish a competitive grant program to support career pathway training programs in eligible areas related to forestry operations and forestry products industries. The program is intended to be administered by eligible entities, including nonprofit organizations, states, Indian tribes, local governments, and institutions of higher education.",
+   "Eligible areas are defined as nonmetropolitan low-income communities with access to or plans for broadband service meeting specific speed, latency, and reliability standards, and with a population of 20,000 or fewer. Applications for grants must demonstrate capacity to implement training programs, address regional needs, project program reach, ensure sustainability, and outline implementation plans. Priority is given to proposals addressing aging workforce and youth migration issues, partnerships with educational institutions, and workforce placement capabilities.",
+   "Grants may be awarded for up to four years, with amounts ranging from $500,000 to $2,000,000. Authorization of appropriations is provided at $10,000,000 per fiscal year for each of fiscal years 2025 through 2029."
+  ]
+ },
+ "119-hr-2737": {
+  "date": "2026-12-10T04:24:51.133Z",
+  "problems": [
+   "says what the bill does not do: \"The bill does not establish new positions, create new agencies, or provide funding for any programs.\""
+  ],
+  "summary": [
+   "This bill prohibits special Government employees from entering into or benefiting from any contract or agreement with the Federal Government. It applies to individuals who serve in positions defined as 'special Government employees' under section 202 of title 18, United States Code.",
+   "Existing contracts or agreements held by special Government employees with the Federal Government on the date of enactment are required to be terminated. The bill does not establish new positions, create new agencies, or provide funding for any programs."
+  ]
+ },
+ "119-hr-2691": {
+  "date": "2026-12-10T04:26:37.721Z",
+  "problems": [
+   "not supported by the bill text: \"[1] These two programs are not included in the termination and are not addressed further in the bill.\""
+  ],
+  "summary": [
+   "This bill abolishes the Department of Education 30 days after enactment, terminating all applicable programs under its jurisdiction, except for the Federal Pell Grant program and the William D. Ford Federal Direct Loan Program. These two programs are not included in the termination and are not addressed further in the bill.",
+   "The bill establishes a program for the Secretary of the Treasury to allocate funds to States for elementary and secondary education. Allocations are based on the proportion of Federal individual income taxes paid by residents of each State relative to all States. States receiving funds must use them to support elementary and secondary education within their jurisdiction.",
+   "The bill also includes a sense of Congress that States should promote competition and parental choice in education by distributing non-Federal funds appropriately."
+  ]
+ },
+ "119-hr-2684": {
+  "date": "2026-12-10T04:29:35.803Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These inspections are intended to assess whether the projects and their units are maintained in accordance with applicable requirements.\""
+  ],
+  "summary": [
+   "This bill amends the United States Housing Act of 1937 to require the Secretary of Housing and Urban Development to conduct biennial inspections of public housing projects with 100 or more dwelling units. These inspections are intended to assess whether the projects and their units are maintained in accordance with applicable requirements.",
+   "The inspections must be conducted by employees of the Department of Housing and Urban Development or other inspectors obtained by the Secretary, and must be in addition to any inspections required by other provisions. The results of these inspections must be made publicly available online."
+  ]
+ },
+ "119-hr-2644": {
+  "date": "2026-12-10T04:32:54.992Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The prohibition specifically applies to any regulations that would cover the provision of abortion services or the insurance coverage of such services, as part of the implementation of the Pregnant Workers Fairness Act.\""
+  ],
+  "summary": [
+   "This bill prohibits the Equal Employment Opportunity Commission and the Board of Directors of the Office of Congressional Workplace Rights from finalizing, implementing, or enforcing regulations under section 105 of the Pregnant Workers Fairness Act that apply to abortion or the coverage of abortion or abortion-related services.",
+   "The prohibition specifically applies to any regulations that would cover the provision of abortion services or the insurance coverage of such services, as part of the implementation of the Pregnant Workers Fairness Act."
+  ]
+ },
+ "119-hr-2631": {
+  "date": "2026-12-10T04:33:03.786Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The appropriations are made from funds in the Treasury not otherwise appropriated, and are intended to cover the costs of these plans at a rate and under the terms and conditions established by the most recent law making full-year appropriations for such plans.\""
+  ],
+  "summary": [
+   "This bill provides interim appropriations for the Coast Guard Retired Serviceman's Family Protection and Survivor Benefits Plans for each fiscal year after fiscal year 2024. The appropriations are made from funds in the Treasury not otherwise appropriated, and are intended to cover the costs of these plans at a rate and under the terms and conditions established by the most recent law making full-year appropriations for such plans.",
+   "If an appropriation for these plans, or a general appropriation bill providing appropriations for the Coast Guard without provision for these plans, is enacted into law after the enactment of this bill, any expenditures made under this bill during the fiscal year shall be charged to the new appropriation. Appropriations made available for the fiscal year under this bill shall no longer be available after the date of enactment of the new appropriation or general appropriation bill."
+  ]
+ },
+ "119-s-1299": {
+  "date": "2026-12-10T04:34:06.162Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The guidelines are intended to support the production of adequate housing and provide housing opportunities for individuals at every income level.\""
+  ],
+  "summary": [
+   "This bill directs the Secretary of Housing and Urban Development, through the Assistant Secretary for Policy Development and Research, to publish guidelines and best practices for State and local zoning frameworks within three years of enactment. The guidelines are intended to support the production of adequate housing and provide housing opportunities for individuals at every income level. The Assistant Secretary must consult with a task force composed of various stakeholders, including planners, housing advocates, developers, and community members, and solicit public comment during the development of the guidelines.",
+   "The guidelines and best practices must include recommendations on reducing parking minimums, increasing building height and floor area ratios, eliminating restrictions on accessory dwelling units, and streamlining review processes for by-right developments. They must also address mechanisms for transit-oriented development, reforms to public engagement processes, and the disposition of land owned by State and local governments for affordable housing. The guidelines must consider consistency with fair housing requirements, effects on Federal grants and tax credits, and distinctions between States with different levels of municipal authority.",
+   "The bill also requires the Assistant Secretary to submit a report to Congress five years after publishing the guidelines, detailing the adoption of recommendations by States and localities, modifications to State zoning frameworks, and the impact of such adoptions on building permits. Additionally, it abolishes the Regulatory Barriers Clearinghouse established under the Housing and Community Development Act of 1992 and authorizes $3,000,000 annually for fiscal years 2026 through 2030 to carry out the provisions of the Act."
+  ]
+ },
+ "119-s-1279": {
+  "date": "2026-12-10T04:34:49.685Z",
+  "problems": [
+   "not supported by the bill text: \"This change affects the official name of the facility but does not alter its location, function, or operational responsibilities.\""
+  ],
+  "summary": [
+   "This bill redesignates the Hulls Cove Visitor Center at Acadia National Park as the George J. Mitchell Visitor Center. The redesignation applies to the current visitor center located in Bar Harbor, Maine, as well as any future successor facility that serves as the primary visitor center for the park.",
+   "All references to the visitor center in laws, maps, regulations, documents, and other records of the United States are to be treated as references to the George J. Mitchell Visitor Center. This change affects the official name of the facility but does not alter its location, function, or operational responsibilities."
+  ]
+ },
+ "119-s-1290": {
+  "date": "2026-12-10T04:35:01.647Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These frameworks are intended to include competencies, work roles, and support functions such as administration, ethics, and supply chain security.\""
+  ],
+  "summary": [
+   "This bill amends the National Institute of Standards and Technology (NIST) Act to expand the functions of NIST to include the development and maintenance of workforce frameworks for critical and emerging technologies. It requires the Director of NIST to create and periodically update workforce frameworks, including a specific artificial intelligence workforce framework, and to consult with various stakeholders in their development. These frameworks are intended to include competencies, work roles, and support functions such as administration, ethics, and supply chain security.",
+   "The bill also mandates the Director of NIST to submit regular reports to Congress on the development, review, and update of workforce frameworks, including the NICE Workforce Framework for Cybersecurity. Additionally, it requires the Director to assess the need for additional frameworks, such as for quantum information science, and to develop and publish them as needed. Each framework must include professional skills, support roles, and information on career pathways for individuals with nontraditional backgrounds."
+  ]
+ },
+ "119-hr-2620": {
+  "date": "2026-12-10T04:35:26.694Z",
+  "problems": [
+   "describes editing steps (punctuation, renumbering) instead of what the change means: \"The bill transfers and redesignates sections of the Save Our Seas 2.0 Act into the Marine Debris Act, including provisions related to the Marine Debris Foundation.\""
+  ],
+  "summary": [
+   "The bill amends the Marine Debris Act and the Save Our Seas 2.0 Act to improve the administration of the Marine Debris Program and the Marine Debris Foundation. It modifies the Marine Debris Act to enhance the authority of the Under Secretary of Commerce for Oceans and Atmosphere, including provisions related to grants, contracts, and in-kind contributions for marine debris projects. The bill also expands the scope of eligible recipients for funding to include Indian Tribes, Tribal organizations, and foreign governments.",
+   "The bill transfers and redesignates sections of the Save Our Seas 2.0 Act into the Marine Debris Act, including provisions related to the Marine Debris Foundation. It updates definitions in the Marine Debris Act to include terms such as 'circular economy,' 'coastal shoreline community,' and 'Tribal Government.' The bill also establishes a chief executive officer for the Marine Debris Foundation and outlines the foundation's responsibilities, including outreach to Tribal Governments and the development of best practices for engagement with them.",
+   "The bill authorizes additional funding for the Marine Debris Program, including $2,000,000 for fiscal year 2025, and reauthorizes the program through fiscal year 2029. It makes conforming changes throughout the acts, replacing references to 'Administrator' with 'Under Secretary' and other related terms, and updates the structure and administration of the Marine Debris Foundation to align with broader federal policies and definitions."
+  ]
+ },
+ "119-hr-2630": {
+  "date": "2026-12-10T04:36:17.972Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Advancing Research to Prevent Suicide Act by expanding the areas of focus for research related to childhood suicide. It adds new research priorities under the National Science Foundation's responsibilities.\""
+  ],
+  "summary": [
+   "This bill amends the Advancing Research to Prevent Suicide Act by expanding the areas of focus for research related to childhood suicide. It adds new research priorities under the National Science Foundation's responsibilities.",
+   "The amendment includes a requirement to study the basic understanding of the role of adverse childhood experiences in childhood suicide. It also adds a requirement to study the basic understanding of the role of toxic stress in childhood suicide.",
+   "These changes modify the existing list of research areas to include these two new topics, without removing or altering any other provisions."
+  ]
+ },
+ "119-s-1256": {
+  "date": "2026-12-10T04:38:20.978Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The memorial is intended to honor residents of Fire Island who died of AIDS.\""
+  ],
+  "summary": [
+   "This bill authorizes the Pines Foundation to establish and maintain the Fire Island AIDS Memorial within the boundaries of Fire Island National Seashore. The memorial is intended to honor residents of Fire Island who died of AIDS.",
+   "The bill prohibits the use of federal funds for the design, procurement, preparation, installation, or maintenance of the memorial. The design and location of the memorial must be approved by the Secretary of the Interior.",
+   "The term 'Foundation' refers to the Pines Foundation, a tax-exempt organization affiliated with the Fire Island Pines Property Owners' Association. The term 'Memorial' refers to the Fire Island AIDS Memorial authorized by this Act."
+  ]
+ },
+ "119-s-1247": {
+  "date": "2026-12-10T04:38:45.071Z",
+  "problems": [
+   "not supported by the bill text: \"It applies to statements made by covered employees regardless of whether they are on duty, provided the statements do not involve encouragement of violence, discrimination, disclosure of confidential information, or advocacy for withholding essential services as a form of protest.\""
+  ],
+  "summary": [
+   "This bill establishes a cause of action for covered employees, including law enforcement officers, firefighters, and emergency medical services personnel, who face termination or other adverse employment actions for expressing personal opinions on matters related to public safety services, compensation, working conditions, employer policies, or political and religious views.",
+   "The bill allows covered employees to seek relief, including actual, compensatory, and punitive damages, injunctive relief, and attorneys' fees, if they prevail in an action under this law. It applies to statements made by covered employees regardless of whether they are on duty, provided the statements do not involve encouragement of violence, discrimination, disclosure of confidential information, or advocacy for withholding essential services as a form of protest."
+  ]
+ },
+ "119-s-1266": {
+  "date": "2026-12-10T04:39:58.165Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The initiative is intended to coordinate and encourage collaboration among NIH institutes and centers on fundamental and applied research related to youth mental health.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to establish a Youth Mental Health Research Initiative within the National Institutes of Health (NIH). The initiative is to be led by the Director of the National Institute of Mental Health, in collaboration with the Directors of the Eunice Kennedy Shriver National Institute of Child Health and Human Development and the National Institute on Minority Health and Health Disparities.",
+   "The initiative is intended to coordinate and encourage collaboration among NIH institutes and centers on fundamental and applied research related to youth mental health. This includes research on social, behavioral, cognitive, and developmental factors that build resilience and improve community capacity to identify and care for youth at risk or in crisis, as well as research to improve the targeting and delivery of mental health interventions in clinical and community settings.",
+   "Authorization of appropriations is provided at $100,000,000 for each of fiscal years 2025 through 2030 to carry out the provisions of this section."
+  ]
+ },
+ "119-hr-2597": {
+  "date": "2026-12-10T04:40:47.918Z",
+  "problems": [
+   "not supported by the bill text: \"The provisions of the executive order are not detailed in the bill text, but the bill makes the order legally enforceable and subject to the same requirements as statutes.\""
+  ],
+  "summary": [
+   "This bill codifies Executive Order 14249, which was issued on March 25, 2025, and relates to protecting America's bank account against fraud, waste, and abuse. The order is published in the Federal Register as 90 Fed. Reg. 14011.",
+   "By codifying the executive order, the bill ensures that it has the force and effect of law. The provisions of the executive order are not detailed in the bill text, but the bill makes the order legally enforceable and subject to the same requirements as statutes."
+  ]
+ },
+ "119-hr-2574": {
+  "date": "2026-12-10T04:41:59.827Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Iran Freedom and Counter-Proliferation Act of 20212 to extend the applicability of sanctions to the sale, supply, or transfer of natural gas to or from Iran. Specifically, it modifies section 1244 by adding a provision that applies sanctions to natural gas transactions, with an exception outlined in section 1254.\""
+  ],
+  "summary": [
+   "This bill amends the Iran Freedom and Counter-Proliferation Act of 20212 to extend the applicability of sanctions to the sale, supply, or transfer of natural gas to or from Iran. Specifically, it modifies section 1244 by adding a provision that applies sanctions to natural gas transactions, with an exception outlined in section 1254.",
+   "Additionally, the bill amends section 1247 of the same Act, incorporating a similar provision that applies sanctions to natural gas, again with an exception provided in section 1254. These amendments ensure that natural gas is included within the scope of existing sanctions provisions related to Iran."
+  ]
+ },
+ "119-hr-2587": {
+  "date": "2026-12-10T04:43:08.460Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The initiative is intended to coordinate and encourage collaboration among NIH institutes and centers on fundamental and applied research related to youth mental health.\""
+  ],
+  "summary": [
+   "This bill amends the Public Health Service Act to establish a Youth Mental Health Research Initiative within the National Institutes of Health (NIH). The initiative is to be led by the Director of the National Institute of Mental Health, in collaboration with the Directors of the Eunice Kennedy Shriver National Institute of Child Health and Human Development and the National Institute on Minority Health and Health Disparities.",
+   "The initiative is intended to coordinate and encourage collaboration among NIH institutes and centers on fundamental and applied research related to youth mental health. This includes research on social, behavioral, cognitive, and developmental factors that build resilience and improve community capacity to identify and care for youth at risk or in crisis, as well as research to improve the targeting and delivery of mental health interventions in clinical and community settings.",
+   "Authorization of appropriations for the initiative is provided at $100,000,000 for each fiscal year from 2025 through 2030."
+  ]
+ },
+ "119-hres-287": {
+  "date": "2026-12-10T04:44:13.601Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The resolution also waives all points of order against considering and passing S.J. Res. 24, which disapproves a rule from the Bureau of Consumer Financial Protection regarding 'Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications.'\""
+  ],
+  "summary": [
+   "This resolution provides for the consideration of four legislative items in the House of Representatives. It waives all points of order against considering and passing S.J. Res. 18, which disapproves a rule from the Bureau of Consumer Financial Protection regarding 'Overdraft Lending: Very Large Financial Institutions.'",
+   "The resolution also waives all points of order against considering and passing S.J. Res. 24, which disapproves a rule from the Bureau of Consumer Financial Protection regarding 'Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications.'",
+   "Additionally, the resolution waives all points of order against considering and passing H.R. 1526, which amends title 28, United States Code, to limit the authority of district courts to provide injunctive relief, and H.R. 22, which amends the National Voter Registration Act of 1993 to require proof of United States citizenship to register an individual to vote in elections for Federal office."
+  ]
+ },
+ "119-hr-2579": {
+  "date": "2026-12-10T04:45:28.433Z",
+  "problems": [
+   "not supported by the bill text: \"Additionally, states transferring funds must submit a combined state plan to the Secretary of Health and Human Services and the Secretary of Labor, in accordance with WIOA requirements.\""
+  ],
+  "summary": [
+   "This bill amends the Social Security Act to allow states to transfer a limited amount of funds from the block grant program for temporary assistance for needy families to be used under Title I of the Workforce Innovation and Opportunity Act (WIOA).",
+   "The amendment adds Title I of WIOA to the list of eligible programs under section 404(d) of the Social Security Act, allowing states to transfer funds for workforce development purposes. It also modifies references to subtitles and titles in the statute to align with WIOA provisions.",
+   "The bill includes a limitation that no more than 15 percent of transferred funds can be reserved for statewide workforce investment activities under WIOA. Additionally, states transferring funds must submit a combined state plan to the Secretary of Health and Human Services and the Secretary of Labor, in accordance with WIOA requirements."
+  ]
+ },
+ "119-hr-2546": {
+  "date": "2026-12-10T04:47:23.691Z",
+  "problems": [
+   "not supported by the bill text: \"The Secretary of the Coast Guard will have the authority and responsibilities currently held by the Secretary of the Department in which the Coast Guard operates, as outlined in section 501 of title 14, United States Code, and any other duties prescribed by law, the President, or the Secretary.\"",
+   "not supported by the bill text: \"The Secretary of the Coast Guard will report directly to the Secretary of the Department in which the Coast Guard is operating, without being required to report through any other official within that department.\""
+  ],
+  "summary": [
+   "This bill establishes the position of Secretary of the Coast Guard, to be appointed by the President with the advice and consent of the Senate. The Secretary of the Coast Guard will have the authority and responsibilities currently held by the Secretary of the Department in which the Coast Guard operates, as outlined in section 501 of title 14, United States Code, and any other duties prescribed by law, the President, or the Secretary.",
+   "The Secretary of the Coast Guard will report directly to the Secretary of the Department in which the Coast Guard is operating, without being required to report through any other official within that department. Additionally, the Commandant of the Coast Guard will report directly to the Secretary of the Coast Guard."
+  ]
+ },
+ "119-hr-2549": {
+  "date": "2026-12-10T04:47:57.178Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"The memorial is intended to honor residents of Fire Island who died of AIDS.\""
+  ],
+  "summary": [
+   "This bill authorizes the Pines Foundation to establish and maintain the Fire Island AIDS Memorial at Fire Island National Seashore. The memorial is intended to honor residents of Fire Island who died of AIDS.",
+   "The bill prohibits the use of federal funds for the design, procurement, preparation, installation, or maintenance of the memorial. However, the Director of the National Park Service may accept and expend non-federal contributions for these purposes.",
+   "The memorial may be located along the walkway between Fire Island Pines and Cherry Grove, adjacent to the Carrington House. The final design of the memorial must be approved by the Director of the National Park Service."
+  ]
+ },
+ "119-hr-2494": {
+  "date": "2026-12-10T04:50:17.969Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"These recommendations are intended to support the implementation of successful State and local strategies, activities, and plans that promote affordable housing, as identified through the clearinghouse's information.\""
+  ],
+  "summary": [
+   "This bill amends the Housing and Community Development Act of 1992 to require the Secretary of Housing and Urban Development to annually submit a report to Congress. The report must include an analysis of information collected by the regulatory barriers clearinghouse, which serves as a national repository for State and local laws, regulations, and policies related to affordable housing.",
+   "The report must also include policy recommendations based on the analysis. These recommendations are intended to support the implementation of successful State and local strategies, activities, and plans that promote affordable housing, as identified through the clearinghouse's information."
+  ]
+ },
+ "119-hres-272": {
+  "date": "2026-12-10T04:52:58.425Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The resolution calls for the United States to cease further expenditure of money, resources, or manpower in the Russia-Ukraine War. It also mandates the withdrawal of all military advisors, intelligence assets, and involved government personnel from participation in the war.\""
+  ],
+  "summary": [
+   "H. Res. 272 expresses the sense of the House of Representatives regarding the United States' approach to the Russia-Ukraine War. It supports the Trump administration's efforts to restore peace between Ukraine and Russia without escalating or expanding the conflict.",
+   "The resolution calls for the United States to cease further expenditure of money, resources, or manpower in the Russia-Ukraine War. It also mandates the withdrawal of all military advisors, intelligence assets, and involved government personnel from participation in the war.",
+   "Additionally, the resolution states that the United States Government should prioritize securing its own borders over those of other countries. It further directs the United States to cease all intelligence sharing with the Ukrainian Government and European intelligence agencies that leak shared U.S. intelligence in violation of this resolution."
+  ]
+ },
+ "119-hr-2395": {
+  "date": "2026-12-10T04:54:51.770Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill amends the Internal Revenue Code of 1986 to redefine the term 'firearm' by excluding short-barreled rifles, short-barreled shotguns, and certain other weapons from the definition for purposes of the National Firearms Act.\""
+  ],
+  "summary": [
+   "This bill amends the Internal Revenue Code of 1986 to redefine the term 'firearm' by excluding short-barreled rifles, short-barreled shotguns, and certain other weapons from the definition for purposes of the National Firearms Act. It also modifies the definition to exclude antique firearms and certain collector's items from being classified as firearms.",
+   "The bill removes provisions that treat shotguns as destructive devices and eliminates specific references to short-barreled rifles and short-barreled shotguns in sections related to firearm regulations. It adds a provision that allows individuals who comply with federal law regarding short-barreled rifles, short-barreled shotguns, and other weapons to be treated as meeting any applicable state or local registration or licensing requirements.",
+   "The bill preempts state or local laws that impose taxes or requirements related to short-barreled rifles or short-barreled shotguns in interstate or foreign commerce. It also requires the Attorney General to destroy certain records related to applicable weapons within 365 days of enactment."
+  ]
+ },
+ "119-hr-1947": {
+  "date": "2026-12-10T04:57:20.616Z",
+  "problems": [
+   "not supported by the bill text: \"[2] The bill amends the Veterans' Health Care Law and the Uniform Code of Military Justice to add provisions allowing the furnishing of stellate ganglion block therapy through Department of Veterans Affairs medical facilities or qualified health care providers, and through Department of Defense medical facilities or TRICARE-participating providers.\""
+  ],
+  "summary": [
+   "This bill requires the Secretary of Veterans Affairs and the Secretary of Defense to provide stellate ganglion block therapy to veterans and members of the Armed Forces diagnosed with post-traumatic stress disorder (PTSD), provided they have enrolled in the respective health care programs and have elected to receive the therapy after being informed of its risks and benefits by a qualified health care provider.",
+   "The bill amends the Veterans' Health Care Law and the Uniform Code of Military Justice to add provisions allowing the furnishing of stellate ganglion block therapy through Department of Veterans Affairs medical facilities or qualified health care providers, and through Department of Defense medical facilities or TRICARE-participating providers.",
+   "The bill also mandates that the Secretaries of Veterans Affairs and Defense update the joint clinical practice guideline for the management of PTSD within 180 days of enactment to include information on stellate ganglion block therapy, and notify the appropriate congressional committees of this update."
+  ]
  }
 }
