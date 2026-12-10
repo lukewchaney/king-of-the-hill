@@ -78,6 +78,11 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-09 (overnight, 00:24-01:32 ET; CUT SHORT by a Windows auto-update reboot at 01:32)
+- Local summaries for 1,870 bills (--hours=8.594): 475 done before the reboot (444 posted, 31 failed the check
+  twice -> left for Gemini, 96 rewritten once, 45 no text yet), 8.1 s/bill. 300 went out in the run's own posts; the 152
+  left on disk + the flagged file were committed next morning (6d14f77). ~1,395 bills left; user: run them the next night.
+
 ### 2026-12-08 (overnight, 00:54-08:49 ET; user: "continue to run bill summaries with the remaining time. Run this until 9am")
 - Local summaries, 7.9 h (GPU shared with another render job until ~06:15): 2,013 posted (last push f6b8838),
   192 held back by the check, 423 needed one rewrite, 43 no text yet; ~18 s/bill.
