@@ -44,8 +44,9 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 ## Waiting on the user
 - **Hourly light run in cron-job.org** (copy the edition job; schedule :30 past every hour; body
   `{"ref":"main","inputs":{"mode":"light"}}`). Also makes the Floor tab refresh more than 3 times a day.
-- **Say "start the local summaries"** (or "run overnight autopilot", see AUTOPILOT.md) when the PC is free for a long stretch (~30 h for ~10,500 bills left on 2026-12-04 evening;
-  ComfyUI closed, PC awake). Skill `koth-local-summaries`, runbook `docs/LOCAL_SUMMARIES.md`.
+- **Local summaries backlog: DONE 2026-12-10** (queue run to the end; 115 held back by the check + 71 with no text yet are
+  left, under GEMINI_BACKLOG_UNDER, so Gemini takes them on again by itself). New bills: say "start the local summaries"
+  for a short run if they pile up. Skill `koth-local-summaries`, runbook `docs/LOCAL_SUMMARIES.md`.
 - **Sign-up emails for other people:** Supabase's built-in sender only emails project team members.
   Gmail SMTP with an app password was blocked by Google ("couldn't verify it's you"); Brevo asks for a
   postal address. Options: turn off "Confirm email" (then no password-reset emails), retry the Gmail app
@@ -77,6 +78,16 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
   every 3 months, gone until Dismiss is clicked. Schedule stays 9 / 12 / 6.
 
 ## Log
+
+### 2026-12-10 (overnight, 23:10-02:39 ET; user: run the remaining summaries that night)
+- Local summaries, no limit, all 1,416 bills left in the queue: 1,230 posted (last push ada3020), 115 failed the check
+  twice -> left for Gemini, 273 needed one rewrite, 71 no text yet; 3.48 h, ~9 s/bill. Ran to the end of the queue.
+- Spot-check of 5 against GovInfo: hr-1462 (no offshore-wind credits in inland/coastal waters, secs. 48 + 45) OK;
+  hr-2363 (HHS health-data system access limits, "DOGE POUND Act") OK; hr-2500 (liability when a former commercial
+  vessel sold for recreational use sinks) OK; hjres-73 (ends the 1 Feb 2025 emergency, EO 14194) right, but ends with
+  two filler sentences; hr-1164 (FEMA: no denial notice while an insurance claim is pending) matches the title, but
+  GovInfo returned no text that morning, so it was not checked against the text.
+- Live flag-4 count after the run: 11,666. Left of the local backlog: the 115 held back (Gemini) + 71 with no text yet.
 
 ### 2026-12-09 (overnight, 00:24-01:32 ET; CUT SHORT by a Windows auto-update reboot at 01:32)
 - Local summaries for 1,870 bills (--hours=8.594): 475 done before the reboot (444 posted, 31 failed the check
