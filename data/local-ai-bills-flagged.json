@@ -10588,5 +10588,48 @@
    "This bill amends the Internal Revenue Code of 1986 to modify the destination of revenue collected from a tax on fuel produced in the Virgin Islands and entered into the United States. Specifically, it adds a new subsection to section 7652 of the Code, which directs that all taxes collected under section 4081(a) on such fuel be covered into the treasury of the Virgin Islands.",
    "The amendment applies to fuel entered into the United States after December 31, 2024. It does not alter the tax itself, but changes the allocation of the revenue generated from the tax, ensuring that it is directed to the Virgin Islands' treasury rather than the federal government."
   ]
+ },
+ "119-hr-11278": {
+  "date": "2026-12-11T04:28:33.323Z",
+  "problems": [
+   "not supported by the bill text: \"The in-person briefing is required regardless of whether the Bank is complying with other provisions related to the application for assistance.\""
+  ],
+  "summary": [
+   "This bill amends the Export-Import Bank Act of 1945 to require the Export-Import Bank of the United States to provide an in-person briefing to the Committee on Financial Services of the House of Representatives and the Committee on Banking, Housing, and Urban Affairs of the Senate before authorizing financing or an initiative exceeding $1,000,000,000.",
+   "Prior to the in-person briefing, the Bank must submit a detailed report on the project or initiative to the relevant committees. The in-person briefing is required regardless of whether the Bank is complying with other provisions related to the application for assistance."
+  ]
+ },
+ "119-hr-11256": {
+  "date": "2026-12-11T04:31:03.017Z",
+  "problems": [
+   "not supported by the bill text: \"[1] This bill authorizes the Attorney General to provide grants to states, tribes, and local governments that have implemented or plan to implement statutes, rules, policies, or practices allowing courts to issue relinquishment orders.\"",
+   "not supported by the bill text: \"[2] The bill requires the Attorney General, through the Director of the National Institute of Justice, to prepare and submit a report to Congress within one year of enactment on best practices for relinquishment orders. The report must analyze the impact of reducing firearm access on domestic violence and homicide, and include considerations such as the types of offenses covered, court discretion, victim notification, and storage of relinquished firearms.\"",
+   "not supported by the bill text: \"[3] The bill also mandates further studies on the effectiveness of relinquishment practices and requires the Attorney General to develop federal rules, policies, and practices based on the best practices identified.\""
+  ],
+  "summary": [
+   "This bill authorizes the Attorney General to provide grants to states, tribes, and local governments that have implemented or plan to implement statutes, rules, policies, or practices allowing courts to issue relinquishment orders. These orders require individuals charged with or convicted of a crime of domestic violence, or subject to a domestic violence protective order, to relinquish firearms or ammunition from their possession or control.",
+   "The bill requires the Attorney General, through the Director of the National Institute of Justice, to prepare and submit a report to Congress within one year of enactment on best practices for relinquishment orders. The report must analyze the impact of reducing firearm access on domestic violence and homicide, and include considerations such as the types of offenses covered, court discretion, victim notification, and storage of relinquished firearms.",
+   "The bill also mandates further studies on the effectiveness of relinquishment practices and requires the Attorney General to develop federal rules, policies, and practices based on the best practices identified. It defines key terms, including 'relinquishment,' 'relinquishment order,' 'covered offense,' and 'protected person,' to clarify the scope and application of the provisions."
+  ]
+ },
+ "119-s-19": {
+  "date": "2026-12-11T04:32:00.596Z",
+  "problems": [
+   "states an intent the bill text doesn't state: \"It applies specifically to local residents of Anaktuvuk Pass and is intended to support their subsistence needs.\""
+  ],
+  "summary": [
+   "This bill amends the Alaska National Interest Lands Conservation Act to clarify the use of surface transportation by subsistence users in the Gates of the Arctic National Park and Preserve. It permits local residents of Anaktuvuk Pass to use various types of surface transportation, including snowmobiles, motorboats, all-terrain vehicles, and similar off-road vehicles, for subsistence purposes within the area.",
+   "The amendment allows the use of these transportation methods traditionally used for subsistence in the Gates of the Arctic National Park and Preserve. It applies specifically to local residents of Anaktuvuk Pass and is intended to support their subsistence needs."
+  ]
+ },
+ "119-s-5870": {
+  "date": "2026-12-11T04:32:25.418Z",
+  "problems": [
+   "not supported by the bill text: \"It removes the 10-year limitation on when a veteran must have first obtained status as a veteran to qualify for certain agricultural programs, extending the period to 10 years for eligibility under the Federal Crop Insurance Act.\""
+  ],
+  "summary": [
+   "This bill amends the Food, Agriculture, Conservation, and Trade Act of 1990 and the Federal Crop Insurance Act to modify the definitions of veteran farmer or rancher. It removes the 10-year limitation on when a veteran must have first obtained status as a veteran to qualify for certain agricultural programs, extending the period to 10 years for eligibility under the Federal Crop Insurance Act.",
+   "The bill also amends the Consolidated Farm and Rural Development Act to establish the \"Armed to Farm Initiative,\" which provides training opportunities and resources for veterans who are agricultural producers or seeking to become agricultural producers. It reauthorizes the \"Enhancing Agricultural Opportunities for Military Veterans Competitive Grants Program\" (AgVets Program) and authorizes $5,000,000 per fiscal year for each of fiscal years 2027 through 2031 to carry out this program."
+  ]
  }
 }
