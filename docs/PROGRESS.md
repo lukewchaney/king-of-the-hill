@@ -79,6 +79,13 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-11 (overnight, ~23:30 ET 12-10; user: run bill summaries for KOTH overnight)
+- Local summaries `--hours=4` on the new bills + the held-back ones: ended by itself after 0.13 h (queue empty):
+  57 posted (push ba40fe1), 4 failed the check, 6 needed a rewrite, 83 have no text yet.
+- Spot-check of 5 (119-hr-11073, hr-11263, hr-11281, s-1101, s-5869) against GovInfo text: 4 accurate; hr-11073 added
+  "effective for taxable years beginning after enactment" (the bill only says property whose construction begins after
+  enactment): sentence removed by hand.
+
 ### 2026-12-10 (overnight, 23:10-02:39 ET; user: run the remaining summaries that night)
 - Local summaries, no limit, all 1,416 bills left in the queue: 1,230 posted (last push ada3020), 115 failed the check
   twice -> left for Gemini, 273 needed one rewrite, 71 no text yet; 3.48 h, ~9 s/bill. Ran to the end of the queue.
