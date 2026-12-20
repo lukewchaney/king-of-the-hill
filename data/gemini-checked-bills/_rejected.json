@@ -10,5 +10,13 @@
  "119-s-2179": {
   "date": "2026-12-20T00:49:10.447Z",
   "reason": "Gemini: not reliable"
+ },
+ "119-s-1727": {
+  "date": "2026-12-20T18:51:18.921Z",
+  "reason": "Gemini: not reliable"
+ },
+ "119-s-786": {
+  "date": "2026-12-20T19:02:02.277Z",
+  "reason": "numbers not in text: 2018"
  }
 }

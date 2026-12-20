@@ -79,6 +79,13 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-20 afternoon: summaries run again (user: "Run them again")
+- Local run: 5 posted (d35efc1), 322 still have no published text.
+- Gemini check: all 244 remaining held-back drafts checked, 242 accepted, 2 rejected; flash-lite daily limit hit near the end,
+  finished on gemini-3.1-flash-lite. Spot-check 3: accurate. Found progress sentences ("was introduced by ... referred to the
+  Committee") in 4 files; a scripted cleanup cut sentences at "Ms."/"S. Res.", so those 4 were deleted and redone by Gemini
+  (sres-384 now has a summary from elsewhere, so it was skipped). Held-back backlog is now empty except the 5 rejected.
+
 ### 2026-12-19 evening: local summaries + Gemini checks the held-back drafts
 - Live site before: 1,367 of 20,962 bills had no summary (820 held back by the local check, 467 new since 12-10, 80 older);
   none were written-but-unposted.
