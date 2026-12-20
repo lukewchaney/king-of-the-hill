@@ -79,6 +79,21 @@ keys. Data between runs is kept in the Actions cache (`public/data` + `.cache`).
 
 ## Log
 
+### 2026-12-19 evening: local summaries + Gemini checks the held-back drafts
+- Live site before: 1,367 of 20,962 bills had no summary (820 held back by the local check, 467 new since 12-10, 80 older);
+  none were written-but-unposted.
+- Local run (user: "start the local summaries"): 212 posted, 15 failed the check, 38 rewritten once, 320 no text yet, 0.62 h
+  (commit 13baf92).
+- NEW scripts/gemini-check-held.mjs (user: "have Gemini check summaries until the limit is reached"): Gemini reads the bill
+  text, the held-back qwen draft and the problems the local check found, returns a corrected summary or rejects the bill;
+  every number must appear in the bill text. Output data/gemini-checked-bills/ (+ _rejected.json); merge-local-summaries.mjs
+  now publishes that folder too. Bill page model label: "<gemini model> (checked and corrected a qwen3:14b draft)".
+  Run: 595 checked, 585 accepted, 3 rejected, 7 errors (not JSON / timeout), daily free limit reached after 65 min;
+  222 held-back bills left. Spot-check of 7 (3 test + 4 random): all match the bill text.
+- Next: run `env -u GEMINI_API_KEY node --env-file=.env.local scripts/gemini-check-held.mjs` again after the daily
+  limit resets (midnight Pacific) for the last ~222 + the 15 new held-back bills; the 320 no-text bills need another local run
+  once their text is published. Uses the same Gemini free allowance as the editions.
+
 ### 2026-12-11 (overnight, ~23:30 ET 12-10; user: run bill summaries for KOTH overnight)
 - Local summaries `--hours=4` on the new bills + the held-back ones: ended by itself after 0.13 h (queue empty):
   57 posted (push ba40fe1), 4 failed the check, 6 needed a rewrite, 83 have no text yet.

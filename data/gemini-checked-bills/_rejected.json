@@ -1,0 +1,14 @@
+{
+ "119-hr-8221": {
+  "date": "2026-12-20T00:17:41.075Z",
+  "reason": "numbers not in text: 400,000"
+ },
+ "119-hr-6236": {
+  "date": "2026-12-20T00:34:22.331Z",
+  "reason": "numbers not in text: 2027, 2027"
+ },
+ "119-s-2179": {
+  "date": "2026-12-20T00:49:10.447Z",
+  "reason": "Gemini: not reliable"
+ }
+}
