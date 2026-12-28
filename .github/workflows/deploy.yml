@@ -36,6 +36,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Free Supabase projects pause after about a week without database activity (it happened
+  # 2026-12-27). Every run makes one tiny query so the project stays awake. Separate job:
+  # a failed ping never blocks the build or the deploy.
+  supabase-keepalive:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Ping the Supabase database
+        env:
+          SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+        run: |
+          # The anon role may not read the table (401 permission denied); the query still reaches
+          # the database, which is what counts as activity. Only no answer or a 5xx means trouble.
+          code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 \
+            "$SUPABASE_URL/rest/v1/user_keys?select=user_id&limit=1" -H "apikey: $SUPABASE_ANON_KEY" || echo 000)
+          echo "Supabase answered $code"
+          case "$code" in 2??|4??) ;; *) echo "::warning::Supabase did not answer ($code) - it may be paused"; exit 1 ;; esac
+
   build:
     runs-on: ubuntu-latest
     steps:
